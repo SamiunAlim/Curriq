@@ -36,7 +36,7 @@ demand.emptyTitle || No ads in this view || এই দৃশ্যে কোন�
 demand.emptyBody || Choose all cities or a longer period. || সব শহর বা দীর্ঘ সময়কাল বেছে নিন।
 demand.lowHint || A dashed badge means fewer than {{min}} ads mention the skill. || ড্যাশ দেওয়া ব্যাজ মানে {{min}}টির কম বিজ্ঞাপনে দক্ষতাটি আছে।
 emp.title || Employers and job ads || নিয়োগকর্তা ও চাকরির বিজ্ঞাপন
-emp.lede || Every ad behind the numbers, including the ones estudios merged or left out. || প্রতিটি সংখ্যার পেছনের বিজ্ঞাপন, একীভূত ও বাদ দেওয়াগুলোসহ।
+emp.lede || Every ad behind the numbers, including the ones Estudios merged or left out. || প্রতিটি সংখ্যার পেছনের বিজ্ঞাপন, একীভূত ও বাদ দেওয়াগুলোসহ।
 emp.add || Add an ad || বিজ্ঞাপন যোগ করুন
 emp.filter || Show || দেখান
 emp.f.all || All ads || সব বিজ্ঞাপন
@@ -60,7 +60,7 @@ emp.ads || Job ads || চাকরির বিজ্ঞাপন
 emp.sector || Sector || খাত
 emp.size || Staff || কর্মী
 intake.title || Add an employer requirement || নিয়োগকর্তার চাহিদা যোগ করুন
-intake.lede || Paste a job ad in English or Bangla. estudios lists its skills and you approve them. || ইংরেজি বা বাংলায় চাকরির বিজ্ঞাপন দিন। estudios দক্ষতাগুলো বের করবে, আপনি অনুমোদন দেবেন।
+intake.lede || Paste a job ad in English or Bangla. Estudios lists its skills and you approve them. || ইংরেজি বা বাংলায় চাকরির বিজ্ঞাপন দিন। Estudios দক্ষতাগুলো বের করবে, আপনি অনুমোদন দেবেন।
 intake.samples || Try a sample || নমুনা দিয়ে দেখুন
 intake.sample || Use sample ad {{n}} || নমুনা বিজ্ঞাপন {{n}} ব্যবহার করুন
 intake.employer || Employer || নিয়োগকর্তা
@@ -90,7 +90,7 @@ intake.unknownBody || The taxonomy does not know these. An admin will accept or 
 intake.approve || Approve and add ad || অনুমোদন করে যোগ করুন
 intake.remove || Leave out {{skill}} || {{skill}} বাদ দিন
 intake.done.added || Ad added. It now counts in Demand Radar. || বিজ্ঞাপন যোগ হয়েছে। এটি এখন চাহিদা রাডারে গণনা হবে।
-intake.done.merged || estudios already had this ad, so it was merged. It now shows {{n}} sources and counts once. || বিজ্ঞাপনটি আগেই ছিল, তাই একীভূত হয়েছে। এখন {{n}}টি উৎস দেখাবে এবং একবারই গণনা হবে।
+intake.done.merged || Estudios already had this ad, so it was merged. It now shows {{n}} sources and counts once. || বিজ্ঞাপনটি আগেই ছিল, তাই একীভূত হয়েছে। এখন {{n}}টি উৎস দেখাবে এবং একবারই গণনা হবে।
 intake.done.no_skills || Ad kept, but left out of the demand index. || বিজ্ঞাপন রাখা হয়েছে, তবে চাহিদা সূচকে ধরা হয়নি।
 intake.seeAds || See all ads || সব বিজ্ঞাপন দেখুন
 intake.emptyTitle || The result appears here || ফলাফল এখানে দেখা যাবে
@@ -120,7 +120,7 @@ prog.sample || The demo maps {{n}} core courses, not the full {{credits}}-credit
 prog.back || All programs || সব প্রোগ্রাম
 prog.unknown || No program has this address || এই ঠিকানায় কোনো প্রোগ্রাম নেই
 rec.title || Recommendations || সুপারিশ
-rec.lede || {{program}}, {{institution}}. estudios drafts, you decide, the academic council approves. || {{program}}, {{institution}}। estudios খসড়া করে, আপনি সিদ্ধান্ত নেন, একাডেমিক কাউন্সিল অনুমোদন দেয়।
+rec.lede || {{program}}, {{institution}}. Estudios drafts, you decide, the academic council approves. || {{program}}, {{institution}}। Estudios খসড়া করে, আপনি সিদ্ধান্ত নেন, একাডেমিক কাউন্সিল অনুমোদন দেয়।
 rec.n || Recommendation {{n}} || সুপারিশ {{n}}
 rec.open || Open recommendation {{n}} || সুপারিশ {{n}} খুলুন
 rec.hide || Hide details || বিস্তারিত লুকান

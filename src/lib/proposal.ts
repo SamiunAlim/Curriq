@@ -6,7 +6,7 @@ import { checkCredits, withoutOutcome } from './rules'
 export const exportable = (r: Recommendation) => r.status === 'Approved' || r.status === 'Overridden' || r.status === 'Exported'
 
 /** The PDF fonts have no Bangla letters, so Bangla text is pointed to instead of printed as broken symbols. */
-const pdfText = (s: string, id: string) => (/[^\u0000-\u00ff\u2013\u2014\u2018-\u201d]/.test(s) ? `[Written in Bangla. See ${id} in estudios.]` : s)
+const pdfText = (s: string, id: string) => (/[^\u0000-\u00ff\u2013\u2014\u2018-\u201d]/.test(s) ? `[Written in Bangla. See ${id} in Estudios.]` : s)
 
 export function coursesAfter(courses: Course[], recs: Recommendation[]): Course[] {
   return recs.reduce((list, r) => (r.change.kind === 'replace_outcome' && r.change.replaced_co && !r.edited_proposal
@@ -48,7 +48,7 @@ export async function proposalPdf(i: ProposalInput): Promise<{ blob: Blob; name:
   y = last() + 40
   if (y > 760) { doc.addPage(); y = 70 }
   doc.text('Head of department: ______________________        Academic council: ______________________', 40, y)
-  doc.setProperties({ title: 'Curriculum change proposal', subject: i.program.name, creator: 'estudios demo' })
+  doc.setProperties({ title: 'Curriculum change proposal', subject: i.program.name, creator: 'Estudios demo' })
   return { blob: doc.output('blob'), name: `estudios-proposal-${i.program.slug}.pdf` }
 }
 export function download(blob: Blob, name: string) {

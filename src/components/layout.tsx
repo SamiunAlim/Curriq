@@ -21,7 +21,7 @@ const MENU = [
   { key: 'nav.groupAbout', links: [['/', 'home'], ['/presentation', 'presentation'], ['/pitchdeck', 'pitchdeck'], ['/launch', 'launch']] },
 ] as const
 
-export const Logo = () => <span className="inline-flex items-center gap-2 font-display text-2xl leading-none"><img src="/favicon.svg" alt="" width="28" height="28" />estudios</span>
+export const Logo = () => <span className="inline-flex items-center gap-2 font-display text-2xl leading-none"><img src="/favicon.svg" alt="" width="28" height="28" />Estudios</span>
 
 export function LanguageToggle({ className }: { className?: string }) {
   const { t, i18n } = useTranslation()
@@ -38,7 +38,7 @@ function Header() {
     <header className="no-print sticky top-0 z-30 border-b border-line bg-paper/95 backdrop-blur">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2">{t('common.skip')}</a>
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 sm:px-6">
-        <Link to="/" aria-label="estudios" className="mr-auto inline-flex min-h-11 items-center">{<Logo />}</Link>
+        <Link to="/" aria-label="Estudios" className="mr-auto inline-flex min-h-11 items-center">{<Logo />}</Link>
         <nav aria-label={t('nav.menu')} className="hidden items-center lg:flex">
           {(['/app', '/features', '/docs', '/pitchdeck'] as const).map((to) => <NavLink key={to} to={to} className={({ isActive }) => cn('inline-flex min-h-11 items-center rounded-full px-4 text-sm font-medium hover:bg-cream', isActive && 'text-brand underline decoration-2 underline-offset-8')}>{t(to === '/app' ? 'nav.openApp' : `nav.${to.slice(1)}`)}</NavLink>)}
         </nav>
@@ -56,7 +56,7 @@ function Footer() {
   return (
     <footer className="no-print on-dark mt-auto bg-brand-dark text-white">
       <div className="mx-auto grid max-w-7xl gap-6 px-4 py-8 text-sm sm:px-6 md:grid-cols-[1fr_auto]">
-        <div className="max-w-xl"><p className="font-display text-2xl">estudios</p><p className="mt-2 text-white/85">{t('footer.about')}</p><p className="text-white/85">{t('footer.draft')}</p></div>
+        <div className="max-w-xl"><p className="font-display text-2xl">Estudios</p><p className="mt-2 text-white/85">{t('footer.about')}</p><p className="text-white/85">{t('footer.draft')}</p></div>
         <nav aria-label={t('nav.groupTrust')} className="flex flex-wrap gap-x-2">{(['features', 'security', 'data', 'audit', 'docs'] as const).map((k) => <Link key={k} to={`/${k}`} className="inline-flex min-h-11 items-center px-2 underline-offset-4 hover:underline">{t(`nav.${k}`)}</Link>)}</nav>
       </div>
     </footer>

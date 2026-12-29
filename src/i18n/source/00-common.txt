@@ -84,8 +84,8 @@ nav.groupAbout || About || পরিচিতি
 nav.language || Switch to Bangla || Switch to English
 nav.languageShort || বাংলা || English
 nav.openApp || Open the app || অ্যাপ খুলুন
-footer.about || estudios is a demo. Every person, employer and institution in it is synthetic. || estudios একটি ডেমো। এখানকার প্রতিটি ব্যক্তি, নিয়োগকর্তা ও প্রতিষ্ঠান কৃত্রিম।
-footer.draft || estudios drafts proposals. Academic councils decide. || estudios প্রস্তাবের খসড়া করে। সিদ্ধান্ত নেয় একাডেমিক কাউন্সিল।
+footer.about || Estudios is a demo. Every person, employer and institution in it is synthetic. || Estudios একটি ডেমো। এখানকার প্রতিটি ব্যক্তি, নিয়োগকর্তা ও প্রতিষ্ঠান কৃত্রিম।
+footer.draft || Estudios drafts proposals. Academic councils decide. || Estudios প্রস্তাবের খসড়া করে। সিদ্ধান্ত নেয় একাডেমিক কাউন্সিল।
 persona.acting || You are viewing as || আপনি দেখছেন যে ভূমিকায়
 persona.auto || Set automatically for each page || প্রতিটি পাতার জন্য নিজে থেকে নির্ধারিত
 persona.autoOption || Automatic || স্বয়ংক্রিয়
@@ -126,7 +126,7 @@ tour.student.1.body || Press "Make my plan" to compare your skills with this mon
 tour.student.2.title || See what employers want || নিয়োগকর্তারা কী চান দেখুন
 tour.student.2.body || Demand Radar ranks the skills in local job ads. || চাহিদা রাডারে স্থানীয় বিজ্ঞাপনের দক্ষতাগুলো ক্রমানুসারে দেখা যায়।
 tour.student.3.title || Your data is yours || আপনার তথ্য আপনারই
-tour.student.3.body || In Settings you can see, download and delete what estudios remembers about you. || সেটিংসে estudios আপনার সম্পর্কে যা মনে রাখে তা দেখতে, নামাতে ও মুছতে পারবেন।
+tour.student.3.body || In Settings you can see, download and delete what Estudios remembers about you. || সেটিংসে Estudios আপনার সম্পর্কে যা মনে রাখে তা দেখতে, নামাতে ও মুছতে পারবেন।
 tour.admin.0.title || The state of your programs || আপনার প্রোগ্রামের অবস্থা
 tour.admin.0.body || Start with four numbers: graduates in field, skill coverage, critical gaps and new ads. || চারটি সংখ্যা দিয়ে শুরু করুন: নিজ ক্ষেত্রে চাকরি, দক্ষতার কাভারেজ, জরুরি ঘাটতি ও নতুন বিজ্ঞাপন।
 tour.admin.1.title || Find the gaps || ঘাটতি খুঁজুন

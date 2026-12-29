@@ -38,7 +38,7 @@ land.f.eName || Enter your name. || আপনার নাম লিখুন।
 land.f.eEmail || Enter an email like name@example.edu. || name@example.edu-এর মতো একটি ইমেইল লিখুন।
 land.f.eOrg || Enter your institution or company. || প্রতিষ্ঠান বা কোম্পানির নাম লিখুন।
 launch.title || Launch plan || উদ্বোধন পরিকল্পনা
-launch.message || estudios shows every department which skills employers in Dhaka, Chattogram and Rajshahi want this month and how to close the gap. || ঢাকা, চট্টগ্রাম ও রাজশাহীর নিয়োগকর্তারা এ মাসে কোন দক্ষতা চান এবং ঘাটতি কীভাবে পূরণ করা যায়, estudios প্রতিটি বিভাগকে তা দেখায়।
+launch.message || Estudios shows every department which skills employers in Dhaka, Chattogram and Rajshahi want this month and how to close the gap. || ঢাকা, চট্টগ্রাম ও রাজশাহীর নিয়োগকর্তারা এ মাসে কোন দক্ষতা চান এবং ঘাটতি কীভাবে পূরণ করা যায়, Estudios প্রতিটি বিভাগকে তা দেখায়।
 launch.postTitle || Launch post || উদ্বোধনী পোস্ট
 launch.copy || Copy text || লেখা কপি করুন
 launch.copied || Copied || কপি হয়েছে

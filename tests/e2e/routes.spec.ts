@@ -1,6 +1,6 @@
 import { expect, test } from './base'
 const ROUTES: [string, string][] = [
-  ['/', 'Teach what jobs need'], ['/app', 'Skills and jobs at a glance'], ['/features', 'What estudios does'], ['/admin', 'Admin'], ['/data', 'Data'], ['/security', 'Security and responsible AI'], ['/architecture', 'Architecture'],
+  ['/', 'Teach what jobs need'], ['/app', 'Skills and jobs at a glance'], ['/features', 'What Estudios does'], ['/admin', 'Admin'], ['/data', 'Data'], ['/security', 'Security and responsible AI'], ['/architecture', 'Architecture'],
   ['/presentation', 'Presentation'], ['/pitchdeck', 'Pitch deck'], ['/audit', 'Audit'], ['/docs', 'Docs'], ['/launch', 'Launch plan'], ['/demo-user', 'Career Coach'], ['/demo-admin', 'Skills and jobs at a glance'],
   ['/app/demand', 'Demand Radar'], ['/app/employers', 'Employers'], ['/app/employers/new', ''], ['/app/programs', 'Programs'], ['/app/programs/cse', 'BSc CSE'], ['/app/programs/cse/recommendations', 'Recommendations'], ['/app/coach', 'Career Coach'], ['/app/outcomes', ''], ['/app/settings', 'Settings'],
 ]
