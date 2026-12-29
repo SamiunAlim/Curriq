@@ -102,8 +102,8 @@
   "openApp": "Open the app"
  },
  "footer": {
-  "about": "CurriQ is a demo. Every person, employer and institution in it is synthetic.",
-  "draft": "CurriQ drafts proposals. Academic councils decide."
+  "about": "estudios is a demo. Every person, employer and institution in it is synthetic.",
+  "draft": "estudios drafts proposals. Academic councils decide."
  },
  "persona": {
   "acting": "You are viewing as",
@@ -160,7 +160,7 @@
    },
    {
     "title": "Your data is yours",
-    "body": "In Settings you can see, download and delete what CurriQ remembers about you."
+    "body": "In Settings you can see, download and delete what estudios remembers about you."
    }
   ],
   "admin": [
@@ -252,7 +252,7 @@
  },
  "emp": {
   "title": "Employers and job ads",
-  "lede": "Every ad behind the numbers, including the ones CurriQ merged or left out.",
+  "lede": "Every ad behind the numbers, including the ones estudios merged or left out.",
   "add": "Add an ad",
   "filter": "Show",
   "f": {
@@ -282,7 +282,7 @@
  },
  "intake": {
   "title": "Add an employer requirement",
-  "lede": "Paste a job ad in English or Bangla. CurriQ lists its skills and you approve them.",
+  "lede": "Paste a job ad in English or Bangla. estudios lists its skills and you approve them.",
   "samples": "Try a sample",
   "sample": "Use sample ad {{n}}",
   "employer": "Employer",
@@ -315,7 +315,7 @@
   "remove": "Leave out {{skill}}",
   "done": {
    "added": "Ad added. It now counts in Demand Radar.",
-   "merged": "CurriQ already had this ad, so it was merged. It now shows {{n}} sources and counts once.",
+   "merged": "estudios already had this ad, so it was merged. It now shows {{n}} sources and counts once.",
    "no_skills": "Ad kept, but left out of the demand index."
   },
   "seeAds": "See all ads",
@@ -350,7 +350,7 @@
  },
  "rec": {
   "title": "Recommendations",
-  "lede": "{{program}}, {{institution}}. CurriQ drafts, you decide, the academic council approves.",
+  "lede": "{{program}}, {{institution}}. estudios drafts, you decide, the academic council approves.",
   "n": "Recommendation {{n}}",
   "open": "Open recommendation {{n}}",
   "hide": "Hide details",
@@ -397,7 +397,7 @@
   "interests": "Interests",
   "city": "Wants to work in",
   "consentOk": "Consent to use this profile is on record.",
-  "consentAsk": "I agree that CurriQ uses this profile to make a learning plan. I can withdraw this at any time in Settings.",
+  "consentAsk": "I agree that estudios uses this profile to make a learning plan. I can withdraw this at any time in Settings.",
   "make": "Make my plan",
   "making": "Reading local job ads",
   "gaps": "Your top 5 skill gaps in {{city}}",
@@ -443,12 +443,12 @@
  },
  "set": {
   "title": "Settings",
-  "lede": "Your language, your consent and what CurriQ remembers about you.",
+  "lede": "Your language, your consent and what estudios remembers about you.",
   "language": "Language",
   "consent": "Consent",
-  "consentBody": "CurriQ uses your profile only while this is on.",
+  "consentBody": "estudios uses your profile only while this is on.",
   "consentLabel": "Use my profile for coaching",
-  "memory": "What CurriQ remembers",
+  "memory": "What estudios remembers",
   "memoryBody": "Your last 20 actions and your preferences, kept for 90 days in this browser.",
   "memoryEmpty": "Nothing is stored for {{name}}.",
   "plans": "{{n}} saved coaching plan(s)",
@@ -560,7 +560,7 @@
   "rows": "{{n}} rows"
  },
  "feat": {
-  "title": "What CurriQ does",
+  "title": "What estudios does",
   "lede": "Ten claims. Each one names the page, what to do there and what you will see.",
   "do": "Do",
   "see": "See",
@@ -673,7 +673,7 @@
  },
  "launch": {
   "title": "Launch plan",
-  "message": "CurriQ shows every department which skills employers in Dhaka, Chattogram and Rajshahi want this month and how to close the gap.",
+  "message": "estudios shows every department which skills employers in Dhaka, Chattogram and Rajshahi want this month and how to close the gap.",
   "postTitle": "Launch post",
   "copy": "Copy text",
   "copied": "Copied",
@@ -758,7 +758,7 @@
  },
  "data": {
   "title": "Data",
-  "lede": "What CurriQ stores, where it comes from, how it is used and when it is deleted.",
+  "lede": "What estudios stores, where it comes from, how it is used and when it is deleted.",
   "model": "Data model",
   "modelBody": "An arrow means \"is used by\".",
   "lineage": "From job ad to recommendation",
@@ -867,11 +867,11 @@
    },
    {
     "t": "Privacy",
-    "b": "Coaching needs consent. No score, ranking or plan uses gender, religion, age, ethnicity, disability, photo or name origin, and CurriQ never promises a job or salary."
+    "b": "Coaching needs consent. No score, ranking or plan uses gender, religion, age, ethnicity, disability, photo or name origin, and estudios never promises a job or salary."
    }
   ],
   "law": "Rules we designed for",
-  "lawBody": "The design follows the principles of the Personal Data Protection Ordinance 2025, UGC guidance, the Bangladesh Accreditation Council, BAETE, NSDA and BNQF. CurriQ does not claim legal certification or approval by any of them.",
+  "lawBody": "The design follows the principles of the Personal Data Protection Ordinance 2025, UGC guidance, the Bangladesh Accreditation Council, BAETE, NSDA and BNQF. estudios does not claim legal certification or approval by any of them.",
   "limits": "Known limits"
  },
  "perm": {
@@ -1083,7 +1083,7 @@
  },
  "pitch": {
   "title": "Pitch deck",
-  "lede": "How CurriQ becomes a business. Every figure on this page is a projection. CurriQ has no customers or revenue yet.",
+  "lede": "How estudios becomes a business. Every figure on this page is a projection. estudios has no customers or revenue yet.",
   "revenue": "Revenue by year",
   "revenueBody": "US$ millions",
   "year": "Year {{n}}",
@@ -1231,7 +1231,7 @@
    },
    {
     "t": "Changes stay inside the credit plan",
-    "b": "CurriQ first replaces or adds a course outcome. It suggests a new 3-credit course only when the gap is 45 or more and R6 allows it."
+    "b": "estudios first replaces or adds a course outcome. It suggests a new 3-credit course only when the gap is 45 or more and R6 allows it."
    },
    {
     "t": "Overridden changes go into the PDF",
@@ -1264,6 +1264,10 @@
    {
     "t": "Sign-up form stays local",
     "b": "There is no database, so a request is saved in the visitor's browser and the form says so."
+   },
+   {
+    "t": "Name and colours",
+    "b": "The site is called estudios and uses burgundy, cream and white. Red and gold mark warnings and urgent items, so they keep their meaning."
    }
   ],
   "q": [
@@ -1272,7 +1276,7 @@
     "a": "No. Every person, employer, institution and job ad is synthetic. The course links are real."
    },
    {
-    "q": "Can CurriQ change our syllabus?",
+    "q": "Can estudios change our syllabus?",
     "a": "No. It drafts proposals. Your academic council approves them."
    },
    {

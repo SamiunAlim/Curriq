@@ -28,7 +28,7 @@ export function Signup() {
         <Field label={t('land.f.email')} error={e('email')}>{(a) => <Input {...a} type="email" autoComplete="email" {...register('email')} />}</Field>
         <Field label={t('land.f.org')} error={e('organisation')}>{(a) => <Input {...a} autoComplete="organization" {...register('organisation')} />}</Field>
         <Field label={t('land.f.role')}>{(a) => <Select {...a} {...register('role')}>{(['dept_head', 'career', 'student', 'employer'] as Role[]).map((r) => <option key={r} value={r}>{t(`role.${r}`)}</option>)}</Select>}</Field>
-        <div className="flex flex-wrap items-center gap-3 sm:col-span-2"><Button type="submit" disabled={isSubmitting}>{t('land.f.submit')}</Button>{done && <p role="status" className="text-sm font-medium text-green">{t('land.f.done')} <Link to="/demo-admin" className="underline underline-offset-4">{t('nav.demoAdmin')}</Link></p>}</div>
+        <div className="flex flex-wrap items-center gap-3 sm:col-span-2"><Button type="submit" disabled={isSubmitting}>{t('land.f.submit')}</Button>{done && <p role="status" className="text-sm font-medium text-brand">{t('land.f.done')} <Link to="/demo-admin" className="underline underline-offset-4">{t('nav.demoAdmin')}</Link></p>}</div>
       </form>
     </section>
   )

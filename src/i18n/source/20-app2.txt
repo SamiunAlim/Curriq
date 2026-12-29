@@ -10,7 +10,7 @@ coach.has || Skills now || বর্তমান দক্ষতা
 coach.interests || Interests || আগ্রহ
 coach.city || Wants to work in || যে শহরে কাজ করতে চান
 coach.consentOk || Consent to use this profile is on record. || এই প্রোফাইল ব্যবহারের সম্মতি নেওয়া আছে।
-coach.consentAsk || I agree that CurriQ uses this profile to make a learning plan. I can withdraw this at any time in Settings. || শেখার পরিকল্পনা তৈরিতে CurriQ এই প্রোফাইল ব্যবহার করবে, এতে আমি সম্মত। সেটিংস থেকে যেকোনো সময় সম্মতি ফিরিয়ে নিতে পারি।
+coach.consentAsk || I agree that estudios uses this profile to make a learning plan. I can withdraw this at any time in Settings. || শেখার পরিকল্পনা তৈরিতে estudios এই প্রোফাইল ব্যবহার করবে, এতে আমি সম্মত। সেটিংস থেকে যেকোনো সময় সম্মতি ফিরিয়ে নিতে পারি।
 coach.make || Make my plan || আমার পরিকল্পনা তৈরি করুন
 coach.making || Reading local job ads || স্থানীয় বিজ্ঞাপন দেখা হচ্ছে
 coach.gaps || Your top 5 skill gaps in {{city}} || {{city}} শহরে আপনার শীর্ষ ৫ ঘাটতি
@@ -48,12 +48,12 @@ out.summarise || Summarise these results || ফলাফলের সারা�
 out.emptyTitle || No graduates in this view || এই দৃশ্যে কোনো স্নাতক নেই
 out.emptyBody || Choose another batch, program or city. || অন্য ব্যাচ, প্রোগ্রাম বা শহর বেছে নিন।
 set.title || Settings || সেটিংস
-set.lede || Your language, your consent and what CurriQ remembers about you. || আপনার ভাষা, সম্মতি এবং CurriQ আপনার সম্পর্কে যা মনে রাখে।
+set.lede || Your language, your consent and what estudios remembers about you. || আপনার ভাষা, সম্মতি এবং estudios আপনার সম্পর্কে যা মনে রাখে।
 set.language || Language || ভাষা
 set.consent || Consent || সম্মতি
-set.consentBody || CurriQ uses your profile only while this is on. || এটি চালু থাকলেই শুধু CurriQ আপনার প্রোফাইল ব্যবহার করে।
+set.consentBody || estudios uses your profile only while this is on. || এটি চালু থাকলেই শুধু estudios আপনার প্রোফাইল ব্যবহার করে।
 set.consentLabel || Use my profile for coaching || কোচিংয়ে আমার প্রোফাইল ব্যবহার করুন
-set.memory || What CurriQ remembers || CurriQ যা মনে রাখে
+set.memory || What estudios remembers || estudios যা মনে রাখে
 set.memoryBody || Your last 20 actions and your preferences, kept for 90 days in this browser. || আপনার শেষ ২০টি কাজ ও পছন্দ, এই ব্রাউজারে ৯০ দিন রাখা হয়।
 set.memoryEmpty || Nothing is stored for {{name}}. || {{name}}-এর জন্য কিছু সংরক্ষিত নেই।
 set.plans || {{n}} saved coaching plan(s) || {{n}}টি সংরক্ষিত পরিকল্পনা

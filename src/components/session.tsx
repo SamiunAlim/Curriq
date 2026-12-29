@@ -5,7 +5,7 @@ import { useFmt } from '@/hooks/useFmt'
 import { can, personaForPath, PERSONAS, type Permission, type Persona, type Session } from '@/lib/session'
 import type { Family } from '@/lib/types'
 
-const KEY = 'curriq.session'
+const KEY = 'estudios.session'
 const load = (): Session => {
   try { const s = JSON.parse(localStorage.getItem(KEY) ?? 'null') as Session | null; if (s?.mode === 'chosen' && s.persona?.role in PERSONAS) return s } catch { /* unreadable */ }
   return { mode: 'auto', persona: PERSONAS.dept_head }

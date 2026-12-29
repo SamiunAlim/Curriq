@@ -12,7 +12,7 @@ export default function Architecture() {
     <div className="page grid gap-8">
       <div><PageHead title={t('arch.title')} lede={t('arch.lede')} synthetic={false} /></div>
       <Card><CardTitle className="text-2xl">{t('arch.system')}</CardTitle><div className="mt-5"><Diagram label={t('arch.system')} width={1000} height={330}
-        nodes={[n('ads', 0, 0, undefined, false), n('ui', 0, 128, 'green'), n('db', 0, 256), n('harness', 266, 128, 'green'), n('api', 532, 128), n('model', 798, 128), n('rules', 266, 256, 'amber'), n('human', 266, 0, 'dark')]}
+        nodes={[n('ads', 0, 0, undefined, false), n('ui', 0, 128, 'brand'), n('db', 0, 256), n('harness', 266, 128, 'brand'), n('api', 532, 128), n('model', 798, 128), n('rules', 266, 256, 'gold'), n('human', 266, 0, 'dark')]}
         edges={[['ads', 'ui', 'b', 't'], ['ui', 'db', 'b', 't'], ['ui', 'harness'], ['harness', 'api'], ['api', 'model'], ['rules', 'harness', 't', 'b'], ['harness', 'human', 't', 'b']]} /></div></Card>
       <Card><CardTitle className="text-2xl">{t('arch.agents')}</CardTitle><Table label={t('arch.agents')} className="mt-3"><thead><tr><Th>{t('arch.agent')}</Th><Th>{t('arch.job')}</Th><Th>{t('arch.gets')}</Th><Th>{t('arch.returns')}</Th></tr></thead><tbody>{[0, 1, 2, 3, 4, 5].map((i) => <tr key={i}><Td className="min-w-40 font-semibold">{t(`arch.a.${i}.n`)}</Td><Td className="min-w-48">{t(`arch.a.${i}.job`)}</Td><Td className="min-w-44">{t(`arch.a.${i}.gets`)}</Td><Td className="min-w-44">{t(`arch.a.${i}.returns`)}</Td></tr>)}</tbody></Table></Card>
       <div className="grid gap-5 md:grid-cols-2">

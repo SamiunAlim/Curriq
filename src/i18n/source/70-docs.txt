@@ -35,7 +35,7 @@ docs.d.1.b || Sample ads are dated from today, so the 90-day window always has d
 docs.d.2.t || Nine programs, three per city || নয়টি প্রোগ্রাম, প্রতি শহরে তিনটি
 docs.d.2.b || Each city has CSE, BBA and Electrical, so cities can be compared. The short links open the Dhaka programs. || প্রতি শহরে সিএসই, বিবিএ ও ইলেকট্রিক্যাল আছে, তাই শহর তুলনা করা যায়। ছোট লিংকে ঢাকার প্রোগ্রাম খোলে।
 docs.d.3.t || Changes stay inside the credit plan || পরিবর্তন ক্রেডিট পরিকল্পনার মধ্যেই থাকে
-docs.d.3.b || CurriQ first replaces or adds a course outcome. It suggests a new 3-credit course only when the gap is 45 or more and R6 allows it. || CurriQ আগে কোর্সের ফলাফল বদলায় বা যোগ করে। ঘাটতি ৪৫ বা বেশি হলে এবং R6 অনুমতি দিলে তবেই নতুন ৩ ক্রেডিটের কোর্স প্রস্তাব করে।
+docs.d.3.b || estudios first replaces or adds a course outcome. It suggests a new 3-credit course only when the gap is 45 or more and R6 allows it. || estudios আগে কোর্সের ফলাফল বদলায় বা যোগ করে। ঘাটতি ৪৫ বা বেশি হলে এবং R6 অনুমতি দিলে তবেই নতুন ৩ ক্রেডিটের কোর্স প্রস্তাব করে।
 docs.d.4.t || Overridden changes go into the PDF || পরিবর্তিত সুপারিশও পিডিএফে যায়
 docs.d.4.b || An override is the head's own version, so the PDF includes it and says so. || পরিবর্তিত সুপারিশ বিভাগীয় প্রধানের নিজের সংস্করণ, তাই পিডিএফে তা উল্লেখসহ থাকে।
 docs.d.5.t || The PDF is in English || পিডিএফ ইংরেজিতে
@@ -52,9 +52,11 @@ docs.d.10.t || Claude is the live model || লাইভ মডেল Claude
 docs.d.10.b || The server function calls Claude Opus 5.6 when a key is set. That model keeps requests for 30 days, so production use needs an agreement on this. || কী দেওয়া থাকলে সার্ভার ফাংশন Claude Opus 5.6 ব্যবহার করে। মডেলটি অনুরোধ ৩০ দিন রাখে, তাই বাস্তব ব্যবহারে এ নিয়ে সম্মতি দরকার।
 docs.d.11.t || Sign-up form stays local || সাইন-আপ ফরম স্থানীয়
 docs.d.11.b || There is no database, so a request is saved in the visitor's browser and the form says so. || কোনো ডেটাবেস নেই, তাই অনুরোধ দর্শনার্থীর ব্রাউজারে থাকে এবং ফরমে তা লেখা আছে।
+docs.d.12.t || Name and colours || নাম ও রং
+docs.d.12.b || The site is called estudios and uses burgundy, cream and white. Red and gold mark warnings and urgent items, so they keep their meaning. || সাইটের নাম estudios, রং বারগান্ডি, ক্রিম ও সাদা। লাল ও সোনালি রং সতর্কতা ও জরুরি বিষয় বোঝায়, তাই এগুলোর অর্থ একই থাকে।
 docs.q.0.q || Is any of this data real? || এখানকার কোনো তথ্য কি আসল?
 docs.q.0.a || No. Every person, employer, institution and job ad is synthetic. The course links are real. || না। প্রতিটি ব্যক্তি, নিয়োগকর্তা, প্রতিষ্ঠান ও বিজ্ঞাপন কৃত্রিম। কোর্সের লিংকগুলো আসল।
-docs.q.1.q || Can CurriQ change our syllabus? || CurriQ কি আমাদের সিলেবাস বদলাতে পারে?
+docs.q.1.q || Can estudios change our syllabus? || estudios কি আমাদের সিলেবাস বদলাতে পারে?
 docs.q.1.a || No. It drafts proposals. Your academic council approves them. || না। এটি প্রস্তাবের খসড়া করে। অনুমোদন দেয় আপনার একাডেমিক কাউন্সিল।
 docs.q.2.q || What does "Rule-based fallback" mean? || "নিয়মভিত্তিক বিকল্প" মানে কী?
 docs.q.2.a || The live AI was off, too slow or gave an invalid answer, so fixed rules produced the result. || লাইভ এআই বন্ধ, খুব ধীর বা ভুল উত্তর দিয়েছে, তাই নির্দিষ্ট নিয়মে ফল তৈরি হয়েছে।

@@ -84,7 +84,7 @@ export default function EmployerNew() {
             <Field label={t('intake.employer')} error={err(errors.employer_id?.message)}>{(a) => <Select {...a} {...register('employer_id')}><option value="">–</option>{employers?.map((e) => <option key={e.id} value={e.id}>{e.name}, {t(`city.${e.city}`)}</option>)}</Select>}</Field>
             <Field label={t('intake.jobTitle')} error={err(errors.title?.message)}>{(a) => <Input {...a} {...register('title')} autoComplete="off" />}</Field>
             <Field label={t('intake.text')} hint={t('intake.textHint')} error={err(errors.text?.message)}>{(a) => <Textarea {...a} {...register('text')} rows={7} />}</Field>
-            <Field label={t('intake.file')} error={fileError || undefined}>{(a) => <Input {...a} type="file" accept=".pdf,.txt" onChange={(e) => { void upload(e.target.files?.[0]); e.target.value = '' }} className="file:mr-3 file:rounded-full file:border-0 file:bg-green-soft file:px-3 file:py-1 file:font-semibold file:text-green" />}</Field>
+            <Field label={t('intake.file')} error={fileError || undefined}>{(a) => <Input {...a} type="file" accept=".pdf,.txt" onChange={(e) => { void upload(e.target.files?.[0]); e.target.value = '' }} className="file:mr-3 file:rounded-full file:border-0 file:bg-cream file:px-3 file:py-1 file:font-semibold file:text-brand" />}</Field>
             <Button type="submit" variant="cta" disabled={isSubmitting || !allowed}>{t(isSubmitting ? 'intake.extracting' : 'intake.extract')}</Button>
           </form>
         </Card>
@@ -93,14 +93,14 @@ export default function EmployerNew() {
           {!isSubmitting && !out && <Empty title={t('intake.emptyTitle')} body={t('intake.emptyBody')} />}
           {result && out && (
             <AIInsight heading={out.measurable ? t('intake.found', { n: f.n(out.skills.length) }) : t('intake.none')} explanation={out.explanation} confidence={out.confidence} ruleIds={[...new Set([...out.rule_ids, ...(result.mapper?.output.rule_ids ?? [])])].sort()} recordIds={out.record_ids} fallback={result.parser.fallback} needsHuman={result.parser.needsHuman && !done}
-              actions={done ? <div role="status" className="grid gap-2"><p className="font-semibold text-green">{t(`intake.done.${done.kind}`, { n: f.n(done.sources) })}</p><Button asChild size="sm" variant="outline" className="justify-self-start"><Link to="/app/employers">{t('intake.seeAds')}</Link></Button></div> : <Button onClick={approve} disabled={!allowed}><Check aria-hidden />{t('intake.approve')}</Button>}>
+              actions={done ? <div role="status" className="grid gap-2"><p className="font-semibold text-brand">{t(`intake.done.${done.kind}`, { n: f.n(done.sources) })}</p><Button asChild size="sm" variant="outline" className="justify-self-start"><Link to="/app/employers">{t('intake.seeAds')}</Link></Button></div> : <Button onClick={approve} disabled={!allowed}><Check aria-hidden />{t('intake.approve')}</Button>}>
               {out.measurable ? (
                 <Table label={t('intake.found', { n: f.n(out.skills.length) })}>
                   <thead><tr><Th>{t('common.skill')}</Th><Th>{t('intake.inAd')}</Th><Th>{t('insight.confidence')}</Th><Th>{t('intake.taught', { program: t(`family.${out.program_family}`) })}</Th><Th><span className="sr-only">{t('intake.remove', { skill: '' })}</span></Th></tr></thead>
                   <tbody>{out.skills.filter((s) => !skipped.includes(s.skill_id)).map((s) => { const m = result.mapper?.output.mappings.find((x) => x.skill_id === s.skill_id); return (
                     <tr key={s.skill_id} data-testid="extracted"><Td className="font-semibold">{name(s.skill_id)}</Td><Td className="text-muted">{s.evidence_text}</Td><Td className="num">{f.pct(s.confidence * 100)}</Td><Td>{m?.coverage_level === 1 ? <Badge tone="watch">{t('intake.full')}</Badge> : m?.coverage_level === 0.5 ? <Badge tone="important">{t('intake.half')}</Badge> : <Badge tone="bad">{t('intake.not')}</Badge>}</Td><Td>{!done && <button type="button" aria-label={t('intake.remove', { skill: name(s.skill_id) })} onClick={() => setSkipped((x) => [...x, s.skill_id])} className="-my-2 grid size-11 place-items-center rounded-full hover:bg-paper"><X className="size-4" /></button>}</Td></tr>) })}</tbody>
                 </Table>) : <p className="text-sm">{t('intake.noneBody')}</p>}
-              {!!out.unknown.length && <div className="mt-3 rounded-xl bg-amber-soft p-3 text-sm"><p className="font-semibold">{t('intake.unknown')}: {out.unknown.join(', ')}</p><p>{t('intake.unknownBody')}</p></div>}
+              {!!out.unknown.length && <div className="mt-3 rounded-xl bg-gold-soft p-3 text-sm"><p className="font-semibold">{t('intake.unknown')}: {out.unknown.join(', ')}</p><p>{t('intake.unknownBody')}</p></div>}
             </AIInsight>)}
         </div>
       </div>

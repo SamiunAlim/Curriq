@@ -24,7 +24,7 @@ export default function DataPage() {
   const f = useFmt()
   const ready = useReady()
   const counts = useLiveQuery(async () => { if (ready !== 'ready') return undefined; return Object.fromEntries(await Promise.all(Object.keys(TABLES).map(async (k) => [k, await db.table(k).count()]))) as Record<string, number> }, [ready])
-  const node = ([id, x, y]: [string, number, number]): Node => ({ id, x, y, title: id, tone: id === 'recommendations' ? 'green' : id === 'audit_log' ? 'dark' : undefined })
+  const node = ([id, x, y]: [string, number, number]): Node => ({ id, x, y, title: id, tone: id === 'recommendations' ? 'brand' : id === 'audit_log' ? 'dark' : undefined })
   const nodes = [...POS, ['students', 240, 350] as [string, number, number], ['graduates', 480, 350] as [string, number, number], ['links', 0, 350] as [string, number, number]].map(node)
   const edges: Edge[] = [...EDGES.filter(([a, b]) => !(a === 'skills' && b === 'courses') && !(a === 'programs' && b === 'graduates')), ['skills', 'courses', 'r', 't'], ['programs', 'graduates', 'b', 'l']].filter(([a, b]) => !(a === 'courses' && b === 'recommendations')) as Edge[]
   edges.push(['courses', 'recommendations', 't', 'b'])
@@ -32,7 +32,7 @@ export default function DataPage() {
     <div className="page grid gap-8">
       <div><PageHead title={t('data.title')} lede={t('data.lede')} /></div>
       <Card><CardTitle className="text-2xl">{t('data.lineage')}</CardTitle><CardDescription>{t('data.lineageBody')}</CardDescription>
-        <ol className="mt-5 grid gap-x-3 gap-y-4 sm:grid-cols-2 lg:grid-cols-6">{[0, 1, 2, 3, 4, 5].map((i) => <li key={i} className="border-t-4 border-green pt-3"><p className="font-semibold"><span className="text-muted">{f.n(i + 1)}. </span>{t(`data.steps.${i}.t`)}</p><p className="mt-1 text-sm text-muted">{t(`data.steps.${i}.b`)}</p></li>)}</ol></Card>
+        <ol className="mt-5 grid gap-x-3 gap-y-4 sm:grid-cols-2 lg:grid-cols-6">{[0, 1, 2, 3, 4, 5].map((i) => <li key={i} className="border-t-4 border-brand pt-3"><p className="font-semibold"><span className="text-muted">{f.n(i + 1)}. </span>{t(`data.steps.${i}.t`)}</p><p className="mt-1 text-sm text-muted">{t(`data.steps.${i}.b`)}</p></li>)}</ol></Card>
       <Card><CardTitle className="text-2xl">{t('data.model')}</CardTitle><CardDescription>{t('data.modelBody')}</CardDescription><div className="mt-4"><Diagram label={t('data.model')} width={890} height={420} nodes={nodes} edges={edges} /></div></Card>
       <Card><CardTitle className="text-2xl">{t('data.fields')}</CardTitle><Table label={t('data.fields')} className="mt-3"><thead><tr><Th>{t('data.table')}</Th><Th>{t('data.purpose')}</Th><Th>{t('data.fieldList')}</Th><Th>{t('data.rows')}</Th></tr></thead><tbody>{Object.entries(TABLES).map(([k, list]) => <tr key={k}><Td className="font-mono text-xs font-semibold">{k}</Td><Td className="min-w-48">{t(`data.t.${k}`)}</Td><Td className="min-w-72 font-mono text-xs text-muted">{list.join(', ')}</Td><Td className="num">{f.n(counts?.[k])}</Td></tr>)}</tbody></Table></Card>
       <div className="grid gap-5 md:grid-cols-2">

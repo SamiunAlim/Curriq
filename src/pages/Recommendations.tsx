@@ -94,7 +94,7 @@ export default function Recommendations() {
               </div>}
             </Card>
           </li>) })}</ol>)}
-      {!!monitor.length && <Card className="mt-6"><CardTitle>{t('rec.monitor')}</CardTitle><p className="mt-1 text-sm text-muted">{t('rec.monitorBody')}</p><ul className="mt-3 flex flex-wrap gap-2 text-sm">{monitor.slice(0, 14).map((m) => <li key={m.skill_id} className="rounded-full border border-dashed border-[#8A8371] px-3 py-1">{name(m.skill_id)}: {t('common.ads', { n: f.n(m.ads) })}</li>)}</ul></Card>}
+      {!!monitor.length && <Card className="mt-6"><CardTitle>{t('rec.monitor')}</CardTitle><p className="mt-1 text-sm text-muted">{t('rec.monitorBody')}</p><ul className="mt-3 flex flex-wrap gap-2 text-sm">{monitor.slice(0, 14).map((m) => <li key={m.skill_id} className="rounded-full border border-dashed border-dash px-3 py-1">{name(m.skill_id)}: {t('common.ads', { n: f.n(m.ads) })}</li>)}</ul></Card>}
       {ask && <ReasonDialog key={ask.rec.id + ask.to} open onOpenChange={(o) => !o && setAsk(null)} title={t(ask.to === 'Overridden' ? 'rec.overrideTitle' : 'rec.rejectTitle')} submitLabel={t(ask.to === 'Overridden' ? 'insight.override' : 'rec.reject')}
         edited={ask.to === 'Overridden' ? { label: t('rec.edited'), value: text(ask.rec) } : undefined} onSubmit={(reason, edited) => act(ask.rec, ask.to, { reason, ...(ask.to === 'Overridden' && edited.trim() !== text(ask.rec) ? { edited } : {}) })} />}
     </div>

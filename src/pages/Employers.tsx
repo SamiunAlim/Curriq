@@ -44,7 +44,7 @@ export default function Employers() {
             <p className="text-sm text-muted">{emp.get(a.employer_id)?.name}, {t(`city.${a.city}`)}. {f.date(a.posted_at)}</p>
             <p className="mt-2 flex flex-wrap gap-1.5"><Badge tone={a.sources.length > 1 ? 'warn' : 'neutral'} title={a.sources.join(', ')}>{a.sources.length > 1 ? t('emp.sources', { n: f.n(a.sources.length) }) : t('emp.source1')}</Badge>{a.language !== 'en' && <Badge>{t(`emp.lang.${a.language}`)}</Badge>}{a.status === 'no_skills' && <Badge tone="bad">{t('emp.noSkills')}</Badge>}</p>
             {a.status === 'no_skills' ? <p className="mt-2 text-sm">{t('emp.excluded')} (R1)</p> : <p className="mt-2 text-sm">{a.skill_ids.map(name).join(', ')}</p>}
-            <details className="mt-1"><summary className="inline-flex min-h-11 items-center text-sm font-semibold text-green">{t('emp.original')}</summary><p className="rounded-xl bg-paper p-3 text-sm" lang={a.language === 'en' ? 'en' : 'bn'}>{a.text}</p></details>
+            <details className="mt-1"><summary className="inline-flex min-h-11 items-center text-sm font-semibold text-brand">{t('emp.original')}</summary><p className="rounded-xl bg-paper p-3 text-sm" lang={a.language === 'en' ? 'en' : 'bn'}>{a.text}</p></details>
           </Card></li>))}</ul>}
       {rows.length > limit && <div className="mt-5 text-center"><Button variant="outline" onClick={() => setLimit((l) => l + 24)}>{t('emp.more')}</Button></div>}
       <h2 className="mb-3 mt-10 text-2xl">{t('emp.employers')}</h2>

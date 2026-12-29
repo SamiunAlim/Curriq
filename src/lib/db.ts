@@ -12,7 +12,7 @@ export interface CoachRow { id?: number; student_id: string; plan: unknown; lang
 export interface Signup { id?: number; name: string; email: string; organisation: string; role: string; created_at: string }
 export interface MetaRow { key: string; value: unknown }
 
-class CurriqDb extends Dexie {
+class AppDb extends Dexie {
   institutions!: Table<Institution, string>; programs!: Table<Program, string>; courses!: Table<Course, string>
   employers!: Table<Employer, string>; job_ads!: Table<JobAd, string>; skills!: Table<Skill, string>
   students!: Table<Student, string>; graduates!: Table<Graduate, string>; links!: Table<CourseLink, string>
@@ -21,7 +21,7 @@ class CurriqDb extends Dexie {
   candidates!: Table<SkillCandidate, string>; memory!: Table<MemoryRow, number>; coach_history!: Table<CoachRow, number>
   signups!: Table<Signup, number>; meta!: Table<MetaRow, string>
   constructor() {
-    super('curriq')
+    super('estudios')
     this.version(1).stores({
       institutions: 'id', programs: 'id, slug', courses: 'id, program_id', employers: 'id, city', job_ads: 'id, status, program_family, city',
       skills: 'id, group', students: 'id', graduates: 'id, program_id, batch', links: 'id', recommendations: 'id, program_id, status',
@@ -30,7 +30,7 @@ class CurriqDb extends Dexie {
     })
   }
 }
-export const db = new CurriqDb()
+export const db = new AppDb()
 
 // The audit log is append-only. Only a full demo reset may clear it.
 let resetting = false
@@ -95,6 +95,8 @@ let ready: Promise<void> | null = null
 /** Opens the local database and loads the seed on the first visit. */
 export function ensureReady(): Promise<void> {
   ready ??= (async () => {
+    // The site had another name before. Its old local data must not stay behind where no page can delete it.
+    void Dexie.delete('curriq').catch(() => undefined)
     await db.open()
     if (!(await db.meta.get('seeded'))) await seed()
     // Seed dates are relative to today, so returning visitors still see a current demo.

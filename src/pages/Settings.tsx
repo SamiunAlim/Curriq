@@ -26,8 +26,8 @@ export default function SettingsPage() {
     memory: await db.memory.where('user').equals(persona.name).toArray(), plans: student ? await db.coach_history.where('student_id').equals(student).toArray() : [], profile: student ? await db.students.get(student) : undefined,
   }), [persona.name, student])
   const memory: MemoryRow[] = data?.memory ?? []
-  const json = () => download(new Blob([JSON.stringify({ persona, profile: data?.profile, memory, plans: data?.plans }, null, 2)], { type: 'application/json' }), 'curriq-my-data.json')
-  const csv = () => download(new Blob([['kind', 'key', 'value', 'created_at'].join(','), ...memory.map((m) => [m.kind, m.key, m.value, m.created_at].map(cell).join(',')), ...(data?.plans ?? []).map((p) => ['plan', p.lang, JSON.stringify(p.plan), p.created_at].map(cell).join(','))].map((l) => l + '\n'), { type: 'text/csv' }), 'curriq-my-data.csv')
+  const json = () => download(new Blob([JSON.stringify({ persona, profile: data?.profile, memory, plans: data?.plans }, null, 2)], { type: 'application/json' }), 'estudios-my-data.json')
+  const csv = () => download(new Blob([['kind', 'key', 'value', 'created_at'].join(','), ...memory.map((m) => [m.kind, m.key, m.value, m.created_at].map(cell).join(',')), ...(data?.plans ?? []).map((p) => ['plan', p.lang, JSON.stringify(p.plan), p.created_at].map(cell).join(','))].map((l) => l + '\n'), { type: 'text/csv' }), 'estudios-my-data.csv')
   const wipe = async () => {
     try {
       await db.memory.where('user').equals(persona.name).delete()
@@ -44,7 +44,7 @@ export default function SettingsPage() {
       <div className="grid gap-5 md:grid-cols-2">
         <Card><CardTitle>{t('set.language')}</CardTitle><LanguageToggle className="mt-4" /></Card>
         <Card><CardTitle>{t('set.consent')}</CardTitle><CardDescription>{t('set.consentBody')}</CardDescription>
-          {data?.profile ? <label className="mt-3 flex min-h-11 items-center gap-3 font-medium"><input type="checkbox" className="size-5 accent-green" checked={data.profile.consent} onChange={(e) => void consent(e.target.checked)} />{t('set.consentLabel')}</label> : <p className="mt-3 text-sm">{t('set.studentOnly')}</p>}</Card>
+          {data?.profile ? <label className="mt-3 flex min-h-11 items-center gap-3 font-medium"><input type="checkbox" className="size-5 accent-brand" checked={data.profile.consent} onChange={(e) => void consent(e.target.checked)} />{t('set.consentLabel')}</label> : <p className="mt-3 text-sm">{t('set.studentOnly')}</p>}</Card>
         <Card className="md:col-span-2" data-tour="memory"><CardTitle>{t('set.memory')}</CardTitle><CardDescription>{t('set.memoryBody')}</CardDescription>
           {!memory.length ? <p className="mt-4 text-sm">{t('set.memoryEmpty', { name: personaName(persona) })}</p> : <Table label={t('set.memory')} className="mt-3"><thead><tr><Th>{t('common.time')}</Th><Th>{t('audit.action')}</Th><Th>{t('audit.entity')}</Th></tr></thead><tbody>{[...memory].reverse().map((m) => <tr key={m.id}><Td>{f.time(m.created_at)}</Td><Td>{m.key}</Td><Td className="font-mono text-xs">{m.value}</Td></tr>)}</tbody></Table>}
           {!!data?.plans.length && <p className="mt-3 text-sm font-medium">{t('set.plans', { n: f.n(data.plans.length) })}</p>}

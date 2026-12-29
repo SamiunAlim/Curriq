@@ -79,7 +79,7 @@ export default function Coach() {
               <div><dt className="font-semibold">{t('coach.has')}</dt><dd className="mt-1 flex flex-wrap gap-1.5">{student.skill_ids.map((s) => <Badge key={s} tone="watch">{name(s)}</Badge>)}</dd></div>
               <div><dt className="font-semibold">{t('coach.city')}</dt><dd>{city}</dd></div>
             </dl>
-            <div className="mt-4 border-t border-line pt-4 text-sm">{student.consent ? <p className="text-muted">{t('coach.consentOk')}</p> : <label className="flex items-start gap-3"><input type="checkbox" checked={agree} onChange={(e) => setAgree(e.target.checked)} className="mt-1 size-5 accent-green" />{t('coach.consentAsk')}</label>}</div>
+            <div className="mt-4 border-t border-line pt-4 text-sm">{student.consent ? <p className="text-muted">{t('coach.consentOk')}</p> : <label className="flex items-start gap-3"><input type="checkbox" checked={agree} onChange={(e) => setAgree(e.target.checked)} className="mt-1 size-5 accent-brand" />{t('coach.consentAsk')}</label>}</div>
             <Button variant="cta" className="mt-4 w-full" data-tour="make-plan" disabled={busy || !allowed || (!student.consent && !agree)} onClick={make}><Sparkles aria-hidden />{t(busy ? 'coach.making' : 'coach.make')}</Button>
           </Card>
           {!!history.length && <Card><h2 className="font-sans text-base font-semibold">{t('coach.history')}</h2><ul className="mt-2 text-sm text-muted">{history.slice(-5).reverse().map((h) => <li key={h.id}>{f.time(h.created_at)}</li>)}</ul></Card>}
@@ -89,14 +89,14 @@ export default function Coach() {
           {none && <Empty title={t('insight.noEvidence')} body={t('demand.emptyBody')} />}
           {!busy && !current && !none && <Empty title={t('coach.emptyTitle')} body={t('coach.emptyBody', { city })} />}
           {current && o && <AIInsight heading={t('coach.gaps', { city })} explanation={current.result.fallback ? t(current.context.low ? 'ai.coach.low' : 'ai.coach.explain', { ads: f.n(current.context.totalAds) }) : o.explanation} confidence={o.confidence} ruleIds={o.rule_ids} recordIds={o.record_ids} fallback={current.result.fallback} needsHuman={current.result.needsHuman} decisionId={current.result.decisionId}>
-            <ol className="divide-y divide-line" data-testid="gaps">{current.context.gaps.map((g, i) => <li key={g.skill_id} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-2.5"><span className="num w-5 font-display text-xl text-red">{f.n(i + 1)}</span><strong className="flex-1">{name(g.skill_id)}</strong><span className="text-sm text-muted">{t('coach.gapAds', { n: f.n(g.ads), d: f.n(g.demand) })}</span>{g.low && <LowBadge />}</li>)}</ol>
+            <ol className="divide-y divide-line" data-testid="gaps">{current.context.gaps.map((g, i) => <li key={g.skill_id} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-2.5"><span className="num w-5 font-display text-xl text-brand">{f.n(i + 1)}</span><strong className="flex-1">{name(g.skill_id)}</strong><span className="text-sm text-muted">{t('coach.gapAds', { n: f.n(g.ads), d: f.n(g.demand) })}</span>{g.low && <LowBadge />}</li>)}</ol>
             <CardTitle className="mt-6">{t('coach.plan')}</CardTitle>
             <ol className="mt-3 grid gap-3" data-testid="plan">{o.steps.map((s, i) => (
               <li key={i} className="rounded-xl border border-line bg-paper/70 p-4">
-                <p className="text-sm font-semibold text-green">{t('coach.weeks', { a: f.n(s.week_from), b: f.n(s.week_to) })}</p>
+                <p className="text-sm font-semibold text-brand">{t('coach.weeks', { a: f.n(s.week_from), b: f.n(s.week_to) })}</p>
                 <p className="mt-0.5 font-semibold">{current.result.fallback ? t(`coach.step.${i}`, { skills: names(s.skill_ids) }) : s.title}</p>
                 <p className="mt-1 text-sm text-muted">{current.result.fallback ? t(`coach.detail.${i}`) : s.detail}</p>
-                <ul className="mt-1">{s.link_ids.map((l) => current.context.links.find((x) => x.id === l)).map((l) => l && <li key={l.id}><a href={l.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-green underline underline-offset-4"><ExternalLink className="size-4 shrink-0" aria-hidden />{l.title}, {l.provider}</a> <span className="text-xs text-muted">{t('coach.free')}</span></li>)}</ul>
+                <ul className="mt-1">{s.link_ids.map((l) => current.context.links.find((x) => x.id === l)).map((l) => l && <li key={l.id}><a href={l.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-brand underline underline-offset-4"><ExternalLink className="size-4 shrink-0" aria-hidden />{l.title}, {l.provider}</a> <span className="text-xs text-muted">{t('coach.free')}</span></li>)}</ul>
               </li>))}</ol>
             <p className="mt-4 text-sm text-muted">{t('coach.noPromise')}</p>
           </AIInsight>}

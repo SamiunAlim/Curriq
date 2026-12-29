@@ -6,7 +6,7 @@ import { checkCredits, withoutOutcome } from './rules'
 export const exportable = (r: Recommendation) => r.status === 'Approved' || r.status === 'Overridden' || r.status === 'Exported'
 
 /** The PDF fonts have no Bangla letters, so Bangla text is pointed to instead of printed as broken symbols. */
-const pdfText = (s: string, id: string) => (/[^\u0000-\u00ff\u2013\u2014\u2018-\u201d]/.test(s) ? `[Written in Bangla. See ${id} in CurriQ.]` : s)
+const pdfText = (s: string, id: string) => (/[^\u0000-\u00ff\u2013\u2014\u2018-\u201d]/.test(s) ? `[Written in Bangla. See ${id} in estudios.]` : s)
 
 export function coursesAfter(courses: Course[], recs: Recommendation[]): Course[] {
   return recs.reduce((list, r) => (r.change.kind === 'replace_outcome' && r.change.replaced_co && !r.edited_proposal
@@ -19,16 +19,16 @@ export interface ProposalInput { program: Program; institution: Institution; cou
 export async function proposalPdf(i: ProposalInput): Promise<{ blob: Blob; name: string }> {
   const [{ jsPDF }, { default: autoTable }] = await Promise.all([import('jspdf'), import('jspdf-autotable')])
   const doc = new jsPDF({ unit: 'pt', format: 'a4' })
-  const green: [number, number, number] = [0, 106, 78]
+  const brand: [number, number, number] = [101, 19, 42]
   const width = doc.internal.pageSize.getWidth()
   const last = () => (doc as unknown as { lastAutoTable: { finalY: number } }).lastAutoTable.finalY
-  const heading = (s: string, y: number) => { doc.setFont('times', 'bold').setFontSize(14).setTextColor(...green).text(s, 40, y); doc.setTextColor(16, 35, 28).setFont('helvetica', 'normal').setFontSize(10) }
-  doc.setFont('times', 'bold').setFontSize(22).setTextColor(...green).text('Curriculum change proposal', 40, 56)
-  doc.setFont('helvetica', 'normal').setFontSize(10).setTextColor(16, 35, 28)
+  const heading = (s: string, y: number) => { doc.setFont('times', 'bold').setFontSize(14).setTextColor(...brand).text(s, 40, y); doc.setTextColor(38, 10, 16).setFont('helvetica', 'normal').setFontSize(10) }
+  doc.setFont('times', 'bold').setFontSize(22).setTextColor(...brand).text('Curriculum change proposal', 40, 56)
+  doc.setFont('helvetica', 'normal').setFontSize(10).setTextColor(38, 10, 16)
   doc.text([`${i.program.name}, ${i.institution.name}`, `Prepared by ${i.by} on ${new Date().toLocaleDateString('en-GB')}`, 'Draft for the academic council. No syllabus has been changed (R7). All data is synthetic demo data.'], 40, 76)
   heading('1. Changes for approval', 130)
   autoTable(doc, {
-    startY: 140, theme: 'grid', headStyles: { fillColor: green }, styles: { fontSize: 8.5, cellPadding: 5 }, columnStyles: { 0: { cellWidth: 18 }, 1: { cellWidth: 78 }, 3: { cellWidth: 130 }, 4: { cellWidth: 44 }, 5: { cellWidth: 82 } },
+    startY: 140, theme: 'grid', headStyles: { fillColor: brand }, styles: { fontSize: 8.5, cellPadding: 5 }, columnStyles: { 0: { cellWidth: 18 }, 1: { cellWidth: 78 }, 3: { cellWidth: 130 }, 4: { cellWidth: 44 }, 5: { cellWidth: 82 } },
     head: [['#', 'Skill', 'Change', 'Evidence', 'Credits', 'Decision']],
     body: i.recs.map((r, n) => [String(n + 1), i.skills.get(r.skill_id)?.name_en ?? r.skill_id, pdfText(r.edited_proposal ?? r.proposal, r.id),
       `Demand index ${r.demand}, coverage ${r.coverage}, gap score ${r.gap_score}. ${r.supporting_ads} ads, for example ${r.evidence.filter((e) => e.startsWith('AD')).slice(0, 3).join(', ')}.`, r.credit_impact ? `+${r.credit_impact}` : '0',
@@ -44,12 +44,12 @@ export async function proposalPdf(i: ProposalInput): Promise<{ blob: Blob; name:
   if (y > 640) { doc.addPage(); y = 50 }
   heading('3. Program Outcome coverage after the changes (R5)', y)
   const po = poTable(coursesAfter(i.courses, i.recs))
-  autoTable(doc, { startY: y + 10, theme: 'grid', headStyles: { fillColor: green }, styles: { fontSize: 8.5, cellPadding: 3.5 }, head: [['Outcome', 'Required courses', 'Status']], body: po.map((p) => [p.po, p.courses.join(', ') || 'none', p.courses.length ? 'Covered' : 'MISSING']) })
+  autoTable(doc, { startY: y + 10, theme: 'grid', headStyles: { fillColor: brand }, styles: { fontSize: 8.5, cellPadding: 3.5 }, head: [['Outcome', 'Required courses', 'Status']], body: po.map((p) => [p.po, p.courses.join(', ') || 'none', p.courses.length ? 'Covered' : 'MISSING']) })
   y = last() + 40
   if (y > 760) { doc.addPage(); y = 70 }
   doc.text('Head of department: ______________________        Academic council: ______________________', 40, y)
-  doc.setProperties({ title: 'Curriculum change proposal', subject: i.program.name, creator: 'CurriQ demo' })
-  return { blob: doc.output('blob'), name: `curriq-proposal-${i.program.slug}.pdf` }
+  doc.setProperties({ title: 'Curriculum change proposal', subject: i.program.name, creator: 'estudios demo' })
+  return { blob: doc.output('blob'), name: `estudios-proposal-${i.program.slug}.pdf` }
 }
 export function download(blob: Blob, name: string) {
   const url = URL.createObjectURL(blob)

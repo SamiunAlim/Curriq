@@ -35,7 +35,7 @@ export default function Demand() {
         <Field label={t('demand.window')}>{(a) => <Select {...a} value={days} onChange={(e) => setDays(Number(e.target.value))}>{[30, 90, 180].map((x) => <option key={x} value={x}>{t('demand.days', { n: f.n(x) })}</option>)}</Select>}</Field>
       </div>
       {!rows.length ? <Empty title={t('demand.emptyTitle')} body={t('demand.emptyBody')} action={<Button onClick={() => { setCity('all'); setDays(90) }}>{t('common.allCities')}</Button>} /> : <>
-        {d.lowProgram && <Card className="mb-5 bg-amber-soft"><p className="font-semibold">{t('demand.lowTitle')}</p><p className="text-sm">{t('demand.lowBody', { n: f.n(d.totalAds), min: f.n(th.lowData) })}</p></Card>}
+        {d.lowProgram && <Card className="mb-5 bg-gold-soft"><p className="font-semibold">{t('demand.lowTitle')}</p><p className="text-sm">{t('demand.lowBody', { n: f.n(d.totalAds), min: f.n(th.lowData) })}</p></Card>}
         <Card data-tour="demand">
           <CardTitle>{t('demand.top', { n: f.n(rows.length) })}</CardTitle>
           <p className="mt-1 text-sm text-muted">{t('demand.basis', { n: f.n(d.totalAds) })} {t('demand.lowHint', { min: f.n(th.lowData) })}</p>
@@ -45,7 +45,7 @@ export default function Demand() {
               <tr key={r.skill_id} className="hover:bg-paper">
                 <Td className="num text-muted">{f.n(i + 1)}</Td>
                 <Td><span className="font-semibold">{name(r.skill_id)}</span><span className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs text-muted">{t(`group.${map.get(r.skill_id)?.group ?? 'software'}`)}{r.low && <LowBadge />}</span></Td>
-                <Td><div className="flex min-w-14 flex-col-reverse gap-1 sm:min-w-32 sm:flex-row sm:items-center sm:gap-2"><div className="h-2 sm:h-3 sm:flex-1"><div className="h-full rounded-r bg-[#00805A]" style={{ width: `${(r.index / max) * 100}%` }} /></div><span className="num font-semibold sm:w-12 sm:text-right">{f.n(r.index)}</span></div></Td>
+                <Td><div className="flex min-w-14 flex-col-reverse gap-1 sm:min-w-32 sm:flex-row sm:items-center sm:gap-2"><div className="h-2 sm:h-3 sm:flex-1"><div className="h-full rounded-r bg-chart-1" style={{ width: `${(r.index / max) * 100}%` }} /></div><span className="num font-semibold sm:w-12 sm:text-right">{f.n(r.index)}</span></div></Td>
                 <Td><Trend v={r.trend} label={r.trend === 'flat' ? t('demand.flat') : t(`demand.${r.trend}`, { n: f.n(Math.abs(r.change)) })} /></Td>
                 <Td className="num text-right">{f.n(r.ads)}</Td>
               </tr>))}</tbody>

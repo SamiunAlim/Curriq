@@ -42,7 +42,7 @@ function Limits({ locked }: { locked: boolean }) {
       <form noValidate onSubmit={save} className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {(Object.keys(KEYS) as (keyof Thresholds)[]).map((k) => { const m = errors[k]?.message; const [min, max, step] = RANGE[k]; return <Field key={k} label={t(`adm.${KEYS[k]}`)} hint={t(`adm.${KEYS[k]}Hint`)} error={m ? (m === 'order' ? t('adm.e.order') : t('adm.e.range', { min: f.n(min), max: f.n(max) })) : undefined}>{(a) => <Input {...a} type="number" inputMode="decimal" min={min} max={max} step={step} {...register(k, { valueAsNumber: true })} />}</Field> })}
         <div className="flex flex-wrap items-center gap-3 sm:col-span-2 lg:col-span-3"><Button type="submit" disabled={locked}>{t('common.save')}</Button>
-          {saved && <p role="status" className="flex flex-wrap items-center gap-x-3 text-sm font-semibold text-green">{t('adm.saved')}<Link className="inline-flex min-h-11 items-center underline underline-offset-4" to="/app/programs/cse">{t('adm.seeHeat')}</Link><Link className="inline-flex min-h-11 items-center underline underline-offset-4" to="/audit">{t('adm.seeAudit')}</Link></p>}</div>
+          {saved && <p role="status" className="flex flex-wrap items-center gap-x-3 text-sm font-semibold text-brand">{t('adm.saved')}<Link className="inline-flex min-h-11 items-center underline underline-offset-4" to="/app/programs/cse">{t('adm.seeHeat')}</Link><Link className="inline-flex min-h-11 items-center underline underline-offset-4" to="/audit">{t('adm.seeAudit')}</Link></p>}</div>
       </form></Card>
   )
 }

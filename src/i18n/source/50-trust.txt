@@ -1,5 +1,5 @@
 data.title || Data || তথ্য
-data.lede || What CurriQ stores, where it comes from, how it is used and when it is deleted. || CurriQ কী রাখে, কোথা থেকে আসে, কীভাবে ব্যবহার হয় এবং কখন মুছে যায়।
+data.lede || What estudios stores, where it comes from, how it is used and when it is deleted. || estudios কী রাখে, কোথা থেকে আসে, কীভাবে ব্যবহার হয় এবং কখন মুছে যায়।
 data.model || Data model || তথ্য মডেল
 data.modelBody || An arrow means "is used by". || তীর মানে "যেখানে ব্যবহার হয়"।
 data.lineage || From job ad to recommendation || চাকরির বিজ্ঞাপন থেকে সুপারিশ
@@ -84,9 +84,9 @@ sec.c.3.b || The AI endpoint accepts 20 calls per minute per address and stops a
 sec.c.4.t || Human decisions || মানুষের সিদ্ধান্ত
 sec.c.4.b || AI output starts as a draft. Curriculum changes need the department head, new skills and employers need an admin, and an override or rejection needs a written reason. || এআইয়ের উত্তর খসড়া হিসেবে শুরু হয়। কারিকুলাম বদলাতে বিভাগীয় প্রধান, নতুন দক্ষতা ও নিয়োগকর্তার জন্য অ্যাডমিন লাগে, আর পরিবর্তন বা প্রত্যাখ্যানে লিখিত কারণ লাগে।
 sec.c.5.t || Privacy || গোপনীয়তা
-sec.c.5.b || Coaching needs consent. No score, ranking or plan uses gender, religion, age, ethnicity, disability, photo or name origin, and CurriQ never promises a job or salary. || কোচিংয়ের জন্য সম্মতি লাগে। কোনো স্কোর, ক্রম বা পরিকল্পনায় লিঙ্গ, ধর্ম, বয়স, জাতিসত্তা, প্রতিবন্ধিতা, ছবি বা নামের উৎস ব্যবহার হয় না এবং CurriQ চাকরি বা বেতনের প্রতিশ্রুতি দেয় না।
+sec.c.5.b || Coaching needs consent. No score, ranking or plan uses gender, religion, age, ethnicity, disability, photo or name origin, and estudios never promises a job or salary. || কোচিংয়ের জন্য সম্মতি লাগে। কোনো স্কোর, ক্রম বা পরিকল্পনায় লিঙ্গ, ধর্ম, বয়স, জাতিসত্তা, প্রতিবন্ধিতা, ছবি বা নামের উৎস ব্যবহার হয় না এবং estudios চাকরি বা বেতনের প্রতিশ্রুতি দেয় না।
 sec.law || Rules we designed for || যেসব নিয়ম মাথায় রাখা হয়েছে
-sec.lawBody || The design follows the principles of the Personal Data Protection Ordinance 2025, UGC guidance, the Bangladesh Accreditation Council, BAETE, NSDA and BNQF. CurriQ does not claim legal certification or approval by any of them. || নকশায় ব্যক্তিগত উপাত্ত সুরক্ষা অধ্যাদেশ ২০২৫, ইউজিসি, বাংলাদেশ অ্যাক্রেডিটেশন কাউন্সিল, BAETE, NSDA ও BNQF-এর নীতি বিবেচনা করা হয়েছে। CurriQ এদের কারও আইনি সনদ বা অনুমোদন দাবি করে না।
+sec.lawBody || The design follows the principles of the Personal Data Protection Ordinance 2025, UGC guidance, the Bangladesh Accreditation Council, BAETE, NSDA and BNQF. estudios does not claim legal certification or approval by any of them. || নকশায় ব্যক্তিগত উপাত্ত সুরক্ষা অধ্যাদেশ ২০২৫, ইউজিসি, বাংলাদেশ অ্যাক্রেডিটেশন কাউন্সিল, BAETE, NSDA ও BNQF-এর নীতি বিবেচনা করা হয়েছে। estudios এদের কারও আইনি সনদ বা অনুমোদন দাবি করে না।
 sec.limits || Known limits || জানা সীমাবদ্ধতা
 limits.0 || There is no login. Anyone can switch demo roles, and the role checks run in the browser. Production needs server accounts and server checks. || লগইন নেই। যে কেউ ডেমো ভূমিকা বদলাতে পারেন এবং ভূমিকার যাচাই ব্রাউজারে চলে। বাস্তবে সার্ভারে অ্যাকাউন্ট ও যাচাই লাগবে।
 limits.1 || Demo data is in the browser and can be changed with developer tools, so the audit log is not tamper-proof here. || ডেমোর তথ্য ব্রাউজারে থাকে এবং ডেভেলপার টুল দিয়ে বদলানো যায়, তাই এখানে অডিট লগ পুরোপুরি সুরক্ষিত নয়।

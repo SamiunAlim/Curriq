@@ -47,7 +47,7 @@ audit.entity || Record || রেকর্ড
 audit.before || Before || আগে
 audit.after || After || পরে
 audit.rows || {{n}} rows || {{n}}টি সারি
-feat.title || What CurriQ does || CurriQ কী করে
+feat.title || What estudios does || estudios কী করে
 feat.lede || Ten claims. Each one names the page, what to do there and what you will see. || দশটি দাবি। প্রতিটিতে আছে কোন পাতা, কী করবেন এবং কী দেখবেন।
 feat.do || Do || করুন
 feat.see || See || দেখুন

@@ -36,11 +36,11 @@ export function Tour() {
   const go = (n: number) => nav(`${steps[n - 1].path}?tour=${kind}&step=${n}`)
   const end = () => { q.delete('tour'); q.delete('step'); setQ(q, { replace: true }) }
   return (
-    <div role="dialog" aria-label={t('tour.label')} data-testid="tour" onKeyDown={(e) => e.key === 'Escape' && end()} className="on-dark fixed inset-x-3 bottom-3 z-40 rounded-card bg-green-dark p-5 text-white shadow-2xl sm:left-auto sm:right-5 sm:w-96">
+    <div role="dialog" aria-label={t('tour.label')} data-testid="tour" onKeyDown={(e) => e.key === 'Escape' && end()} className="on-dark fixed inset-x-3 bottom-3 z-40 rounded-card bg-brand-dark p-5 text-white shadow-2xl sm:left-auto sm:right-5 sm:w-96">
       <div className="flex items-start justify-between gap-3"><p className="text-sm text-white/80">{t('tour.step', { n: f.n(step), total: f.n(4) })}</p><button type="button" onClick={end} aria-label={t('common.close')} className="-mr-2 -mt-2 grid size-11 place-items-center rounded-full hover:bg-white/10"><X className="size-5" /></button></div>
       <p className="font-display text-2xl">{t(`tour.${kind}.${step - 1}.title`)}</p>
       <p className="mt-1 text-sm text-white/90" aria-live="polite">{t(`tour.${kind}.${step - 1}.body`)}</p>
-      <div className="mt-4 flex justify-between gap-2"><Button variant="dark" size="sm" disabled={step === 1} onClick={() => go(step - 1)}>{t('common.back')}</Button><Button variant="cta" size="sm" onClick={() => (step === 4 ? end() : go(step + 1))}>{step === 4 ? t('tour.finish') : t('common.next')}</Button></div>
+      <div className="mt-4 flex justify-between gap-2"><Button variant="dark" size="sm" disabled={step === 1} onClick={() => go(step - 1)}>{t('common.back')}</Button><Button variant="cream" size="sm" onClick={() => (step === 4 ? end() : go(step + 1))}>{step === 4 ? t('tour.finish') : t('common.next')}</Button></div>
     </div>
   )
 }

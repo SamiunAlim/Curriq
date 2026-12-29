@@ -119,7 +119,7 @@ test('F9 | One-click demo', async ({ page }) => {
 test('F10 | Curriculum change proposal export', async ({ page }) => {
   await page.goto('/app/programs/cse/recommendations')
   const [file] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Export proposal' }).click()])
-  expect(file.suggestedFilename()).toBe('curriq-proposal-cse.pdf')
+  expect(file.suggestedFilename()).toBe('estudios-proposal-cse.pdf')
   const pdf = readFileSync(await file.path())
   expect(pdf.subarray(0, 5).toString()).toBe('%PDF-')
   expect(pdf.length).toBeGreaterThan(5000)

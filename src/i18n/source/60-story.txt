@@ -36,7 +36,7 @@ pres.s.7.b.0 || We are asking for 10 pilot departments across the three cities, 
 pres.s.7.b.1 || Each pilot takes one evidence-based proposal to its academic council. || প্রতিটি পাইলট প্রমাণভিত্তিক একটি প্রস্তাব একাডেমিক কাউন্সিলে তুলবে।
 pres.openDemo || Open the live demo || সরাসরি ডেমো খুলুন
 pitch.title || Pitch deck || পিচ ডেক
-pitch.lede || How CurriQ becomes a business. Every figure on this page is a projection. CurriQ has no customers or revenue yet. || CurriQ কীভাবে ব্যবসা হবে। এই পাতার প্রতিটি সংখ্যা প্রাক্কলন। CurriQ-এর এখনো কোনো গ্রাহক বা আয় নেই।
+pitch.lede || How estudios becomes a business. Every figure on this page is a projection. estudios has no customers or revenue yet. || estudios কীভাবে ব্যবসা হবে। এই পাতার প্রতিটি সংখ্যা প্রাক্কলন। estudios-এর এখনো কোনো গ্রাহক বা আয় নেই।
 pitch.revenue || Revenue by year || বছরভিত্তিক আয়
 pitch.revenueBody || US$ millions || মিলিয়ন মার্কিন ডলার
 pitch.year || Year {{n}} || বছর {{n}}

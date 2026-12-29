@@ -103,7 +103,7 @@ describe('decisions and access', () => {
     const program = (await db.programs.where('slug').equals('cse').first())!, courses = await db.courses.where('program_id').equals(program.id).toArray()
     const recs = (await db.recommendations.where('program_id').equals(program.id).toArray()).filter((r) => r.status === 'Approved' || r.status === 'Overridden').map((r) => ({ ...r, reason: 'নতুন ল্যাবে আছে' }))
     const { blob, name } = await proposalPdf({ program, institution: (await db.institutions.get(program.institution_id))!, courses, recs, skills: new Map(skills.map((s) => [s.id, s])), by: head.name })
-    expect(name).toBe('curriq-proposal-cse.pdf')
+    expect(name).toBe('estudios-proposal-cse.pdf')
     const bytes = new Uint8Array(await blob.arrayBuffer())
     expect(new TextDecoder('latin1').decode(bytes.slice(0, 5))).toBe('%PDF-')
     expect(bytes.length).toBeGreaterThan(5000)

@@ -53,23 +53,23 @@ export function AIInsight(p: InsightProps) {
   }
   const pct = Math.round(p.confidence * 100)
   return (
-    <Card className="border-green/35" data-testid="ai-insight">
+    <Card className="border-brand/35" data-testid="ai-insight">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <p className="inline-flex items-center gap-2 font-semibold text-green"><Sparkles className="size-4" aria-hidden />{t('insight.title')}</p>
+        <p className="inline-flex items-center gap-2 font-semibold text-brand"><Sparkles className="size-4" aria-hidden />{t('insight.title')}</p>
         <Badge tone={p.fallback ? 'warn' : 'watch'}>{t(p.fallback ? 'insight.fallback' : 'insight.live')}</Badge>
       </div>
       {p.heading && <h3 className="mt-2 text-lg font-semibold leading-snug">{p.heading}</h3>}
       {p.children && <div className="mt-3">{p.children}</div>}
       <dl className="mt-4 grid gap-x-6 gap-y-3 border-t border-line pt-4 text-sm sm:grid-cols-[1fr_12rem]">
         <div><dt className="font-semibold">{t('insight.why')}</dt><dd className="mt-0.5 text-muted">{p.explanation}</dd></div>
-        <div><dt className="flex justify-between font-semibold"><span>{t('insight.confidence')}</span><span className="num">{f.pct(pct)}</span></dt><dd className="mt-2"><Meter value={pct} label={t('insight.confidence')} className={pct < 70 ? 'bg-amber' : undefined} /></dd></div>
+        <div><dt className="flex justify-between font-semibold"><span>{t('insight.confidence')}</span><span className="num">{f.pct(pct)}</span></dt><dd className="mt-2"><Meter value={pct} label={t('insight.confidence')} className={pct < 70 ? 'bg-gold' : undefined} /></dd></div>
         <div className="sm:col-span-2 flex flex-wrap items-center gap-2"><dt className="font-semibold">{t('insight.rules')}</dt><dd><RuleChips ids={p.ruleIds} /></dd></div>
         {!!p.recordIds?.length && <div className="sm:col-span-2"><dt className="font-semibold">{t('insight.records')}</dt><dd className="mt-0.5 break-words font-mono text-xs text-muted">{p.recordIds.slice(0, 14).join(', ')}</dd></div>}
       </dl>
-      {p.needsHuman && <p className="mt-3 flex items-start gap-2 rounded-xl bg-amber-soft px-3 py-2 text-sm text-amber-ink"><UserCheck className="mt-0.5 size-4 shrink-0" aria-hidden />{t('insight.human')}</p>}
+      {p.needsHuman && <p className="mt-3 flex items-start gap-2 rounded-xl bg-gold-soft px-3 py-2 text-sm text-gold-ink"><UserCheck className="mt-0.5 size-4 shrink-0" aria-hidden />{t('insight.human')}</p>}
       <div className="mt-4 flex flex-wrap items-center gap-2">
         {p.actions ?? (p.decisionId && (done
-          ? <p role="status" className="text-sm font-semibold text-green">{t(done.ok ? 'insight.approved' : 'insight.overridden', { name: done.name })}</p>
+          ? <p role="status" className="text-sm font-semibold text-brand">{t(done.ok ? 'insight.approved' : 'insight.overridden', { name: done.name })}</p>
           : <><Button size="sm" onClick={() => settle(true)}><Check aria-hidden />{t('insight.approve')}</Button><Button size="sm" variant="outline" onClick={() => setAsk(true)}><PenLine aria-hidden />{t('insight.override')}</Button></>))}
       </div>
       <ReasonDialog open={ask} onOpenChange={setAsk} title={t('insight.reasonTitle')} submitLabel={t('insight.override')} onSubmit={(r) => settle(false, r)} />

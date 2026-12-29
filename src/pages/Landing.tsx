@@ -31,11 +31,11 @@ export default function Landing() {
   // Tall and short buildings alternate, so the ranking reads as a skyline.
   const order = [8, 4, 2, 10, 5, 0, 7, 1, 11, 3, 6, 9]
   const card = (c: NonNullable<typeof data>['cards'][number], i: number, copy: number) => (
-    <li key={`${copy}-${c.city}-${c.family}-${c.skill_id}`} className={cn('w-64 shrink-0 rounded-card border bg-white p-4', i === 0 && !copy ? 'pulse-ring border-red' : 'border-line')} data-testid={i === 0 && !copy ? 'top-card' : undefined}>
+    <li key={`${copy}-${c.city}-${c.family}-${c.skill_id}`} className={cn('w-64 shrink-0 rounded-card border bg-white p-4', i === 0 && !copy ? 'pulse-ring border-brand' : 'border-line')} data-testid={i === 0 && !copy ? 'top-card' : undefined}>
       <p className="text-xs text-muted">{t(`city.${c.city}`)}, {t(`family.${c.family}`)}</p>
       <p className="mt-1 flex items-center gap-1.5 font-semibold">{name(c.skill_id)}<Trend v={c.trend} label={t(`demand.${c.trend}`, { n: f.n(Math.abs(c.change)) })} /></p>
       <p className="mt-2 text-sm"><strong className="num text-2xl font-semibold">{f.pct(c.index)}</strong> {t('land.ofAds')}</p>
-      {i === 0 && <p className="mt-1 text-xs font-semibold text-red-ink">{t('land.top')}</p>}
+      {i === 0 && <p className="mt-1 text-xs font-semibold text-brand">{t('land.top')}</p>}
     </li>
   )
   return (
@@ -55,11 +55,11 @@ export default function Landing() {
       <section className="mt-14">
         <h2 className="max-w-2xl text-3xl sm:text-4xl">{t('land.benefitsTitle')}</h2>
         <div className="mt-6 grid gap-x-8 border-t border-line md:grid-cols-3">{LINKS.map((to, i) => (
-          <div key={to} className="flex flex-col border-b border-line py-6 md:border-b-0"><h3 className="text-lg font-semibold">{t(`land.benefits.${i}.title`)}</h3><p className="mt-2 flex-1 text-muted">{t(`land.benefits.${i}.body`)}</p><Link to={to} className="mt-3 inline-flex min-h-11 items-center gap-1.5 self-start font-semibold text-green underline-offset-4 hover:underline">{t(`land.benefits.${i}.link`)}<ArrowRight className="size-4" aria-hidden /></Link></div>))}</div>
+          <div key={to} className="flex flex-col border-b border-line py-6 md:border-b-0"><h3 className="text-lg font-semibold">{t(`land.benefits.${i}.title`)}</h3><p className="mt-2 flex-1 text-muted">{t(`land.benefits.${i}.body`)}</p><Link to={to} className="mt-3 inline-flex min-h-11 items-center gap-1.5 self-start font-semibold text-brand underline-offset-4 hover:underline">{t(`land.benefits.${i}.link`)}<ArrowRight className="size-4" aria-hidden /></Link></div>))}</div>
       </section>
-      <section className="on-dark my-14 grid gap-8 rounded-hero bg-green-dark p-6 text-white sm:p-10 md:grid-cols-[1fr_1.2fr] md:items-center">
+      <section className="on-dark my-14 grid gap-8 rounded-hero bg-linear-to-br from-brand to-brand-dark p-6 text-white sm:p-10 md:grid-cols-[1fr_1.2fr] md:items-center">
         <div><h2 className="text-3xl sm:text-4xl">{t('land.goalTitle')}</h2><p className="mt-3 text-white/85">{t('land.goalBody')}</p><p className="mt-3 text-sm text-white/75">{t('land.goalNote')}</p></div>
-        <dl className="grid gap-5">{([[41, 'goalNow', 'bg-[#8DB5A4]'], [60, 'goalAim', 'bg-amber']] as const).map(([v, k, c]) => <div key={k} className="grid grid-cols-[1fr_auto] items-baseline"><dt className="text-sm text-white/85">{t(`land.${k}`)}</dt><dd className="text-4xl font-semibold">{f.pct(v)}</dd><dd aria-hidden="true" className="col-span-2 mt-1.5 h-3 rounded-full bg-white/10"><div className={cn('h-full rounded-full', c)} style={{ width: `${v}%` }} /></dd></div>)}</dl>
+        <dl className="grid gap-5">{([[41, 'goalNow', 'bg-rose'], [60, 'goalAim', 'bg-cream']] as const).map(([v, k, c]) => <div key={k} className="grid grid-cols-[1fr_auto] items-baseline"><dt className="text-sm text-white/85">{t(`land.${k}`)}</dt><dd className="text-4xl font-semibold">{f.pct(v)}</dd><dd aria-hidden="true" className="col-span-2 mt-1.5 h-3 rounded-full bg-white/10"><div className={cn('h-full rounded-full', c)} style={{ width: `${v}%` }} /></dd></div>)}</dl>
       </section>
       <Suspense fallback={<Skeleton className="h-80" />}><Signup /></Suspense>
     </div>

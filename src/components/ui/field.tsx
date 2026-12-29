@@ -2,7 +2,7 @@ import * as LabelPrimitive from '@radix-ui/react-label'
 import { useId, type InputHTMLAttributes, type ReactNode, type Ref, type SelectHTMLAttributes, type TextareaHTMLAttributes } from 'react'
 import { cn } from '@/lib/utils'
 
-const base = 'w-full min-h-11 rounded-xl border border-[#8FA39A] bg-white px-3 py-2 text-base text-ink aria-[invalid=true]:border-red sm:text-sm'
+const base = 'w-full min-h-11 rounded-xl border border-field bg-white px-3 py-2 text-base text-ink aria-[invalid=true]:border-red sm:text-sm'
 export const Input = ({ className, ...p }: InputHTMLAttributes<HTMLInputElement> & { ref?: Ref<HTMLInputElement> }) => <input className={cn(base, className)} {...p} />
 export const Textarea = ({ className, ...p }: TextareaHTMLAttributes<HTMLTextAreaElement> & { ref?: Ref<HTMLTextAreaElement> }) => <textarea className={cn(base, 'min-h-28', className)} {...p} />
 export const Select = ({ className, ...p }: SelectHTMLAttributes<HTMLSelectElement> & { ref?: Ref<HTMLSelectElement> }) => <select className={cn(base, 'pr-8', className)} {...p} />

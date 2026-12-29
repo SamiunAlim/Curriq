@@ -15,7 +15,7 @@ export default function Features() {
   return (
     <div className="page">
       <PageHead title={t('feat.title')} lede={t('feat.lede')} synthetic={false} />
-      {check.checked_at && <p className="mb-5 text-sm">{t('feat.verified', { date: f.date(check.checked_at) })} <Link className="font-semibold text-green underline underline-offset-4" to="/audit">{t('nav.audit')}</Link></p>}
+      {check.checked_at && <p className="mb-5 text-sm">{t('feat.verified', { date: f.date(check.checked_at) })} <Link className="font-semibold text-brand underline underline-offset-4" to="/audit">{t('nav.audit')}</Link></p>}
       <ol className="grid gap-4">{features.map((x, i) => (
         <li key={x.id}><Card className="grid gap-4 md:grid-cols-[1fr_auto]" data-testid={x.id}>
           <div><p className="flex flex-wrap items-center gap-2"><span className="font-semibold text-muted">{x.id}</span><Badge tone={x.built ? 'good' : 'bad'}>{t(x.built ? 'feat.built' : 'feat.notBuilt')}</Badge></p>
