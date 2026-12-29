@@ -1,0 +1,11 @@
+[
+{"id":"PRG-CSE","slug":"cse","institution_id":"INS-1","city":"Dhaka","family":"cse","name":"BSc in CSE","level":7,"credits_total":158,"credits_min":140,"credits_max":160},
+{"id":"PRG-BBA","slug":"bba","institution_id":"INS-1","city":"Dhaka","family":"bba","name":"BBA","level":7,"credits_total":142,"credits_min":140,"credits_max":160},
+{"id":"PRG-EET","slug":"eet","institution_id":"INS-2","city":"Dhaka","family":"eet","name":"Diploma in Electrical Technology","level":6,"credits_total":150,"credits_min":140,"credits_max":152},
+{"id":"PRG-CSE-CTG","slug":"cse-ctg","institution_id":"INS-3","city":"Chattogram","family":"cse","name":"BSc in CSE","level":7,"credits_total":148,"credits_min":140,"credits_max":160},
+{"id":"PRG-BBA-CTG","slug":"bba-ctg","institution_id":"INS-3","city":"Chattogram","family":"bba","name":"BBA","level":7,"credits_total":144,"credits_min":140,"credits_max":160},
+{"id":"PRG-EET-CTG","slug":"eet-ctg","institution_id":"INS-4","city":"Chattogram","family":"eet","name":"Diploma in Electrical Technology","level":6,"credits_total":148,"credits_min":140,"credits_max":152},
+{"id":"PRG-CSE-RAJ","slug":"cse-raj","institution_id":"INS-5","city":"Rajshahi","family":"cse","name":"BSc in CSE","level":7,"credits_total":150,"credits_min":140,"credits_max":160},
+{"id":"PRG-BBA-RAJ","slug":"bba-raj","institution_id":"INS-5","city":"Rajshahi","family":"bba","name":"BBA","level":7,"credits_total":141,"credits_min":140,"credits_max":160},
+{"id":"PRG-EET-RAJ","slug":"eet-raj","institution_id":"INS-6","city":"Rajshahi","family":"eet","name":"Diploma in Electrical Technology","level":6,"credits_total":146,"credits_min":140,"credits_max":152}
+]

@@ -1,0 +1,110 @@
+coach.title || Career Coach || ক্যারিয়ার কোচ
+coach.lede || Compares a student's skills with local job ads and suggests what to learn in the next 8 weeks. || শিক্ষার্থীর দক্ষতা স্থানীয় চাকরির বিজ্ঞাপনের সঙ্গে মিলিয়ে আগামী ৮ সপ্তাহে কী শিখবেন তা জানায়।
+coach.pick || Sample student || নমুনা শিক্ষার্থী
+coach.sample || Sample student {{n}} || নমুনা শিক্ষার্থী {{n}}
+coach.rahim || Rahim (synthetic) || রহিম (কৃত্রিম)
+coach.pickHint || In this demo you become the student you pick. A student only sees their own profile. || এই ডেমোতে যাকে বেছে নেবেন, আপনি সেই শিক্ষার্থী হবেন। শিক্ষার্থী শুধু নিজের প্রোফাইল দেখেন।
+coach.profile || Profile || প্রোফাইল
+coach.year || Year {{n}} || বর্ষ {{n}}
+coach.has || Skills now || বর্তমান দক্ষতা
+coach.interests || Interests || আগ্রহ
+coach.city || Wants to work in || যে শহরে কাজ করতে চান
+coach.consentOk || Consent to use this profile is on record. || এই প্রোফাইল ব্যবহারের সম্মতি নেওয়া আছে।
+coach.consentAsk || I agree that CurriQ uses this profile to make a learning plan. I can withdraw this at any time in Settings. || শেখার পরিকল্পনা তৈরিতে CurriQ এই প্রোফাইল ব্যবহার করবে, এতে আমি সম্মত। সেটিংস থেকে যেকোনো সময় সম্মতি ফিরিয়ে নিতে পারি।
+coach.make || Make my plan || আমার পরিকল্পনা তৈরি করুন
+coach.making || Reading local job ads || স্থানীয় বিজ্ঞাপন দেখা হচ্ছে
+coach.gaps || Your top 5 skill gaps in {{city}} || {{city}} শহরে আপনার শীর্ষ ৫ ঘাটতি
+coach.gapAds || {{n}} ads, demand index {{d}} || {{n}}টি বিজ্ঞাপন, চাহিদা সূচক {{d}}
+coach.plan || Your 8-week plan || আপনার ৮ সপ্তাহের পরিকল্পনা
+coach.weeks || Weeks {{a}} to {{b}} || সপ্তাহ {{a}} থেকে {{b}}
+coach.step.0 || Start with {{skills}} || {{skills}} দিয়ে শুরু করুন
+coach.step.1 || Add {{skills}} || এরপর {{skills}} শিখুন
+coach.step.2 || Finish with {{skills}} and one small project || {{skills}} ও একটি ছোট প্রকল্প দিয়ে শেষ করুন
+coach.detail.0 || Study about 5 hours a week. Keep notes and save every exercise in one folder. || সপ্তাহে প্রায় ৫ ঘণ্টা পড়ুন। নোট রাখুন এবং সব অনুশীলন এক ফোল্ডারে রাখুন।
+coach.detail.1 || Use the new skills together in one exercise from your own course work. || নিজের কোর্সের একটি কাজে নতুন দক্ষতাগুলো একসঙ্গে ব্যবহার করুন।
+coach.detail.2 || Build something small you can show, then ask a teacher or the career office for feedback. || দেখানোর মতো ছোট কিছু তৈরি করুন, তারপর শিক্ষক বা ক্যারিয়ার অফিসের মতামত নিন।
+coach.free || Free course || বিনামূল্যের কোর্স
+coach.noPromise || This plan is advice. It does not promise a job or a salary. || এই পরিকল্পনা একটি পরামর্শ। এটি চাকরি বা বেতনের প্রতিশ্রুতি দেয় না।
+coach.emptyTitle || No plan yet || এখনো পরিকল্পনা নেই
+coach.emptyBody || Press "Make my plan" to compare this profile with job ads in {{city}}. || {{city}} শহরের বিজ্ঞাপনের সঙ্গে মেলাতে "আমার পরিকল্পনা তৈরি করুন" চাপুন।
+coach.history || Earlier plans || আগের পরিকল্পনা
+out.title || Graduate outcomes || স্নাতকদের ফলাফল
+out.lede || Results of the 6 and 12 month tracer survey. People who did not answer are never counted as unemployed. || ৬ ও ১২ মাসের ট্রেসার জরিপের ফল। যাঁরা উত্তর দেননি তাঁদের কখনো বেকার ধরা হয় না।
+out.allBatches || All batches || সব ব্যাচ
+out.low || Low response || কম সাড়া
+out.lowBody || Fewer than {{n}}% of graduates answered (R8). Do not use these numbers for decisions. || {{n}}%-এর কম স্নাতক উত্তর দিয়েছেন (R8)। সিদ্ধান্তে এই সংখ্যা ব্যবহার করবেন না।
+out.inField || Employed in field within 6 months || ৬ মাসের মধ্যে নিজ ক্ষেত্রে চাকরি
+out.inField12 || {{n}} within 12 months || ১২ মাসের মধ্যে {{n}}
+out.months || Median months to first job || প্রথম চাকরি পেতে মধ্যক মাস
+out.salary || Median monthly salary || মধ্যক মাসিক বেতন
+out.salaryNote || Survey median, not a promise || জরিপের মধ্যক, প্রতিশ্রুতি নয়
+out.rate || Response rate || সাড়ার হার
+out.rateNote || {{r}} of {{n}} answered, {{x}} did not || {{n}} জনের মধ্যে {{r}} জন উত্তর দিয়েছেন, {{x}} জন দেননি
+out.byBatch || By batch || ব্যাচ অনুযায়ী
+out.byBatchBody || Employed in field within 6 months, share of those who answered. || উত্তরদাতাদের মধ্যে ৬ মাসে নিজ ক্ষেত্রে চাকরির হার।
+out.table || All programs by batch || ব্যাচ অনুযায়ী সব প্রোগ্রাম
+out.institution || Institution || প্রতিষ্ঠান
+out.summarise || Summarise these results || ফলাফলের সারাংশ দিন
+out.emptyTitle || No graduates in this view || এই দৃশ্যে কোনো স্নাতক নেই
+out.emptyBody || Choose another batch, program or city. || অন্য ব্যাচ, প্রোগ্রাম বা শহর বেছে নিন।
+set.title || Settings || সেটিংস
+set.lede || Your language, your consent and what CurriQ remembers about you. || আপনার ভাষা, সম্মতি এবং CurriQ আপনার সম্পর্কে যা মনে রাখে।
+set.language || Language || ভাষা
+set.consent || Consent || সম্মতি
+set.consentBody || CurriQ uses your profile only while this is on. || এটি চালু থাকলেই শুধু CurriQ আপনার প্রোফাইল ব্যবহার করে।
+set.consentLabel || Use my profile for coaching || কোচিংয়ে আমার প্রোফাইল ব্যবহার করুন
+set.memory || What CurriQ remembers || CurriQ যা মনে রাখে
+set.memoryBody || Your last 20 actions and your preferences, kept for 90 days in this browser. || আপনার শেষ ২০টি কাজ ও পছন্দ, এই ব্রাউজারে ৯০ দিন রাখা হয়।
+set.memoryEmpty || Nothing is stored for {{name}}. || {{name}}-এর জন্য কিছু সংরক্ষিত নেই।
+set.plans || {{n}} saved coaching plan(s) || {{n}}টি সংরক্ষিত পরিকল্পনা
+set.delete || Delete my memory || আমার স্মৃতি মুছুন
+set.deleteTitle || Delete everything stored for {{name}}? || {{name}}-এর সব সংরক্ষিত তথ্য মুছবেন?
+set.deleteBody || This removes the actions, preferences and coaching plans on this device. The audit log keeps a row that says a deletion took place. || এই যন্ত্রের কাজ, পছন্দ ও কোচিং পরিকল্পনা মুছে যাবে। মুছে ফেলার একটি সারি অডিট লগে থাকবে।
+set.deleted || Your stored data was deleted || আপনার সংরক্ষিত তথ্য মুছে ফেলা হয়েছে
+set.json || Download JSON || JSON নামান
+set.csv || Download CSV || CSV নামান
+set.export || Download my data || আমার তথ্য নামান
+set.studentOnly || Consent applies to student profiles. Choose the student role to see it. || সম্মতি শিক্ষার্থীর প্রোফাইলের জন্য। দেখতে শিক্ষার্থীর ভূমিকা বেছে নিন।
+adm.title || Admin || অ্যাডমিন
+adm.lede || Rule limits, roles, new skills and employer checks. Every change is logged. || নিয়মের সীমা, ভূমিকা, নতুন দক্ষতা ও নিয়োগকর্তা যাচাই। প্রতিটি পরিবর্তন লগে থাকে।
+adm.limits || Rule limits || নিয়মের সীমা
+adm.critical || Critical gap threshold || জরুরি ঘাটতির সীমা
+adm.criticalHint || R3. A gap score at or above this is Critical. || R3। ঘাটতি স্কোর এই সংখ্যা বা বেশি হলে জরুরি।
+adm.important || Important gap threshold || গুরুত্বপূর্ণ ঘাটতির সীমা
+adm.importantHint || R3. Must be lower than the Critical limit. || R3। জরুরি সীমার চেয়ে কম হতে হবে।
+adm.lowData || Ads needed for a recommendation || সুপারিশের জন্য প্রয়োজনীয় বিজ্ঞাপন
+adm.lowDataHint || R4. With fewer ads, only monitor. || R4। বিজ্ঞাপন কম হলে শুধু নজরে রাখা হয়।
+adm.lowResponse || Low response limit (%) || কম সাড়ার সীমা (%)
+adm.lowResponseHint || R8. Results below this rate get a warning. || R8। সাড়ার হার এর কম হলে সতর্কবার্তা দেখায়।
+adm.ai || AI confidence threshold || এআই আস্থার সীমা
+adm.aiHint || From 0 to 1. Lower confidence goes to the human queue. || ০ থেকে ১। আস্থা কম হলে মানুষের তালিকায় যায়।
+adm.saved || Limits saved. The heat map now uses them. || সীমা সংরক্ষিত হয়েছে। হিট ম্যাপে এখন এগুলোই ব্যবহৃত হচ্ছে।
+adm.seeHeat || See the heat map || হিট ম্যাপ দেখুন
+adm.seeAudit || See the audit log || অডিট লগ দেখুন
+adm.e.range || Enter a number from {{min}} to {{max}}. || {{min}} থেকে {{max}}-এর মধ্যে একটি সংখ্যা দিন।
+adm.e.order || Keep this below the Critical limit. || এটি জরুরি সীমার নিচে রাখুন।
+adm.queue || Human review queue || মানুষের পর্যালোচনার তালিকা
+adm.queueBody || AI answers below the confidence limit wait here. || আস্থার সীমার নিচের এআই উত্তর এখানে অপেক্ষা করে।
+adm.queueEmpty || Nothing is waiting for review. || পর্যালোচনার জন্য কিছু নেই।
+adm.accept || Accept || গ্রহণ করুন
+adm.dismiss || Dismiss || বাদ দিন
+adm.candidates || New skill candidates || নতুন দক্ষতার প্রস্তাব
+adm.candidatesBody || Skills found in ads that the taxonomy does not know yet. || বিজ্ঞাপনে পাওয়া দক্ষতা, যা তালিকায় এখনো নেই।
+adm.candidatesEmpty || No new skills to review. || পর্যালোচনার জন্য নতুন দক্ষতা নেই।
+adm.addTo || Add to group || গ্রুপে যোগ করুন
+adm.mapTo || Or map to a known skill || অথবা পরিচিত দক্ষতার সঙ্গে মেলান
+adm.map || Map || মেলান
+adm.add || Add || যোগ করুন
+adm.verify || Employer verification || নিয়োগকর্তা যাচাই
+adm.verifyBtn || Verify || যাচাই করুন
+adm.unverifyBtn || Remove check || যাচাই তুলে নিন
+adm.verifyEmpty || Every employer is verified. || সব নিয়োগকর্তা যাচাই করা হয়েছে।
+adm.users || Users and roles || ব্যবহারকারী ও ভূমিকা
+adm.name || Name || নাম
+adm.role || Role || ভূমিকা
+adm.scope || Can see || দেখতে পারেন
+adm.rules || Rules R1 to R9 || নিয়ম R1 থেকে R9
+adm.reset || Reset demo data || ডেমো তথ্য রিসেট করুন
+adm.resetBody || Restores the original synthetic data and clears your changes, including the audit log. || মূল কৃত্রিম তথ্য ফিরিয়ে আনে এবং অডিট লগসহ আপনার সব পরিবর্তন মুছে দেয়।
+adm.resetTitle || Reset all demo data? || সব ডেমো তথ্য রিসেট করবেন?
+adm.resetDone || Demo data restored || ডেমো তথ্য ফিরিয়ে আনা হয়েছে

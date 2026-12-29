@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+@import '@fontsource/dm-serif-display/latin-400.css';
+@import '@fontsource-variable/inter/index.css';
+@import '@fontsource/hind-siliguri/bengali-400.css';
+@import '@fontsource/hind-siliguri/bengali-600.css';
+
+@theme {
+  --color-paper: #F5F3EC; --color-ink: #10231C; --color-muted: #51625A; --color-line: #E2DED2; --color-green: #006A4E; --color-green-dark: #0E2A20; --color-green-soft: #E3EFE9;
+  --color-red: #D21F3C; --color-red-soft: #FBE7EA; --color-red-ink: #A3142C; --color-amber: #F59E0B; --color-amber-soft: #FDF0D5; --color-amber-ink: #7A4B00;
+  --font-sans: 'Inter Variable', 'Hind Siliguri', system-ui, sans-serif; --font-display: 'DM Serif Display', 'Hind Siliguri', Georgia, serif;
+  --radius-card: 16px; --radius-hero: 28px;
+}
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-paper font-sans text-ink antialiased; line-height: 1.55; }
+  h1, h2, h3 { text-wrap: balance; }
+  h1, h2 { @apply font-display; font-weight: 400; line-height: 1.12; }
+  :lang(bn) h1, :lang(bn) h2 { font-weight: 600; line-height: 1.35; }
+  :lang(bn) body { line-height: 1.75; }
+  :focus-visible { outline: 3px solid var(--color-green); outline-offset: 2px; border-radius: 6px; }
+  .on-dark :focus-visible { outline-color: #fff; }
+  button, [role='button'], select, summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+}
+@layer components {
+  .page { @apply mx-auto w-full max-w-6xl px-4 py-8 sm:px-6; }
+  .lede { @apply mt-2 max-w-2xl text-muted; }
+  .num { font-variant-numeric: tabular-nums; }
+}
+@keyframes slide { to { transform: translateX(-50%); } }
+@keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgb(210 31 60 / .45); } 70%, 100% { box-shadow: 0 0 0 14px rgb(210 31 60 / 0); } }
+.strip { animation: slide 70s linear infinite; }
+.strip-wrap:hover .strip, .strip-wrap:focus-within .strip { animation-play-state: paused; }
+.pulse-ring { animation: pulse-ring 2.4s ease-out infinite; }
+.tour-target { outline: 3px solid var(--color-red); outline-offset: 6px; border-radius: 16px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .strip-wrap { overflow-x: auto; }
+}
+@media print { .no-print { display: none !important; } }

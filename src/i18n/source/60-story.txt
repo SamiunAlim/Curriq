@@ -1,0 +1,101 @@
+pres.title || Presentation || উপস্থাপনা
+pres.hint || Use the left and right arrow keys, or the buttons. || বাম ও ডান তীর কী অথবা বোতাম ব্যবহার করুন।
+pres.slide || Slide {{n}} of {{total}} || স্লাইড {{n}} / {{total}}
+pres.s.0.t || Graduates learn one thing. Employers ask for another. || স্নাতকরা শেখেন এক জিনিস। নিয়োগকর্তারা চান আরেক জিনিস।
+pres.s.0.b.0 || Curricula are revised every 4 to 5 years, mostly from opinion. || কারিকুলাম ৪ থেকে ৫ বছরে একবার বদলায়, বেশির ভাগ মতামতের ভিত্তিতে।
+pres.s.0.b.1 || Employers report missing SQL, cloud basics, Excel modelling, PLC and workplace communication. || নিয়োগকর্তারা এসকিউএল, ক্লাউডের মূল বিষয়, এক্সেল মডেলিং, পিএলসি ও কর্মক্ষেত্রের যোগাযোগে ঘাটতির কথা বলেন।
+pres.s.0.b.2 || One paper tracer survey a year brings few answers. || বছরে একবার কাগজের ট্রেসার জরিপে খুব কম উত্তর আসে।
+pres.s.1.t || Built for the person who signs the syllabus || যিনি সিলেবাসে সই করেন, তাঁর জন্য তৈরি
+pres.s.1.b.0 || Department heads and curriculum committees in BSc CSE, BBA and Diploma in Electrical Technology. || বিএসসি সিএসই, বিবিএ ও ডিপ্লোমা ইন ইলেকট্রিক্যাল টেকনোলজির বিভাগীয় প্রধান ও কারিকুলাম কমিটি।
+pres.s.1.b.1 || Career officers, students, employers and auditors have their own views. || ক্যারিয়ার অফিসার, শিক্ষার্থী, নিয়োগকর্তা ও নিরীক্ষকের জন্য আলাদা ভিউ আছে।
+pres.s.1.b.2 || First in Dhaka, Chattogram and Rajshahi, in English and Bangla. || শুরু ঢাকা, চট্টগ্রাম ও রাজশাহীতে, ইংরেজি ও বাংলায়।
+pres.s.2.t || Live demo in four clicks || চার ক্লিকে সরাসরি ডেমো
+pres.s.2.b.0 || See the skills employers ask for in Dhaka. || ঢাকার নিয়োগকর্তারা কোন দক্ষতা চান দেখুন।
+pres.s.2.b.1 || Analyse the CSE curriculum and read the heat map. || সিএসই কারিকুলাম বিশ্লেষণ করে হিট ম্যাপ পড়ুন।
+pres.s.2.b.2 || Override one recommendation and give a reason. || একটি সুপারিশ পরিবর্তন করে কারণ লিখুন।
+pres.s.2.b.3 || Export the proposal, then find both actions in the audit log. || প্রস্তাবটি নামান, তারপর অডিট লগে দুটি কাজই দেখুন।
+pres.s.3.t || AI reads, rules check, people decide || এআই পড়ে, নিয়ম যাচাই করে, মানুষ সিদ্ধান্ত নেন
+pres.s.3.b.0 || Five agents read ads, map skills, draft changes, coach students and explain outcomes. || পাঁচটি এজেন্ট বিজ্ঞাপন পড়ে, দক্ষতা মেলায়, পরিবর্তনের খসড়া করে, শিক্ষার্থীদের কোচিং দেয় ও ফলাফল ব্যাখ্যা করে।
+pres.s.3.b.1 || Doing this monthly by hand, in two languages, is not realistic. || দুই ভাষায় প্রতি মাসে হাতে এটি করা বাস্তবসম্মত নয়।
+pres.s.3.b.2 || If the AI is slow or wrong, fixed rules take over and the screen says so. || এআই ধীর বা ভুল হলে নির্দিষ্ট নিয়ম কাজ চালায় এবং পর্দায় তা লেখা থাকে।
+pres.s.4.t || One number to move: 41% to 60% || একটি সংখ্যা বদলাতে হবে: ৪১% থেকে ৬০%
+pres.s.4.b.0 || Graduates employed in their field within 6 months, in two academic years. Estimate, demo baseline. || দুই শিক্ষাবর্ষে, ৬ মাসের মধ্যে নিজ ক্ষেত্রে চাকরি পাওয়া স্নাতক। আনুমানিক, ডেমো ভিত্তিমান।
+pres.s.4.b.1 || Coverage of the top 30 skills from 48% to 75%. || শীর্ষ ৩০ দক্ষতার কাভারেজ ৪৮% থেকে ৭৫%।
+pres.s.4.b.2 || Outcomes at 6 and 12 months feed back into the next review. || ৬ ও ১২ মাসের ফলাফল পরের পর্যালোচনায় কাজে লাগে।
+pres.s.5.t || Safe enough for an academic council || একাডেমিক কাউন্সিলে তোলার মতো নির্ভরযোগ্য
+pres.s.5.b.0 || No syllabus changes without a person. Overrides and rejections need a reason. || মানুষের সিদ্ধান্ত ছাড়া সিলেবাস বদলায় না। পরিবর্তন ও প্রত্যাখ্যানে কারণ লাগে।
+pres.s.5.b.1 || Every answer shows its evidence, confidence and rule IDs. || প্রতিটি উত্তরে প্রমাণ, আস্থা ও নিয়মের আইডি থাকে।
+pres.s.5.b.2 || No protected attribute is used, and no job or salary is promised. || কোনো সংবেদনশীল বৈশিষ্ট্য ব্যবহার হয় না, চাকরি বা বেতনের প্রতিশ্রুতিও দেওয়া হয় না।
+pres.s.6.t || From three cities to three more countries || তিন শহর থেকে আরও তিন দেশে
+pres.s.6.b.0 || Local: 40 institutions and 300 employers in three cities. || স্থানীয়: তিন শহরে ৪০টি প্রতিষ্ঠান ও ৩০০ নিয়োগকর্তা।
+pres.s.6.b.1 || National: 8 divisions and 64 districts. || জাতীয়: ৮ বিভাগ ও ৬৪ জেলা।
+pres.s.6.b.2 || Global: India, Indonesia and Nigeria, with local language, currency and data rules. || বৈশ্বিক: ভারত, ইন্দোনেশিয়া ও নাইজেরিয়া, স্থানীয় ভাষা, মুদ্রা ও তথ্য আইনসহ।
+pres.s.6.b.3 || Projection: US$100M revenue in year 5. || প্রাক্কলন: পঞ্চম বছরে ১০ কোটি মার্কিন ডলার আয়।
+pres.s.7.t || Give us 10 departments and one semester || আমাদের দিন ১০টি বিভাগ ও একটি সেমিস্টার
+pres.s.7.b.0 || We are asking for 10 pilot departments across the three cities, free for one semester. || তিন শহরে ১০টি পাইলট বিভাগ চাই, এক সেমিস্টার বিনামূল্যে।
+pres.s.7.b.1 || Each pilot takes one evidence-based proposal to its academic council. || প্রতিটি পাইলট প্রমাণভিত্তিক একটি প্রস্তাব একাডেমিক কাউন্সিলে তুলবে।
+pres.openDemo || Open the live demo || সরাসরি ডেমো খুলুন
+pitch.title || Pitch deck || পিচ ডেক
+pitch.lede || How CurriQ becomes a business. Every figure on this page is a projection. CurriQ has no customers or revenue yet. || CurriQ কীভাবে ব্যবসা হবে। এই পাতার প্রতিটি সংখ্যা প্রাক্কলন। CurriQ-এর এখনো কোনো গ্রাহক বা আয় নেই।
+pitch.revenue || Revenue by year || বছরভিত্তিক আয়
+pitch.revenueBody || US$ millions || মিলিয়ন মার্কিন ডলার
+pitch.year || Year {{n}} || বছর {{n}}
+pitch.y.0 || 40 institutions in three cities, 300 employers, 1 partner || তিন শহরে ৪০টি প্রতিষ্ঠান, ৩০০ নিয়োগকর্তা, ১ সহযোগী
+pitch.y.1 || All of Bangladesh || সারা বাংলাদেশ
+pitch.y.2 || India || ভারত
+pitch.y.3 || Indonesia and Nigeria || ইন্দোনেশিয়া ও নাইজেরিয়া
+pitch.y.4 || All four countries at scale || চার দেশেই বড় পরিসরে
+pitch.where || What it covers || কী অন্তর্ভুক্ত
+pitch.amount || Revenue || আয়
+pitch.payers || Who pays || কারা অর্থ দেয়
+pitch.payer || Customer || গ্রাহক
+pitch.why || Why they pay || কেন দেয়
+pitch.price || Price per year || বার্ষিক মূল্য
+pitch.count || Year 5 customers || পঞ্চম বছরের গ্রাহক
+pitch.total || Year 5 revenue || পঞ্চম বছরের আয়
+pitch.sum || Total || মোট
+pitch.p.0.n || Universities and polytechnics || বিশ্ববিদ্যালয় ও পলিটেকনিক
+pitch.p.0.w || Evidence for curriculum reviews and accreditation papers || কারিকুলাম পর্যালোচনা ও অ্যাক্রেডিটেশনের কাগজের প্রমাণ
+pitch.p.1.n || Employers || নিয়োগকর্তা
+pitch.p.1.w || Talent and skills insight for their city || নিজ শহরের মেধা ও দক্ষতার চিত্র
+pitch.p.2.n || Governments and development partners || সরকার ও উন্নয়ন সহযোগী
+pitch.p.2.w || Aggregate workforce dashboards || সমষ্টিগত কর্মশক্তির ড্যাশবোর্ড
+pitch.launchPrice || Average global prices. The Bangladesh launch price is {{p}} per program per year. || বৈশ্বিক গড় মূল্য। বাংলাদেশে উদ্বোধনী মূল্য প্রতি প্রোগ্রাম বছরে {{p}}।
+pitch.margin || Gross margin || মোট মুনাফার হার
+pitch.marginBody || Cost to serve is about 25% of revenue: hosting, AI calls, support and local taxonomy review. || সেবার খরচ আয়ের প্রায় ২৫%: হোস্টিং, এআই ব্যবহার, সহায়তা ও স্থানীয় তালিকা পর্যালোচনা।
+pitch.assume || Assumptions || অনুমান
+pitch.a.0 || 85% of customers renew each year. || প্রতি বছর ৮৫% গ্রাহক নবায়ন করেন।
+pitch.a.1 || Prices rise 5% a year. || মূল্য বছরে ৫% বাড়ে।
+pitch.a.2 || 1 in 10 employers who post ads starts to pay. || বিজ্ঞাপন দেওয়া প্রতি ১০ নিয়োগকর্তার ১ জন অর্থ প্রদানকারী হন।
+pitch.a.3 || The year 5 total uses the prices and customer counts in the table above. || পঞ্চম বছরের মোট হিসাব উপরের মূল্য ও গ্রাহক সংখ্যা থেকে এসেছে।
+pitch.expand || Local, national, global || স্থানীয়, জাতীয়, বৈশ্বিক
+pitch.place || Market || বাজার
+pitch.lang || Language || ভাষা
+pitch.pay || Currency and billing || মুদ্রা ও পরিশোধ
+pitch.law || Rules || নিয়মকানুন
+pitch.host || Data location || তথ্যের অবস্থান
+pitch.m.0.n || Dhaka, Chattogram, Rajshahi || ঢাকা, চট্টগ্রাম, রাজশাহী
+pitch.m.0.l || Bangla first, English || প্রথমে বাংলা, সঙ্গে ইংরেজি
+pitch.m.0.p || BDT through bKash, Nagad or bank || বিকাশ, নগদ বা ব্যাংকে টাকা
+pitch.m.0.r || UGC, BAC, BAETE, NSDA || ইউজিসি, BAC, BAETE, NSDA
+pitch.m.0.h || Bangladesh or a named nearby region || বাংলাদেশ বা নির্দিষ্ট কাছের অঞ্চল
+pitch.m.1.n || Bangladesh, 8 divisions and 64 districts || বাংলাদেশ, ৮ বিভাগ ও ৬৪ জেলা
+pitch.m.1.l || Bangla, English || বাংলা, ইংরেজি
+pitch.m.1.p || BDT through bKash, Nagad or bank || বিকাশ, নগদ বা ব্যাংকে টাকা
+pitch.m.1.r || UGC, BAC, BAETE, NSDA and national data rules || ইউজিসি, BAC, BAETE, NSDA ও জাতীয় তথ্য বিধি
+pitch.m.1.h || Bangladesh || বাংলাদেশ
+pitch.m.2.n || India || ভারত
+pitch.m.2.l || English, Hindi || ইংরেজি, হিন্দি
+pitch.m.2.p || INR || ভারতীয় রুপি
+pitch.m.2.r || DPDP Act 2023 || DPDP আইন ২০২৩
+pitch.m.2.h || India || ভারত
+pitch.m.3.n || Indonesia || ইন্দোনেশিয়া
+pitch.m.3.l || Bahasa Indonesia || বাহাসা ইন্দোনেশিয়া
+pitch.m.3.p || IDR || ইন্দোনেশীয় রুপিয়াহ
+pitch.m.3.r || PDP Law 2022 || PDP আইন ২০২২
+pitch.m.3.h || Indonesia || ইন্দোনেশিয়া
+pitch.m.4.n || Nigeria || নাইজেরিয়া
+pitch.m.4.l || English || ইংরেজি
+pitch.m.4.p || NGN || নাইজেরীয় নাইরা
+pitch.m.4.r || Nigeria Data Protection Act 2023 || নাইজেরিয়া তথ্য সুরক্ষা আইন ২০২৩
+pitch.m.4.h || An African region || আফ্রিকার একটি অঞ্চল

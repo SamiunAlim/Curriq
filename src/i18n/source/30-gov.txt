@@ -1,0 +1,86 @@
+audit.title || Audit || অডিট
+audit.lede || Every AI answer, every human decision and every check, in one place. || প্রতিটি এআই উত্তর, মানুষের প্রতিটি সিদ্ধান্ত ও প্রতিটি পরীক্ষা এক জায়গায়।
+audit.tests || AI test set || এআই পরীক্ষা সেট
+audit.testsBody || 12 fixed cases: 4 parser, 3 mapper, 3 gap and 2 coach. || ১২টি নির্দিষ্ট পরীক্ষা: ৪টি পার্সার, ৩টি ম্যাপার, ৩টি ঘাটতি ও ২টি কোচ।
+audit.run || Run AI test set || এআই পরীক্ষা চালান
+audit.running || Running 12 cases || ১২টি পরীক্ষা চলছে
+audit.accuracy || Accuracy || নির্ভুলতা
+audit.accuracyOf || {{pass}} of {{total}} passed || {{total}}টির মধ্যে {{pass}}টি উত্তীর্ণ
+audit.lastRun || Last run {{time}} || সর্বশেষ {{time}}
+audit.never || Not run in this browser yet || এই ব্রাউজারে এখনো চালানো হয়নি
+audit.case || Case || পরীক্ষা
+audit.expected || Expected || প্রত্যাশিত
+audit.actual || Actual || প্রাপ্ত
+audit.result || Result || ফলাফল
+audit.pass || Pass || উত্তীর্ণ
+audit.fail || Fail || অনুত্তীর্ণ
+audit.mode || Mode || ধরন
+audit.modeRules || Rules || নিয়ম
+audit.modeAi || Live AI || লাইভ এআই
+audit.deploy || Deployment check || প্রকাশনা পরীক্ষা
+audit.deployBody || Every public route and feature claim, opened on the live site as a logged-out visitor. || লাইভ সাইটে লগইন ছাড়া খুলে দেখা প্রতিটি পাতা ও ফিচার।
+audit.deployNone || The live site has not been checked yet. || লাইভ সাইট এখনো পরীক্ষা করা হয়নি।
+audit.deploySum || {{pass}} of {{total}} checks passed on {{time}} || {{time}} তারিখে {{total}}টির মধ্যে {{pass}}টি উত্তীর্ণ
+audit.check || Check || পরীক্ষা
+audit.took || Took || সময় লেগেছে
+audit.seconds || {{n}} s || {{n}} সে.
+audit.fair || Fairness check || ন্যায্যতা পরীক্ষা
+audit.fairBody || Compares coaching and survey coverage across institutions and cities for this month. No protected attribute is collected or used. || এ মাসে প্রতিষ্ঠান ও শহরভেদে কোচিং ও জরিপের কাভারেজ তুলনা করে। কোনো সংবেদনশীল বৈশিষ্ট্য সংগ্রহ বা ব্যবহার করা হয় না।
+audit.fairStudents || Students || শিক্ষার্থী
+audit.fairConsent || With consent || সম্মতি আছে
+audit.fairEvidence || Enough local ads || যথেষ্ট স্থানীয় বিজ্ঞাপন
+audit.fairPlans || Plans made here || এখানে তৈরি পরিকল্পনা
+audit.fairResponse || Survey response || জরিপে সাড়া
+audit.fairNote || Students in Chattogram and Rajshahi get coaching from fewer ads than students in Dhaka. Their plans are marked Low confidence. || চট্টগ্রাম ও রাজশাহীর শিক্ষার্থীদের কোচিং ঢাকার চেয়ে কম বিজ্ঞাপনের ভিত্তিতে হয়। তাঁদের পরিকল্পনায় কম আস্থা লেখা থাকে।
+audit.decisions || AI decisions || এআই সিদ্ধান্ত
+audit.decisionsEmpty || No AI agent has run in this browser yet. || এই ব্রাউজারে এখনো কোনো এআই এজেন্ট চলেনি।
+audit.agent || Agent || এজেন্ট
+audit.summary || Input || ইনপুট
+audit.latency || Latency || সময়
+audit.reviewed || Reviewed by || পর্যালোচক
+audit.waiting || Waiting for a human || মানুষের অপেক্ষায়
+audit.log || Audit log || অডিট লগ
+audit.logBody || Append-only. Rows cannot be edited or deleted. Only a full demo reset clears them. || শুধু যোগ করা যায়। সারি বদলানো বা মোছা যায় না। শুধু ডেমো রিসেট করলে মুছে যায়।
+audit.who || Who || কে
+audit.action || Action || কাজ
+audit.entity || Record || রেকর্ড
+audit.before || Before || আগে
+audit.after || After || পরে
+audit.rows || {{n}} rows || {{n}}টি সারি
+feat.title || What CurriQ does || CurriQ কী করে
+feat.lede || Ten claims. Each one names the page, what to do there and what you will see. || দশটি দাবি। প্রতিটিতে আছে কোন পাতা, কী করবেন এবং কী দেখবেন।
+feat.do || Do || করুন
+feat.see || See || দেখুন
+feat.built || Built || তৈরি
+feat.notBuilt || Not built || তৈরি হয়নি
+feat.verified || Checked on the live site on {{date}}. See the results in Audit. || {{date}} তারিখে লাইভ সাইটে পরীক্ষিত। ফলাফল অডিট পাতায়।
+feat.items.0.name || Demand Radar || চাহিদা রাডার
+feat.items.0.do || Choose program BSc CSE, city Dhaka and the last 90 days. Chattogram and Rajshahi work too. || প্রোগ্রাম বিএসসি সিএসই, শহর ঢাকা ও গত ৯০ দিন বেছে নিন। চট্টগ্রাম ও রাজশাহীও আছে।
+feat.items.0.see || The top 20 skills ranked by demand index (R1), with trend arrows and the number of supporting ads. || চাহিদা সূচক (R1) অনুযায়ী শীর্ষ ২০ দক্ষতা, প্রবণতার তীর ও বিজ্ঞাপনের সংখ্যাসহ।
+feat.items.1.name || Employer requirement intake || নিয়োগকর্তার চাহিদা গ্রহণ
+feat.items.1.do || Click "Use sample ad 3", then Extract. || "নমুনা বিজ্ঞাপন ৩ ব্যবহার করুন" চাপুন, তারপর দক্ষতা বের করুন।
+feat.items.1.see || An AI insight card with the normalised skills, a confidence for each, rule IDs, and Approve to add the ad. || এআই বিশ্লেষণ কার্ডে মিলিয়ে নেওয়া দক্ষতা, প্রতিটির আস্থা, নিয়মের আইডি এবং বিজ্ঞাপন যোগ করার অনুমোদন বোতাম।
+feat.items.2.name || Curriculum gap analysis || কারিকুলামের ঘাটতি বিশ্লেষণ
+feat.items.2.do || Click "Analyse curriculum". || "কারিকুলাম বিশ্লেষণ করুন" চাপুন।
+feat.items.2.see || A course and skill heat map with gap scores (R3), Critical, Important and Watch labels, and Low confidence badges (R4). || কোর্স ও দক্ষতার হিট ম্যাপ, ঘাটতি স্কোর (R3), জরুরি, গুরুত্বপূর্ণ ও নজরে রাখুন লেবেল এবং কম আস্থার ব্যাজ (R4)।
+feat.items.3.name || Recommendations with human approval || মানুষের অনুমোদনসহ সুপারিশ
+feat.items.3.do || Open recommendation 1, click Override and type a reason. || সুপারিশ ১ খুলুন, পরিবর্তন করুন চাপুন এবং কারণ লিখুন।
+feat.items.3.see || The status "Overridden by Dept Head", your reason, and a new row in Audit. || "বিভাগীয় প্রধান কর্তৃক পরিবর্তিত" অবস্থা, আপনার কারণ এবং অডিটে নতুন সারি।
+feat.items.4.name || Career coach in Bangla || বাংলায় ক্যারিয়ার কোচ
+feat.items.4.do || Choose sample student 4, click "Make my plan", then switch to বাংলা. || নমুনা শিক্ষার্থী ৪ বেছে নিন, "আমার পরিকল্পনা তৈরি করুন" চাপুন, তারপর বাংলায় যান।
+feat.items.4.see || The student's top 5 skill gaps in their chosen city and a 3-step, 8-week plan with free course links, in Bangla. || পছন্দের শহরে শীর্ষ ৫ ঘাটতি এবং বিনামূল্যের কোর্সের লিংকসহ ৩ ধাপের ৮ সপ্তাহের পরিকল্পনা, বাংলায়।
+feat.items.5.name || Graduate outcome tracking || স্নাতকদের ফলাফল অনুসরণ
+feat.items.5.do || Filter batch 2024 and program BBA. || ব্যাচ ২০২৪ ও প্রোগ্রাম বিবিএ বেছে নিন।
+feat.items.5.see || Employed in field, median months to first job, median salary in BDT, response rate and a "Low response" badge when R8 applies. || নিজ ক্ষেত্রে চাকরির হার, প্রথম চাকরির মধ্যক মাস, টাকায় মধ্যক বেতন, সাড়ার হার এবং R8 প্রযোজ্য হলে "কম সাড়া" ব্যাজ।
+feat.items.6.name || Admin control || অ্যাডমিন নিয়ন্ত্রণ
+feat.items.6.do || Change the Critical gap threshold from 15 to 12 and click Save. || জরুরি ঘাটতির সীমা ১৫ থেকে ১২ করুন এবং সংরক্ষণ করুন।
+feat.items.6.see || The heat map uses the new limit and the change appears in Audit. || হিট ম্যাপে নতুন সীমা ব্যবহৃত হয় এবং পরিবর্তনটি অডিটে দেখা যায়।
+feat.items.7.name || AI test set || এআই পরীক্ষা সেট
+feat.items.7.do || Click "Run AI test set". || "এআই পরীক্ষা চালান" চাপুন।
+feat.items.7.see || 12 test cases with expected and actual results, pass or fail, and overall accuracy. || ১২টি পরীক্ষার প্রত্যাশিত ও প্রাপ্ত ফল, উত্তীর্ণ বা অনুত্তীর্ণ এবং মোট নির্ভুলতা।
+feat.items.8.name || One-click demo || এক ক্লিকে ডেমো
+feat.items.8.do || Open the student or the department head demo link. || শিক্ষার্থী বা বিভাগীয় প্রধানের ডেমো লিংক খুলুন।
+feat.items.8.see || The app opens in that role with sample data and a 4-step guided tour. || নমুনা তথ্য ও ৪ ধাপের নির্দেশিত ভ্রমণসহ অ্যাপটি ঐ ভূমিকায় খোলে।
+feat.items.9.name || Change proposal export || পরিবর্তন প্রস্তাব নামানো
+feat.items.9.do || Click "Export proposal". || "প্রস্তাব নামান" চাপুন।
+feat.items.9.see || A PDF with approved changes, evidence, credit impact (R6) and PO coverage (R5), ready for the academic council. || অনুমোদিত পরিবর্তন, প্রমাণ, ক্রেডিটের প্রভাব (R6) ও PO কাভারেজ (R5) সহ একটি পিডিএফ, একাডেমিক কাউন্সিলের জন্য প্রস্তুত।

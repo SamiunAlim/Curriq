@@ -1,0 +1,156 @@
+data.title || Data || তথ্য
+data.lede || What CurriQ stores, where it comes from, how it is used and when it is deleted. || CurriQ কী রাখে, কোথা থেকে আসে, কীভাবে ব্যবহার হয় এবং কখন মুছে যায়।
+data.model || Data model || তথ্য মডেল
+data.modelBody || An arrow means "is used by". || তীর মানে "যেখানে ব্যবহার হয়"।
+data.lineage || From job ad to recommendation || চাকরির বিজ্ঞাপন থেকে সুপারিশ
+data.lineageBody || Every recommendation keeps the IDs of the ads behind it, so a committee can trace a proposal back to its source. || প্রতিটি সুপারিশে পেছনের বিজ্ঞাপনগুলোর আইডি থাকে, তাই কমিটি প্রস্তাবের উৎস পর্যন্ত যেতে পারে।
+data.steps.0.t || Job ad || চাকরির বিজ্ঞাপন
+data.steps.0.b || Original text is kept, English or Bangla || ইংরেজি বা বাংলা, মূল লেখা রাখা হয়
+data.steps.1.t || Extracted skills || বের করা দক্ষতা
+data.steps.1.b || Parser matches the taxonomy and a person approves || পার্সার তালিকার সঙ্গে মেলায়, একজন মানুষ অনুমোদন করেন
+data.steps.2.t || Demand index || চাহিদা সূচক
+data.steps.2.b || R1, last 90 days || R1, গত ৯০ দিন
+data.steps.3.t || Gap score || ঘাটতি স্কোর
+data.steps.3.b || R2 and R3 against each course || প্রতিটি কোর্সের সঙ্গে R2 ও R3
+data.steps.4.t || Recommendation || সুপারিশ
+data.steps.4.b || Draft with evidence IDs, R4 to R6 checked || প্রমাণের আইডিসহ খসড়া, R4 থেকে R6 যাচাই করা
+data.steps.5.t || Decision || সিদ্ধান্ত
+data.steps.5.b || Department head approves, overrides or rejects || বিভাগীয় প্রধান অনুমোদন, পরিবর্তন বা প্রত্যাখ্যান করেন
+data.fields || Tables and fields || টেবিল ও ফিল্ড
+data.table || Table || টেবিল
+data.purpose || What it holds || কী থাকে
+data.fieldList || Fields || ফিল্ড
+data.rows || Rows now || এখন সারি
+data.t.institutions || Universities and polytechnics || বিশ্ববিদ্যালয় ও পলিটেকনিক
+data.t.programs || Degree and diploma programs with credit limits || ক্রেডিট সীমাসহ ডিগ্রি ও ডিপ্লোমা প্রোগ্রাম
+data.t.courses || Courses and their outcomes || কোর্স ও কোর্সের ফলাফল
+data.t.employers || Employers and whether they are verified || নিয়োগকর্তা ও যাচাইয়ের অবস্থা
+data.t.job_ads || Job ads, original text and extracted skills || বিজ্ঞাপন, মূল লেখা ও বের করা দক্ষতা
+data.t.skills || Taxonomy of 160 skills in 8 groups || ৮ গ্রুপে ১৬০ দক্ষতার তালিকা
+data.t.students || Sample student profiles, no real names || নমুনা শিক্ষার্থীর প্রোফাইল, আসল নাম নেই
+data.t.graduates || Tracer survey answers || ট্রেসার জরিপের উত্তর
+data.t.links || Free online courses, checked by hand || হাতে যাচাই করা বিনামূল্যের অনলাইন কোর্স
+data.t.recommendations || Proposed changes, evidence and decisions || প্রস্তাবিত পরিবর্তন, প্রমাণ ও সিদ্ধান্ত
+data.t.ai_decisions || Every AI answer with confidence and rule IDs || আস্থা ও নিয়মের আইডিসহ প্রতিটি এআই উত্তর
+data.t.audit_log || Append-only history of actions || কাজের ইতিহাস, শুধু যোগ করা যায়
+data.sources || Sources || উৎস
+data.sourcesBody || All records are synthetic. A generator script in the repository creates them from fixed settings, so every visitor sees the same data. The skill taxonomy is inspired by ESCO and O*NET. In production, sources would be employer forms and job ads shared by partners, not scraping. || সব রেকর্ড কৃত্রিম। রিপোজিটরির একটি স্ক্রিপ্ট নির্দিষ্ট সেটিংস থেকে এগুলো তৈরি করে, তাই সবাই একই তথ্য দেখেন। দক্ষতার তালিকা ESCO ও O*NET থেকে অনুপ্রাণিত। বাস্তবে উৎস হবে নিয়োগকর্তার ফরম ও অংশীদারদের দেওয়া বিজ্ঞাপন, স্ক্র্যাপিং নয়।
+data.retention || How long data is kept || তথ্য কতদিন রাখা হয়
+data.kept.0.t || Job ads || চাকরির বিজ্ঞাপন
+data.kept.0.b || 3 years || ৩ বছর
+data.kept.1.t || Student coaching || শিক্ষার্থীর কোচিং
+data.kept.1.b || 2 years after graduation || স্নাতক হওয়ার পর ২ বছর
+data.kept.2.t || Graduate outcomes || স্নাতকদের ফলাফল
+data.kept.2.b || 5 years, as totals only || ৫ বছর, শুধু মোট হিসাব
+data.kept.3.t || Recent actions and preferences || সাম্প্রতিক কাজ ও পছন্দ
+data.kept.3.b || Last 20 actions, 90 days || শেষ ২০টি কাজ, ৯০ দিন
+data.location || Where it is stored || কোথায় রাখা হয়
+data.locationBody || Demo data stays in your browser. When live AI is on, the text of a request goes to the AI provider to get an answer. In production, the institution chooses hosting in Bangladesh or in a named nearby region. || ডেমোর তথ্য আপনার ব্রাউজারেই থাকে। লাইভ এআই চালু থাকলে উত্তরের জন্য অনুরোধের লেখা এআই সেবাদাতার কাছে যায়। বাস্তবে প্রতিষ্ঠান বাংলাদেশে বা নির্দিষ্ট কাছের অঞ্চলে হোস্টিং বেছে নেবে।
+data.yours || Export and delete || নামানো ও মোছা
+data.yoursBody || Download your data as JSON or CSV, or delete it, in Settings. || সেটিংস থেকে আপনার তথ্য JSON বা CSV হিসেবে নামান, অথবা মুছে ফেলুন।
+data.openSettings || Open Settings || সেটিংস খুলুন
+sec.title || Security and responsible AI || নিরাপত্তা ও দায়িত্বশীল এআই
+sec.lede || Who can do what, how input is checked, and what this demo does not protect against. || কে কী করতে পারেন, ইনপুট কীভাবে যাচাই হয় এবং এই ডেমো কোন ঝুঁকি থেকে সুরক্ষা দেয় না।
+sec.matrix || Roles and permissions || ভূমিকা ও অনুমতি
+sec.matrixBody || The same table drives the buttons on screen and the checks in the data layer. || পর্দার বোতাম ও তথ্য স্তরের যাচাই, দুটোই এই তালিকা মেনে চলে।
+sec.permission || Permission || অনুমতি
+sec.allowed || Allowed || অনুমোদিত
+sec.notAllowed || Not allowed || অনুমোদিত নয়
+perm.demand.read || See demand and employers || চাহিদা ও নিয়োগকর্তা দেখা
+perm.coach.own || Use the coach for own profile || নিজের প্রোফাইলে কোচ ব্যবহার
+perm.memory.own || See, export and delete own data || নিজের তথ্য দেখা, নামানো ও মোছা
+perm.ad.write || Add a job ad || চাকরির বিজ্ঞাপন যোগ
+perm.coach.institution || Coach students of own institution || নিজ প্রতিষ্ঠানের শিক্ষার্থীদের কোচিং
+perm.outcomes.read || See graduate outcomes || স্নাতকদের ফলাফল দেখা
+perm.program.analyse || Analyse own programs || নিজের প্রোগ্রাম বিশ্লেষণ
+perm.rec.decide || Approve, override or reject for own programs || নিজের প্রোগ্রামে অনুমোদন, পরিবর্তন বা প্রত্যাখ্যান
+perm.rec.export || Export a change proposal || পরিবর্তন প্রস্তাব নামানো
+perm.audit.read || Read the audit log || অডিট লগ পড়া
+perm.rules.write || Change thresholds || সীমা বদলানো
+perm.users.write || Change user roles || ব্যবহারকারীর ভূমিকা বদলানো
+perm.candidate.decide || Decide on new skills || নতুন দক্ষতার সিদ্ধান্ত
+perm.employer.verify || Verify employers || নিয়োগকর্তা যাচাই
+perm.demo.reset || Reset demo data || ডেমো তথ্য রিসেট
+perm.tests.run || Run the AI test set || এআই পরীক্ষা চালানো
+sec.controls || Controls || সুরক্ষা ব্যবস্থা
+sec.c.0.t || Input || ইনপুট
+sec.c.0.b || Every form and every AI answer is checked against a schema. Uploads are PDF or TXT, 5 MB at most. Bad input is refused with a clear message and nothing is saved. || প্রতিটি ফরম ও এআই উত্তর স্কিমার সঙ্গে মেলানো হয়। আপলোড শুধু PDF বা TXT, সর্বোচ্চ ৫ MB। ভুল ইনপুট স্পষ্ট বার্তাসহ ফিরিয়ে দেওয়া হয় এবং কিছুই সংরক্ষিত হয় না।
+sec.c.1.t || AI output || এআই উত্তর
+sec.c.1.b || An answer is refused if it cites an unknown rule or record, or a link outside the checked list. AI text is shown as plain text, never as code. || অজানা নিয়ম বা রেকর্ড, কিংবা যাচাই করা তালিকার বাইরের লিংক থাকলে উত্তর বাতিল হয়। এআইয়ের লেখা শুধু সাধারণ লেখা হিসেবে দেখানো হয়।
+sec.c.2.t || Secrets || গোপন কী
+sec.c.2.b || The AI key exists only in the server settings. It is never in the code or sent to the browser. || এআই কী শুধু সার্ভারের সেটিংসে থাকে। কোডে থাকে না এবং ব্রাউজারে পাঠানো হয় না।
+sec.c.3.t || Abuse || অপব্যবহার
+sec.c.3.b || The AI endpoint accepts 20 calls per minute per address and stops after 8 seconds. || এআই এন্ডপয়েন্ট প্রতি ঠিকানা থেকে মিনিটে ২০টি অনুরোধ নেয় এবং ৮ সেকেন্ড পর থেমে যায়।
+sec.c.4.t || Human decisions || মানুষের সিদ্ধান্ত
+sec.c.4.b || AI output starts as a draft. Curriculum changes need the department head, new skills and employers need an admin, and an override or rejection needs a written reason. || এআইয়ের উত্তর খসড়া হিসেবে শুরু হয়। কারিকুলাম বদলাতে বিভাগীয় প্রধান, নতুন দক্ষতা ও নিয়োগকর্তার জন্য অ্যাডমিন লাগে, আর পরিবর্তন বা প্রত্যাখ্যানে লিখিত কারণ লাগে।
+sec.c.5.t || Privacy || গোপনীয়তা
+sec.c.5.b || Coaching needs consent. No score, ranking or plan uses gender, religion, age, ethnicity, disability, photo or name origin, and CurriQ never promises a job or salary. || কোচিংয়ের জন্য সম্মতি লাগে। কোনো স্কোর, ক্রম বা পরিকল্পনায় লিঙ্গ, ধর্ম, বয়স, জাতিসত্তা, প্রতিবন্ধিতা, ছবি বা নামের উৎস ব্যবহার হয় না এবং CurriQ চাকরি বা বেতনের প্রতিশ্রুতি দেয় না।
+sec.law || Rules we designed for || যেসব নিয়ম মাথায় রাখা হয়েছে
+sec.lawBody || The design follows the principles of the Personal Data Protection Ordinance 2025, UGC guidance, the Bangladesh Accreditation Council, BAETE, NSDA and BNQF. CurriQ does not claim legal certification or approval by any of them. || নকশায় ব্যক্তিগত উপাত্ত সুরক্ষা অধ্যাদেশ ২০২৫, ইউজিসি, বাংলাদেশ অ্যাক্রেডিটেশন কাউন্সিল, BAETE, NSDA ও BNQF-এর নীতি বিবেচনা করা হয়েছে। CurriQ এদের কারও আইনি সনদ বা অনুমোদন দাবি করে না।
+sec.limits || Known limits || জানা সীমাবদ্ধতা
+limits.0 || There is no login. Anyone can switch demo roles, and the role checks run in the browser. Production needs server accounts and server checks. || লগইন নেই। যে কেউ ডেমো ভূমিকা বদলাতে পারেন এবং ভূমিকার যাচাই ব্রাউজারে চলে। বাস্তবে সার্ভারে অ্যাকাউন্ট ও যাচাই লাগবে।
+limits.1 || Demo data is in the browser and can be changed with developer tools, so the audit log is not tamper-proof here. || ডেমোর তথ্য ব্রাউজারে থাকে এবং ডেভেলপার টুল দিয়ে বদলানো যায়, তাই এখানে অডিট লগ পুরোপুরি সুরক্ষিত নয়।
+limits.2 || The rate limit is kept per server instance, so it slows abuse but does not stop a large attack. || অনুরোধের সীমা প্রতি সার্ভার ইনস্ট্যান্সে রাখা হয়, তাই অপব্যবহার কমে কিন্তু বড় আক্রমণ থামে না।
+limits.3 || Job ads over-represent Dhaka and the formal sector. || চাকরির বিজ্ঞাপনে ঢাকা ও আনুষ্ঠানিক খাতের উপস্থিতি বেশি।
+limits.4 || Tracer surveys have non-response bias. People with jobs may answer more often. || ট্রেসার জরিপে সাড়া না দেওয়ার পক্ষপাত থাকে। চাকরিজীবীরা বেশি উত্তর দিতে পারেন।
+limits.5 || The skill taxonomy needs review by local experts. || দক্ষতার তালিকা স্থানীয় বিশেষজ্ঞদের পর্যালোচনা দরকার।
+limits.6 || The exported PDF is in English only. || নামানো পিডিএফ শুধু ইংরেজিতে।
+arch.title || Architecture || আর্কিটেকচার
+arch.lede || Five AI agents propose. Fixed rules check them. People decide. || পাঁচটি এআই এজেন্ট প্রস্তাব দেয়। নির্দিষ্ট নিয়ম তা যাচাই করে। সিদ্ধান্ত নেন মানুষ।
+arch.system || System || সিস্টেম
+arch.n.ads || Job ads and employer forms || বিজ্ঞাপন ও নিয়োগকর্তার ফরম
+arch.n.ui || Browser app || ব্রাউজার অ্যাপ
+arch.n.uiSub || React, English and Bangla || React, ইংরেজি ও বাংলা
+arch.n.db || Local database || স্থানীয় ডেটাবেস
+arch.n.dbSub || IndexedDB || IndexedDB
+arch.n.harness || Harness || হারনেস
+arch.n.harnessSub || Checks every AI answer || প্রতিটি এআই উত্তর যাচাই করে
+arch.n.api || AI endpoint || এআই এন্ডপয়েন্ট
+arch.n.apiSub || Server function, holds the key || সার্ভার ফাংশন, কী এখানে থাকে
+arch.n.model || Claude || Claude
+arch.n.modelSub || Typed JSON answers || নির্দিষ্ট গঠনের JSON উত্তর
+arch.n.rules || Rules R1 to R9 || নিয়ম R1 থেকে R9
+arch.n.rulesSub || Also the fallback || বিকল্প হিসেবেও কাজ করে
+arch.n.human || Human decision || মানুষের সিদ্ধান্ত
+arch.n.humanSub || Logged in the audit || অডিটে লেখা থাকে
+arch.agents || Agents || এজেন্ট
+arch.agent || Agent || এজেন্ট
+arch.job || Job || কাজ
+arch.gets || Gets || যা পায়
+arch.returns || Returns || যা দেয়
+arch.a.0.n || A. Job Ad Parser || ক. বিজ্ঞাপন পার্সার
+arch.a.0.job || Finds skills in an English or Bangla ad || ইংরেজি বা বাংলা বিজ্ঞাপনে দক্ষতা খোঁজে
+arch.a.0.gets || The ad and matching taxonomy entries || বিজ্ঞাপন ও তালিকার মিল থাকা দক্ষতা
+arch.a.0.returns || Skill IDs, a confidence for each, unknown phrases || দক্ষতার আইডি, প্রতিটির আস্থা, অজানা শব্দ
+arch.a.1.n || B. Skill Mapper || খ. দক্ষতা ম্যাপার
+arch.a.1.job || Links skills to course outcomes || দক্ষতাকে কোর্সের ফলাফলের সঙ্গে যুক্ত করে
+arch.a.1.gets || Skill IDs and matching courses || দক্ষতার আইডি ও মিল থাকা কোর্স
+arch.a.1.returns || Coverage level per skill, new skill candidates || প্রতি দক্ষতার কাভারেজ, নতুন দক্ষতার প্রস্তাব
+arch.a.2.n || C. Curriculum Analyst || গ. কারিকুলাম বিশ্লেষক
+arch.a.2.job || Drafts at most five changes per program || প্রতি প্রোগ্রামে সর্বোচ্চ পাঁচটি পরিবর্তনের খসড়া করে
+arch.a.2.gets || Gap scores, courses and policy notes || ঘাটতি স্কোর, কোর্স ও নীতির নোট
+arch.a.2.returns || Draft recommendations with evidence || প্রমাণসহ খসড়া সুপারিশ
+arch.a.3.n || D. Career Coach || ঘ. ক্যারিয়ার কোচ
+arch.a.3.job || Writes an 8-week plan in English or Bangla || ইংরেজি বা বাংলায় ৮ সপ্তাহের পরিকল্পনা লেখে
+arch.a.3.gets || Student skills, local demand, checked course links || শিক্ষার্থীর দক্ষতা, স্থানীয় চাহিদা, যাচাই করা লিংক
+arch.a.3.returns || Five gaps and three steps || পাঁচটি ঘাটতি ও তিনটি ধাপ
+arch.a.4.n || E. Outcome Analyst || ঙ. ফলাফল বিশ্লেষক
+arch.a.4.job || Explains graduate results || স্নাতকদের ফলাফল ব্যাখ্যা করে
+arch.a.4.gets || Totals only, no person records || শুধু মোট হিসাব, ব্যক্তির রেকর্ড নয়
+arch.a.4.returns || A short summary with response rate || সাড়ার হারসহ ছোট সারসংক্ষেপ
+arch.a.5.n || Coordinator || সমন্বয়কারী
+arch.a.5.job || Runs agents in order, retries once and routes low confidence to people || এজেন্টগুলো ক্রমে চালায়, একবার আবার চেষ্টা করে, কম আস্থার উত্তর মানুষের কাছে পাঠায়
+arch.a.5.gets || Each agent answer || প্রতিটি এজেন্টের উত্তর
+arch.a.5.returns || A decision record and an audit row || একটি সিদ্ধান্ত রেকর্ড ও একটি অডিট সারি
+arch.harness || What the harness checks || হারনেস যা যাচাই করে
+arch.h.0 || The answer matches its schema || উত্তরের গঠন স্কিমার সঙ্গে মেলে
+arch.h.1 || Every cited rule, record and link exists || উল্লেখ করা প্রতিটি নিয়ম, রেকর্ড ও লিংক আছে
+arch.h.2 || The explanation is under 40 words || ব্যাখ্যা ৪০ শব্দের কম
+arch.h.3 || The answer arrives within 8 seconds || উত্তর ৮ সেকেন্ডের মধ্যে আসে
+arch.h.4 || One retry, then the rule-based fallback, labelled on screen || একবার আবার চেষ্টা, তারপর নিয়মভিত্তিক বিকল্প, পর্দায় লেবেলসহ
+arch.h.5 || Confidence below 70% goes to the human queue || আস্থা ৭০%-এর কম হলে মানুষের তালিকায় যায়
+arch.flow || Life of a recommendation || একটি সুপারিশের ধাপ
+arch.flowBody || A department head may decide on a draft at once or mark it as reviewed first. A decided recommendation cannot be decided again. || বিভাগীয় প্রধান খসড়াতেই সিদ্ধান্ত নিতে পারেন, অথবা আগে পর্যালোচিত হিসেবে রাখতে পারেন। একবার সিদ্ধান্ত হলে আবার বদলানো যায় না।
+arch.or || or || অথবা
+arch.loop || Build loop || নির্মাণ চক্র
+arch.loopBody || Each round runs the type check, the build, unit tests for the rules and fallbacks, and a browser test that opens every route and performs every feature claim. A claim that fails after three rounds is marked "Not built". || প্রতি রাউন্ডে টাইপ যাচাই, বিল্ড, নিয়ম ও বিকল্পের ইউনিট পরীক্ষা এবং প্রতিটি পাতা ও ফিচার খুলে দেখার ব্রাউজার পরীক্ষা চলে। তিন রাউন্ডেও না পারলে ফিচারটি "তৈরি হয়নি" লেখা থাকে।

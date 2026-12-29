@@ -1,0 +1,14 @@
+[
+{"id":"T01","agent":"parser","title":"Skill names are normalised","input":{"text":"Skills: ReactJS, Node JS, Postgres, GitHub"},"expected":{"skills":["react","nodejs","sql","git"]}},
+{"id":"T02","agent":"parser","title":"Bangla ad","input":{"text":"প্রয়োজনীয় দক্ষতা: পিএলসি, স্ক্যাডা, মোটর কন্ট্রোল।"},"expected":{"skills":["plc","scada","motor-control"]}},
+{"id":"T03","agent":"parser","title":"Vague ad has no measurable skills (E2)","input":{"text":"Front Desk Officer wanted. Must be smart, hardworking and honest."},"expected":{"skills":[]}},
+{"id":"T04","agent":"parser","title":"Java is not JavaScript","input":{"text":"Requirements: Spring Boot, Core Java, MySQL"},"expected":{"skills":["java","sql"]}},
+{"id":"T05","agent":"mapper","title":"Known synonym maps to the taxonomy","input":{"phrase":"Amazon Web Services","program":"cse"},"expected":{"skill_id":"cloud","coverage_level":0}},
+{"id":"T06","agent":"mapper","title":"Single lab gives half coverage (R2)","input":{"phrase":"MySQL","program":"cse"},"expected":{"skill_id":"sql","coverage_level":0.5}},
+{"id":"T07","agent":"mapper","title":"Unknown skill goes to the queue (E4)","input":{"phrase":"Prompt engineering","program":"cse"},"expected":{"skill_id":null,"candidate":true}},
+{"id":"T08","agent":"gap","title":"Gap 60 × (1 − 0.5) is 30, Critical","input":{"demand":60,"coverage":0.5,"ads":40},"expected":{"gap":30,"severity":"critical","recommend":true}},
+{"id":"T09","agent":"gap","title":"Gap 12 is Important","input":{"demand":12,"coverage":0,"ads":34},"expected":{"gap":12,"severity":"important","recommend":true}},
+{"id":"T10","agent":"gap","title":"29 ads means monitor only (R4)","input":{"demand":40,"coverage":0,"ads":29},"expected":{"gap":40,"severity":"critical","recommend":false}},
+{"id":"T11","agent":"coach","title":"Student 4 gets five gaps and curated links","input":{"student_id":"STU-04"},"expected":{"gaps":5,"steps":3,"includes":["sql","git"],"curated_links":true}},
+{"id":"T12","agent":"coach","title":"The plan promises no job or salary","input":{"student_id":"STU-01"},"expected":{"gaps":5,"steps":3,"no_promises":true,"curated_links":true}}
+]

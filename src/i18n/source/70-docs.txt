@@ -1,0 +1,64 @@
+docs.title || Docs || নির্দেশিকা
+docs.lede || Guides for each role, the rules behind every number, and the choices made while building. || প্রতিটি ভূমিকার গাইড, প্রতিটি সংখ্যার পেছনের নিয়ম এবং তৈরির সময়ের সিদ্ধান্ত।
+docs.on || On this page || এই পাতায়
+docs.guides || Guides || গাইড
+docs.rules || Rules || নিয়ম
+docs.source || Source || উৎস
+docs.policies || Policy notes || নীতির নোট
+docs.log || Decisions log || সিদ্ধান্তের তালিকা
+docs.logBody || Choices made where the plan left room, and why. || পরিকল্পনায় যেখানে সুযোগ ছিল, সেখানে নেওয়া সিদ্ধান্ত ও কারণ।
+docs.faq || Questions || প্রশ্নোত্তর
+docs.open || Open || খুলুন
+docs.g.dept_head.0 || Open Programs and choose your program. || প্রোগ্রাম পাতায় গিয়ে নিজের প্রোগ্রাম বেছে নিন।
+docs.g.dept_head.1 || Press "Analyse curriculum" and read the heat map from the top. || "কারিকুলাম বিশ্লেষণ করুন" চেপে হিট ম্যাপ উপর থেকে পড়ুন।
+docs.g.dept_head.2 || Open Recommendations and approve, override or reject each one. || সুপারিশ পাতায় প্রতিটি অনুমোদন, পরিবর্তন বা প্রত্যাখ্যান করুন।
+docs.g.dept_head.3 || Press "Export proposal" and take the PDF to your academic council. || "প্রস্তাব নামান" চেপে পিডিএফটি একাডেমিক কাউন্সিলে নিয়ে যান।
+docs.g.career.0 || Open Outcomes and filter by batch and program. || ফলাফল পাতায় ব্যাচ ও প্রোগ্রাম বেছে নিন।
+docs.g.career.1 || Check the response rate before you use a number. || কোনো সংখ্যা ব্যবহারের আগে সাড়ার হার দেখুন।
+docs.g.career.2 || Add employer requirements under Employers. || নিয়োগকর্তা পাতায় চাহিদা যোগ করুন।
+docs.g.student.0 || Open Career Coach and check your skills. || ক্যারিয়ার কোচ খুলে নিজের দক্ষতা দেখে নিন।
+docs.g.student.1 || Press "Make my plan". Switch to Bangla at any time. || "আমার পরিকল্পনা তৈরি করুন" চাপুন। যেকোনো সময় বাংলায় যেতে পারেন।
+docs.g.student.2 || Download or delete your data in Settings. || সেটিংসে গিয়ে নিজের তথ্য নামান বা মুছুন।
+docs.g.employer.0 || Open Employers and press the button to add a requirement. || নিয়োগকর্তা পাতা খুলে চাহিদা যোগ করার বোতাম চাপুন।
+docs.g.employer.1 || Paste the ad or upload a PDF or TXT file, then press Extract. || বিজ্ঞাপন পেস্ট করুন বা PDF বা TXT আপলোড করুন, তারপর দক্ষতা বের করুন।
+docs.g.employer.2 || Check the skills and approve. || দক্ষতাগুলো দেখে অনুমোদন করুন।
+docs.g.admin.0 || Set thresholds in Admin. The heat map changes at once. || অ্যাডমিনে সীমা ঠিক করুন। হিট ম্যাপ সঙ্গে সঙ্গে বদলায়।
+docs.g.admin.1 || Decide on new skills and verify employers. || নতুন দক্ষতার সিদ্ধান্ত নিন ও নিয়োগকর্তা যাচাই করুন।
+docs.g.admin.2 || Reset the demo data when you want a clean start. || নতুন করে শুরু করতে ডেমো তথ্য রিসেট করুন।
+docs.g.auditor.0 || Open Audit and run the AI test set. || অডিট খুলে এআই পরীক্ষা চালান।
+docs.g.auditor.1 || Read the log, the AI decisions and the fairness check. || লগ, এআই সিদ্ধান্ত ও ন্যায্যতা পরীক্ষা পড়ুন।
+docs.g.auditor.2 || Auditors can look at everything and change nothing. || নিরীক্ষক সবকিছু দেখতে পারেন, কিছু বদলাতে পারেন না।
+docs.d.0.t || Role is set for each page || প্রতিটি পাতায় ভূমিকা নিজে থেকে ঠিক হয়
+docs.d.0.b || Without a login, each page opens in the role it is made for, so every feature works from its own link. Once you choose a role, its limits apply everywhere. || লগইন না থাকায় প্রতিটি পাতা উপযুক্ত ভূমিকায় খোলে, তাই প্রতিটি ফিচার নিজের লিংক থেকেই চলে। একবার ভূমিকা বেছে নিলে তার সীমা সব জায়গায় প্রযোজ্য।
+docs.d.1.t || Seed dates move with the calendar || নমুনা তথ্যের তারিখ ক্যালেন্ডারের সঙ্গে এগোয়
+docs.d.1.b || Sample ads are dated from today, so the 90-day window always has data. || নমুনা বিজ্ঞাপনের তারিখ আজ থেকে হিসাব করা হয়, তাই ৯০ দিনের জানালায় সব সময় তথ্য থাকে।
+docs.d.2.t || Nine programs, three per city || নয়টি প্রোগ্রাম, প্রতি শহরে তিনটি
+docs.d.2.b || Each city has CSE, BBA and Electrical, so cities can be compared. The short links open the Dhaka programs. || প্রতি শহরে সিএসই, বিবিএ ও ইলেকট্রিক্যাল আছে, তাই শহর তুলনা করা যায়। ছোট লিংকে ঢাকার প্রোগ্রাম খোলে।
+docs.d.3.t || Changes stay inside the credit plan || পরিবর্তন ক্রেডিট পরিকল্পনার মধ্যেই থাকে
+docs.d.3.b || CurriQ first replaces or adds a course outcome. It suggests a new 3-credit course only when the gap is 45 or more and R6 allows it. || CurriQ আগে কোর্সের ফলাফল বদলায় বা যোগ করে। ঘাটতি ৪৫ বা বেশি হলে এবং R6 অনুমতি দিলে তবেই নতুন ৩ ক্রেডিটের কোর্স প্রস্তাব করে।
+docs.d.4.t || Overridden changes go into the PDF || পরিবর্তিত সুপারিশও পিডিএফে যায়
+docs.d.4.b || An override is the head's own version, so the PDF includes it and says so. || পরিবর্তিত সুপারিশ বিভাগীয় প্রধানের নিজের সংস্করণ, তাই পিডিএফে তা উল্লেখসহ থাকে।
+docs.d.5.t || The PDF is in English || পিডিএফ ইংরেজিতে
+docs.d.5.b || The browser PDF library cannot shape Bangla letters correctly, and a proposal with broken text would be worse than one in English. || ব্রাউজারের পিডিএফ লাইব্রেরি বাংলা যুক্তাক্ষর ঠিকভাবে দেখাতে পারে না। ভাঙা লেখার চেয়ে ইংরেজি প্রস্তাব ভালো।
+docs.d.6.t || One 8-second limit for the whole AI call || পুরো এআই অনুরোধে একটিই ৮ সেকেন্ডের সীমা
+docs.d.6.b || A bad answer is retried once if time is left. A timeout is not retried. The rule-based fallback answers instead. || সময় থাকলে ভুল উত্তরে একবার আবার চেষ্টা হয়। সময় শেষ হলে আর চেষ্টা হয় না, নিয়মভিত্তিক বিকল্প উত্তর দেয়।
+docs.d.7.t || Rules decide the numbers, AI writes the words || সংখ্যা ঠিক করে নিয়ম, লেখা তৈরি করে এআই
+docs.d.7.b || Gap scores, credits and PO coverage always come from R1 to R6. The AI cannot change them. || ঘাটতি স্কোর, ক্রেডিট ও PO কাভারেজ সব সময় R1 থেকে R6 থেকে আসে। এআই তা বদলাতে পারে না।
+docs.d.8.t || One recommendation is already approved || একটি সুপারিশ আগেই অনুমোদিত
+docs.d.8.b || The Dhaka CSE demo starts with one approved change so a first-time visitor can export a proposal. || ঢাকার সিএসই ডেমোতে একটি পরিবর্তন আগে থেকেই অনুমোদিত, যাতে নতুন দর্শনার্থী প্রস্তাব নামাতে পারেন।
+docs.d.9.t || Course links were checked || কোর্সের লিংক যাচাই করা
+docs.d.9.b || All 30 free course links opened when the site was built. The coach can only use links from this list. || সাইট তৈরির সময় ৩০টি বিনামূল্যের লিংকই খুলেছে। কোচ শুধু এই তালিকার লিংক দিতে পারে।
+docs.d.10.t || Claude is the live model || লাইভ মডেল Claude
+docs.d.10.b || The server function calls Claude Opus 5.6 when a key is set. That model keeps requests for 30 days, so production use needs an agreement on this. || কী দেওয়া থাকলে সার্ভার ফাংশন Claude Opus 5.6 ব্যবহার করে। মডেলটি অনুরোধ ৩০ দিন রাখে, তাই বাস্তব ব্যবহারে এ নিয়ে সম্মতি দরকার।
+docs.d.11.t || Sign-up form stays local || সাইন-আপ ফরম স্থানীয়
+docs.d.11.b || There is no database, so a request is saved in the visitor's browser and the form says so. || কোনো ডেটাবেস নেই, তাই অনুরোধ দর্শনার্থীর ব্রাউজারে থাকে এবং ফরমে তা লেখা আছে।
+docs.q.0.q || Is any of this data real? || এখানকার কোনো তথ্য কি আসল?
+docs.q.0.a || No. Every person, employer, institution and job ad is synthetic. The course links are real. || না। প্রতিটি ব্যক্তি, নিয়োগকর্তা, প্রতিষ্ঠান ও বিজ্ঞাপন কৃত্রিম। কোর্সের লিংকগুলো আসল।
+docs.q.1.q || Can CurriQ change our syllabus? || CurriQ কি আমাদের সিলেবাস বদলাতে পারে?
+docs.q.1.a || No. It drafts proposals. Your academic council approves them. || না। এটি প্রস্তাবের খসড়া করে। অনুমোদন দেয় আপনার একাডেমিক কাউন্সিল।
+docs.q.2.q || What does "Rule-based fallback" mean? || "নিয়মভিত্তিক বিকল্প" মানে কী?
+docs.q.2.a || The live AI was off, too slow or gave an invalid answer, so fixed rules produced the result. || লাইভ এআই বন্ধ, খুব ধীর বা ভুল উত্তর দিয়েছে, তাই নির্দিষ্ট নিয়মে ফল তৈরি হয়েছে।
+docs.q.3.q || Why does Rajshahi show Low confidence? || রাজশাহীতে কম আস্থা দেখায় কেন?
+docs.q.3.a || Fewer than 30 ads support those skills there. R4 says to monitor and not to change the curriculum yet. || সেখানে ঐ দক্ষতাগুলোর পক্ষে ৩০টির কম বিজ্ঞাপন আছে। R4 অনুযায়ী নজরে রাখতে হবে, এখনই কারিকুলাম বদলানো নয়।
+docs.q.4.q || How do I start over? || নতুন করে শুরু করব কীভাবে?
+docs.q.4.a || Open Admin and press "Reset demo data". || অ্যাডমিন খুলে "ডেমো তথ্য রিসেট" চাপুন।

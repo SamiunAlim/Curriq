@@ -1,0 +1,149 @@
+common.close || Close || বন্ধ করুন
+common.save || Save || সংরক্ষণ করুন
+common.cancel || Cancel || বাতিল
+common.all || All || সব
+common.allCities || All cities || সব শহর
+common.city || City || শহর
+common.program || Program || প্রোগ্রাম
+common.batch || Batch || ব্যাচ
+common.skill || Skill || দক্ষতা
+common.status || Status || অবস্থা
+common.time || Time || সময়
+common.date || Date || তারিখ
+common.synthetic || Synthetic demo data || কৃত্রিম ডেমো তথ্য
+common.estimate || Estimate || আনুমানিক
+common.projection || Projection || প্রাক্কলন
+common.skip || Skip to content || মূল অংশে যান
+common.loading || Loading || লোড হচ্ছে
+common.error || Something went wrong || কিছু একটা ভুল হয়েছে
+common.errorBody || The page could not load its data. Reload it, or reset the demo data in Admin. || পাতাটি তথ্য লোড করতে পারেনি। আবার লোড করুন, অথবা অ্যাডমিন থেকে ডেমো তথ্য রিসেট করুন।
+common.reload || Reload || আবার লোড করুন
+common.optional || optional || ঐচ্ছিক
+common.ads || {{n}} ads || {{n}}টি বিজ্ঞাপন
+common.yes || Yes || হ্যাঁ
+common.no || No || না
+common.next || Next || পরের
+common.back || Back || আগের
+common.view || Open || খুলুন
+city.Dhaka || Dhaka || ঢাকা
+city.Chattogram || Chattogram || চট্টগ্রাম
+city.Rajshahi || Rajshahi || রাজশাহী
+family.cse || BSc CSE || বিএসসি সিএসই
+family.bba || BBA || বিবিএ
+family.eet || Diploma in Electrical Technology || ডিপ্লোমা ইন ইলেকট্রিক্যাল টেকনোলজি
+group.software || Software || সফটওয়্যার
+group.data || Data || ডেটা
+group.business || Business || ব্যবসা
+group.finance || Finance || অর্থ
+group.electrical || Electrical || ইলেকট্রিক্যাল
+group.communication || Communication || যোগাযোগ
+group.marketing || Digital marketing || ডিজিটাল মার্কেটিং
+group.readiness || Work-readiness || কর্মপ্রস্তুতি
+severity.critical || Critical || জরুরি
+severity.important || Important || গুরুত্বপূর্ণ
+severity.watch || Watch || নজরে রাখুন
+severity.low || Low confidence || কম আস্থা
+status.Draft || Draft || খসড়া
+status.Reviewed || Reviewed || পর্যালোচিত
+status.Approved || Approved || অনুমোদিত
+status.Overridden || Overridden || পরিবর্তিত
+status.Rejected || Rejected || প্রত্যাখ্যাত
+status.Exported || Exported || রপ্তানি হয়েছে
+role.student || Student || শিক্ষার্থী
+role.career || Career officer || ক্যারিয়ার অফিসার
+role.dept_head || Department head || বিভাগীয় প্রধান
+role.employer || Employer HR || নিয়োগকর্তা এইচআর
+role.admin || Platform admin || প্ল্যাটফর্ম অ্যাডমিন
+role.auditor || Auditor || নিরীক্ষক
+nav.home || Home || হোম
+nav.dashboard || Dashboard || ড্যাশবোর্ড
+nav.demand || Demand Radar || চাহিদা রাডার
+nav.programs || Programs || প্রোগ্রাম
+nav.recs || Recommendations || সুপারিশ
+nav.coach || Career Coach || ক্যারিয়ার কোচ
+nav.outcomes || Outcomes || স্নাতকদের ফলাফল
+nav.employers || Employers || নিয়োগকর্তা
+nav.settings || Settings || সেটিংস
+nav.admin || Admin || অ্যাডমিন
+nav.features || Features || ফিচার
+nav.demoUser || Demo: student || ডেমো: শিক্ষার্থী
+nav.demoAdmin || Demo: department head || ডেমো: বিভাগীয় প্রধান
+nav.data || Data || তথ্য
+nav.security || Security || নিরাপত্তা
+nav.architecture || Architecture || আর্কিটেকচার
+nav.presentation || Presentation || উপস্থাপনা
+nav.pitchdeck || Pitch deck || পিচ ডেক
+nav.audit || Audit || অডিট
+nav.docs || Docs || নির্দেশিকা
+nav.launch || Launch || উদ্বোধন
+nav.menu || All pages || সব পাতা
+nav.groupProduct || Product || পণ্য
+nav.groupDemo || Demo || ডেমো
+nav.groupTrust || Trust || আস্থা
+nav.groupAbout || About || পরিচিতি
+nav.language || Switch to Bangla || Switch to English
+nav.languageShort || বাংলা || English
+nav.openApp || Open the app || অ্যাপ খুলুন
+footer.about || CurriQ is a demo. Every person, employer and institution in it is synthetic. || CurriQ একটি ডেমো। এখানকার প্রতিটি ব্যক্তি, নিয়োগকর্তা ও প্রতিষ্ঠান কৃত্রিম।
+footer.draft || CurriQ drafts proposals. Academic councils decide. || CurriQ প্রস্তাবের খসড়া করে। সিদ্ধান্ত নেয় একাডেমিক কাউন্সিল।
+persona.acting || You are viewing as || আপনি দেখছেন যে ভূমিকায়
+persona.auto || Set automatically for each page || প্রতিটি পাতার জন্য নিজে থেকে নির্ধারিত
+persona.autoOption || Automatic || স্বয়ংক্রিয়
+persona.choose || Demo role || ডেমো ভূমিকা
+persona.readonly || Read only for this role || এই ভূমিকায় শুধু দেখা যাবে
+persona.readonlyBody || {{name}} can look at this page but not change anything here. || {{name}} এই পাতা দেখতে পারবেন, কিন্তু কিছু বদলাতে পারবেন না।
+persona.continue || Continue as {{name}} || {{name}} হিসেবে চালিয়ে যান
+persona.denied || Your current role may not do this. || আপনার বর্তমান ভূমিকায় এটি করা যাবে না।
+insight.title || AI insight || এআই বিশ্লেষণ
+insight.live || Live AI || লাইভ এআই
+insight.fallback || Rule-based fallback || নিয়মভিত্তিক বিকল্প
+insight.confidence || Confidence || আস্থা
+insight.why || Why || কারণ
+insight.rules || Rules used || ব্যবহৃত নিয়ম
+insight.records || Records used || ব্যবহৃত তথ্য
+insight.approve || Approve || অনুমোদন করুন
+insight.override || Override || পরিবর্তন করুন
+insight.approved || Approved by {{name}} || {{name}} অনুমোদন করেছেন
+insight.overridden || Overridden by {{name}} || {{name}} পরিবর্তন করেছেন
+insight.human || Confidence is below the limit. This is in the human review queue. || আস্থা নির্ধারিত সীমার নিচে। এটি মানুষের পর্যালোচনার তালিকায় আছে।
+insight.reasonTitle || Give your reason || আপনার কারণ লিখুন
+insight.reasonBody || Your reason is saved in the audit log. || আপনার কারণ অডিট লগে সংরক্ষিত থাকবে।
+insight.reason || Reason || কারণ
+insight.reasonError || Write at least 5 characters. || অন্তত ৫টি অক্ষর লিখুন।
+insight.reasonHint || For example: we already teach this in the new lab manual. || যেমন: নতুন ল্যাব ম্যানুয়ালে এটি আগেই পড়ানো হয়।
+insight.noEvidence || No matching evidence. This needs a human. || মিল আছে এমন প্রমাণ নেই। মানুষের সিদ্ধান্ত দরকার।
+toast.saved || Saved || সংরক্ষিত হয়েছে
+toast.already || Already decided by {{name}}. Nothing was changed. || {{name}} আগেই সিদ্ধান্ত নিয়েছেন। কিছু বদলানো হয়নি।
+toast.failed || That did not work. Nothing was saved. || কাজটি হয়নি। কিছুই সংরক্ষিত হয়নি।
+tour.label || Guided tour || নির্দেশিত ভ্রমণ
+tour.step || Step {{n}} of {{total}} || ধাপ {{n}} / {{total}}
+tour.finish || Finish || শেষ
+tour.go || Show me || দেখান
+tour.student.0.title || Your profile || আপনার প্রোফাইল
+tour.student.0.body || You are Rahim, a synthetic BSc CSE student. These are the skills you already have. || আপনি রহিম, বিএসসি সিএসই-র একজন কৃত্রিম শিক্ষার্থী। এগুলো আপনার বর্তমান দক্ষতা।
+tour.student.1.title || Make a plan || পরিকল্পনা তৈরি করুন
+tour.student.1.body || Press "Make my plan" to compare your skills with this month's job ads and get an 8-week plan. || "আমার পরিকল্পনা তৈরি করুন" চাপুন। এ মাসের চাকরির বিজ্ঞাপনের সঙ্গে আপনার দক্ষতা মিলিয়ে ৮ সপ্তাহের পরিকল্পনা পাবেন।
+tour.student.2.title || See what employers want || নিয়োগকর্তারা কী চান দেখুন
+tour.student.2.body || Demand Radar ranks the skills in local job ads. || চাহিদা রাডারে স্থানীয় বিজ্ঞাপনের দক্ষতাগুলো ক্রমানুসারে দেখা যায়।
+tour.student.3.title || Your data is yours || আপনার তথ্য আপনারই
+tour.student.3.body || In Settings you can see, download and delete what CurriQ remembers about you. || সেটিংসে CurriQ আপনার সম্পর্কে যা মনে রাখে তা দেখতে, নামাতে ও মুছতে পারবেন।
+tour.admin.0.title || The state of your programs || আপনার প্রোগ্রামের অবস্থা
+tour.admin.0.body || Start with four numbers: graduates in field, skill coverage, critical gaps and new ads. || চারটি সংখ্যা দিয়ে শুরু করুন: নিজ ক্ষেত্রে চাকরি, দক্ষতার কাভারেজ, জরুরি ঘাটতি ও নতুন বিজ্ঞাপন।
+tour.admin.1.title || Find the gaps || ঘাটতি খুঁজুন
+tour.admin.1.body || Press "Analyse curriculum" to compare every course with employer demand. || "কারিকুলাম বিশ্লেষণ করুন" চাপুন। প্রতিটি কোর্স নিয়োগকর্তার চাহিদার সঙ্গে মেলানো হবে।
+tour.admin.2.title || You decide || সিদ্ধান্ত আপনার
+tour.admin.2.body || Approve, override or reject each recommendation. Then export a proposal for the academic council. || প্রতিটি সুপারিশ অনুমোদন, পরিবর্তন বা প্রত্যাখ্যান করুন। এরপর একাডেমিক কাউন্সিলের জন্য প্রস্তাব নামান।
+tour.admin.3.title || Everything is logged || সবকিছু লগে থাকে
+tour.admin.3.body || Each AI answer and each human decision has a row in the audit log. || প্রতিটি এআই উত্তর ও মানুষের প্রতিটি সিদ্ধান্ত অডিট লগে থাকে।
+ai.parser.explain || Skills matched to the taxonomy: {{count}}. Phrases it does not know: {{unknown}}. || তালিকার সঙ্গে মেলানো দক্ষতা: {{count}}। অজানা শব্দ: {{unknown}}।
+ai.parser.none || The ad names no measurable skill, so it is left out of the demand index. || বিজ্ঞাপনে পরিমাপযোগ্য কোনো দক্ষতা নেই, তাই এটি চাহিদা সূচকে ধরা হয়নি।
+ai.mapper.explain || {{count}} of {{total}} skills are not fully covered by required courses. || {{total}}টির মধ্যে {{count}}টি দক্ষতা আবশ্যিক কোর্সে পুরোপুরি নেই।
+ai.analyst.explain || {{count}} gaps have enough ads to act on. {{top}} has the highest gap score. || {{count}}টি ঘাটতির পক্ষে যথেষ্ট বিজ্ঞাপন আছে। সবচেয়ে বড় ঘাটতি {{top}}।
+ai.analyst.none || No gap has enough ads to support a change, so keep monitoring. || পরিবর্তনের পক্ষে যথেষ্ট বিজ্ঞাপন নেই, তাই নজরে রাখুন।
+ai.coach.explain || These five skills are the most requested ones you do not list yet, based on {{ads}} ads. || {{ads}}টি বিজ্ঞাপন অনুযায়ী এই পাঁচটি দক্ষতা সবচেয়ে বেশি চাওয়া হয়, যা আপনার তালিকায় নেই।
+ai.coach.low || Only {{ads}} ads support this plan, so treat it as a first idea. || মাত্র {{ads}}টি বিজ্ঞাপনের ভিত্তিতে তৈরি, তাই এটিকে প্রাথমিক ধারণা হিসেবে নিন।
+ai.outcome.explain || {{inField}}% of those who answered work in their field within 6 months. The median time to a first job is {{months}} months. {{responded}} graduates answered ({{rate}}%). || যাঁরা উত্তর দিয়েছেন তাঁদের {{inField}}% ৬ মাসের মধ্যে নিজ ক্ষেত্রে কাজ পেয়েছেন। প্রথম চাকরি পেতে মধ্যক সময় {{months}} মাস। {{responded}} জন উত্তর দিয়েছেন ({{rate}}%)।
+ai.outcome.low || Only {{responded}} graduates answered ({{rate}}%), so do not draw conclusions yet. Among them, {{inField}}% work in their field within 6 months and the median time to a first job is {{months}} months. || মাত্র {{responded}} জন উত্তর দিয়েছেন ({{rate}}%), তাই এখনই সিদ্ধান্তে যাবেন না। তাঁদের {{inField}}% ৬ মাসের মধ্যে নিজ ক্ষেত্রে কাজ পেয়েছেন এবং প্রথম চাকরি পেতে মধ্যক সময় {{months}} মাস।
+ai.outcome.why || Counts only graduates who answered. Non-response is shown on its own. || শুধু যাঁরা উত্তর দিয়েছেন তাঁদের গণনা করা হয়েছে। সাড়াহীনদের আলাদা দেখানো হয়েছে।
+notFound.title || This page does not exist || এই পাতাটি নেই
+notFound.body || Check the address, or start again from the home page. || ঠিকানাটি দেখে নিন, অথবা হোম পাতা থেকে আবার শুরু করুন।

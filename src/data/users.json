@@ -1,0 +1,10 @@
+[
+{"id":"USR-1","name":"Rahim (synthetic)","role":"student","scope":"STU-01"},
+{"id":"USR-2","name":"Dept Head, CSE (synthetic)","role":"dept_head","scope":"cse"},
+{"id":"USR-3","name":"Dept Head, BBA (synthetic)","role":"dept_head","scope":"bba"},
+{"id":"USR-4","name":"Dept Head, Electrical (synthetic)","role":"dept_head","scope":"eet"},
+{"id":"USR-5","name":"Career Officer (synthetic)","role":"career","scope":"INS-1"},
+{"id":"USR-6","name":"Employer HR, Meghdoot Softworks (synthetic)","role":"employer","scope":"EMP-01"},
+{"id":"USR-7","name":"Platform Admin (synthetic)","role":"admin","scope":"all"},
+{"id":"USR-8","name":"Auditor (synthetic)","role":"auditor","scope":"all"}
+]

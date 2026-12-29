@@ -1,0 +1,1292 @@
+{
+ "common": {
+  "close": "Close",
+  "save": "Save",
+  "cancel": "Cancel",
+  "all": "All",
+  "allCities": "All cities",
+  "city": "City",
+  "program": "Program",
+  "batch": "Batch",
+  "skill": "Skill",
+  "status": "Status",
+  "time": "Time",
+  "date": "Date",
+  "synthetic": "Synthetic demo data",
+  "estimate": "Estimate",
+  "projection": "Projection",
+  "skip": "Skip to content",
+  "loading": "Loading",
+  "error": "Something went wrong",
+  "errorBody": "The page could not load its data. Reload it, or reset the demo data in Admin.",
+  "reload": "Reload",
+  "optional": "optional",
+  "ads": "{{n}} ads",
+  "yes": "Yes",
+  "no": "No",
+  "next": "Next",
+  "back": "Back",
+  "view": "Open"
+ },
+ "city": {
+  "Dhaka": "Dhaka",
+  "Chattogram": "Chattogram",
+  "Rajshahi": "Rajshahi"
+ },
+ "family": {
+  "cse": "BSc CSE",
+  "bba": "BBA",
+  "eet": "Diploma in Electrical Technology"
+ },
+ "group": {
+  "software": "Software",
+  "data": "Data",
+  "business": "Business",
+  "finance": "Finance",
+  "electrical": "Electrical",
+  "communication": "Communication",
+  "marketing": "Digital marketing",
+  "readiness": "Work-readiness"
+ },
+ "severity": {
+  "critical": "Critical",
+  "important": "Important",
+  "watch": "Watch",
+  "low": "Low confidence"
+ },
+ "status": {
+  "Draft": "Draft",
+  "Reviewed": "Reviewed",
+  "Approved": "Approved",
+  "Overridden": "Overridden",
+  "Rejected": "Rejected",
+  "Exported": "Exported"
+ },
+ "role": {
+  "student": "Student",
+  "career": "Career officer",
+  "dept_head": "Department head",
+  "employer": "Employer HR",
+  "admin": "Platform admin",
+  "auditor": "Auditor"
+ },
+ "nav": {
+  "home": "Home",
+  "dashboard": "Dashboard",
+  "demand": "Demand Radar",
+  "programs": "Programs",
+  "recs": "Recommendations",
+  "coach": "Career Coach",
+  "outcomes": "Outcomes",
+  "employers": "Employers",
+  "settings": "Settings",
+  "admin": "Admin",
+  "features": "Features",
+  "demoUser": "Demo: student",
+  "demoAdmin": "Demo: department head",
+  "data": "Data",
+  "security": "Security",
+  "architecture": "Architecture",
+  "presentation": "Presentation",
+  "pitchdeck": "Pitch deck",
+  "audit": "Audit",
+  "docs": "Docs",
+  "launch": "Launch",
+  "menu": "All pages",
+  "groupProduct": "Product",
+  "groupDemo": "Demo",
+  "groupTrust": "Trust",
+  "groupAbout": "About",
+  "language": "Switch to Bangla",
+  "languageShort": "বাংলা",
+  "openApp": "Open the app"
+ },
+ "footer": {
+  "about": "CurriQ is a demo. Every person, employer and institution in it is synthetic.",
+  "draft": "CurriQ drafts proposals. Academic councils decide."
+ },
+ "persona": {
+  "acting": "You are viewing as",
+  "auto": "Set automatically for each page",
+  "autoOption": "Automatic",
+  "choose": "Demo role",
+  "readonly": "Read only for this role",
+  "readonlyBody": "{{name}} can look at this page but not change anything here.",
+  "continue": "Continue as {{name}}",
+  "denied": "Your current role may not do this."
+ },
+ "insight": {
+  "title": "AI insight",
+  "live": "Live AI",
+  "fallback": "Rule-based fallback",
+  "confidence": "Confidence",
+  "why": "Why",
+  "rules": "Rules used",
+  "records": "Records used",
+  "approve": "Approve",
+  "override": "Override",
+  "approved": "Approved by {{name}}",
+  "overridden": "Overridden by {{name}}",
+  "human": "Confidence is below the limit. This is in the human review queue.",
+  "reasonTitle": "Give your reason",
+  "reasonBody": "Your reason is saved in the audit log.",
+  "reason": "Reason",
+  "reasonError": "Write at least 5 characters.",
+  "reasonHint": "For example: we already teach this in the new lab manual.",
+  "noEvidence": "No matching evidence. This needs a human."
+ },
+ "toast": {
+  "saved": "Saved",
+  "already": "Already decided by {{name}}. Nothing was changed.",
+  "failed": "That did not work. Nothing was saved."
+ },
+ "tour": {
+  "label": "Guided tour",
+  "step": "Step {{n}} of {{total}}",
+  "finish": "Finish",
+  "go": "Show me",
+  "student": [
+   {
+    "title": "Your profile",
+    "body": "You are Rahim, a synthetic BSc CSE student. These are the skills you already have."
+   },
+   {
+    "title": "Make a plan",
+    "body": "Press \"Make my plan\" to compare your skills with this month's job ads and get an 8-week plan."
+   },
+   {
+    "title": "See what employers want",
+    "body": "Demand Radar ranks the skills in local job ads."
+   },
+   {
+    "title": "Your data is yours",
+    "body": "In Settings you can see, download and delete what CurriQ remembers about you."
+   }
+  ],
+  "admin": [
+   {
+    "title": "The state of your programs",
+    "body": "Start with four numbers: graduates in field, skill coverage, critical gaps and new ads."
+   },
+   {
+    "title": "Find the gaps",
+    "body": "Press \"Analyse curriculum\" to compare every course with employer demand."
+   },
+   {
+    "title": "You decide",
+    "body": "Approve, override or reject each recommendation. Then export a proposal for the academic council."
+   },
+   {
+    "title": "Everything is logged",
+    "body": "Each AI answer and each human decision has a row in the audit log."
+   }
+  ]
+ },
+ "ai": {
+  "parser": {
+   "explain": "Skills matched to the taxonomy: {{count}}. Phrases it does not know: {{unknown}}.",
+   "none": "The ad names no measurable skill, so it is left out of the demand index."
+  },
+  "mapper": {
+   "explain": "{{count}} of {{total}} skills are not fully covered by required courses."
+  },
+  "analyst": {
+   "explain": "{{count}} gaps have enough ads to act on. {{top}} has the highest gap score.",
+   "none": "No gap has enough ads to support a change, so keep monitoring."
+  },
+  "coach": {
+   "explain": "These five skills are the most requested ones you do not list yet, based on {{ads}} ads.",
+   "low": "Only {{ads}} ads support this plan, so treat it as a first idea."
+  },
+  "outcome": {
+   "explain": "{{inField}}% of those who answered work in their field within 6 months. The median time to a first job is {{months}} months. {{responded}} graduates answered ({{rate}}%).",
+   "low": "Only {{responded}} graduates answered ({{rate}}%), so do not draw conclusions yet. Among them, {{inField}}% work in their field within 6 months and the median time to a first job is {{months}} months.",
+   "why": "Counts only graduates who answered. Non-response is shown on its own."
+  }
+ },
+ "notFound": {
+  "title": "This page does not exist",
+  "body": "Check the address, or start again from the home page.",
+  "home": "Go to the home page"
+ },
+ "dash": {
+  "title": "Skills and jobs at a glance",
+  "lede": "How well programs match what employers ask for, and where graduates end up.",
+  "inField": "Employed in field within 6 months",
+  "inFieldNote": "Demo baseline 41%, target 60%",
+  "coverage": "Coverage of the top 30 skills",
+  "coverageNote": "Demo baseline 48%, target 75%",
+  "critical": "Critical gaps",
+  "criticalNote": "Across {{n}} programs, top 30 skills",
+  "adsMonth": "New ads in the last 30 days",
+  "adsNote": "Repeat postings are counted once",
+  "compare": "City comparison",
+  "compareBody": "Share of graduates in field within 6 months, and average coverage of the top 30 skills.",
+  "table": "Show as a table",
+  "next": "Where to go next",
+  "goDemand": "Which skills are employers asking for?",
+  "goPrograms": "Where does the curriculum miss them?",
+  "goCoach": "What should a student learn next?",
+  "goOutcomes": "Do graduates get jobs in their field?",
+  "goEmployers": "Add an employer requirement",
+  "allPrograms": "All programs"
+ },
+ "demand": {
+  "title": "Demand Radar",
+  "lede": "The skills employers ask for most, counted from job ads.",
+  "window": "Period",
+  "days": "Last {{n}} days",
+  "top": "Top {{n}} skills",
+  "basis": "Based on {{n}} ads. Rule R1: ads older than 45 days count half.",
+  "index": "Demand index",
+  "trend": "Trend",
+  "ads": "Supporting ads",
+  "up": "Rising by {{n}} points",
+  "down": "Falling by {{n}} points",
+  "flat": "Steady",
+  "lowTitle": "Too few ads for firm conclusions",
+  "lowBody": "There are {{n}} ads here and rule R4 asks for {{min}}. Use this list to monitor, not to change a curriculum.",
+  "emptyTitle": "No ads in this view",
+  "emptyBody": "Choose all cities or a longer period.",
+  "lowHint": "A dashed badge means fewer than {{min}} ads mention the skill."
+ },
+ "emp": {
+  "title": "Employers and job ads",
+  "lede": "Every ad behind the numbers, including the ones CurriQ merged or left out.",
+  "add": "Add an ad",
+  "filter": "Show",
+  "f": {
+   "all": "All ads",
+   "merged": "Same ad on several sites",
+   "none": "No measurable skills",
+   "bangla": "Bangla or mixed language"
+  },
+  "count": "{{n}} ads",
+  "sources": "{{n}} sources",
+  "source1": "1 source",
+  "noSkills": "No measurable skills",
+  "excluded": "Left out of the demand index",
+  "lang": {
+   "en": "English",
+   "bn": "Bangla",
+   "mixed": "Mixed language"
+  },
+  "verified": "Verified",
+  "unverified": "Not verified",
+  "original": "Original text",
+  "more": "Show more",
+  "employers": "Employers",
+  "ads": "Job ads",
+  "sector": "Sector",
+  "size": "Staff"
+ },
+ "intake": {
+  "title": "Add an employer requirement",
+  "lede": "Paste a job ad in English or Bangla. CurriQ lists its skills and you approve them.",
+  "samples": "Try a sample",
+  "sample": "Use sample ad {{n}}",
+  "employer": "Employer",
+  "jobTitle": "Job title",
+  "text": "Job ad text",
+  "textHint": "Do not paste names, phone numbers or emails of real people.",
+  "file": "Or upload a PDF or TXT file, 5 MB at most",
+  "extract": "Extract",
+  "extracting": "Reading the ad",
+  "e": {
+   "text": "Paste at least 20 characters of the ad.",
+   "long": "Keep the ad under 6,000 characters.",
+   "title": "Enter the job title.",
+   "employer": "Choose an employer.",
+   "type": "Only PDF and TXT files are accepted. Nothing was saved.",
+   "size": "This file is larger than 5 MB. Nothing was saved.",
+   "read": "This file could not be read. Paste the text instead."
+  },
+  "found": "Skills found: {{n}}",
+  "full": "Yes",
+  "half": "Partly",
+  "not": "No",
+  "none": "No measurable skills",
+  "noneBody": "The ad only describes a personality. You can add it, but it will not count in the demand index.",
+  "inAd": "In the ad",
+  "taught": "Taught in {{program}}",
+  "unknown": "New skill candidates",
+  "unknownBody": "The taxonomy does not know these. An admin will accept or map them.",
+  "approve": "Approve and add ad",
+  "remove": "Leave out {{skill}}",
+  "done": {
+   "added": "Ad added. It now counts in Demand Radar.",
+   "merged": "CurriQ already had this ad, so it was merged. It now shows {{n}} sources and counts once.",
+   "no_skills": "Ad kept, but left out of the demand index."
+  },
+  "seeAds": "See all ads",
+  "emptyTitle": "The result appears here",
+  "emptyBody": "Use a sample or paste an ad, then press Extract."
+ },
+ "prog": {
+  "title": "Programs",
+  "lede": "Nine synthetic programs in three cities. Open one to see where it misses demand.",
+  "credits": "Credits",
+  "creditsOf": "{{n}} credits, {{max}} at most",
+  "coverage": "Coverage of the top 30 skills",
+  "level": "BNQF level {{n}}",
+  "analyse": "Analyse curriculum",
+  "again": "Analyse again",
+  "analysing": "Comparing courses with ads",
+  "recs": "See recommendations",
+  "startTitle": "Not analysed yet",
+  "startBody": "Press \"Analyse curriculum\" to compare {{courses}} courses with {{ads}} job ads.",
+  "heat": "Course and skill heat map",
+  "heatBody": "Rows are the 20 skills with the highest gap scores. Columns are courses.",
+  "demand": "Demand",
+  "cov": "Coverage",
+  "gap": "Gap score",
+  "full": "Assessed in a required course",
+  "half": "Elective or single lab only",
+  "none": "Not covered",
+  "labels": "Critical from {{critical}}, Important from {{important}}. Admins set these limits.",
+  "sample": "The demo maps {{n}} core courses, not the full {{credits}}-credit plan.",
+  "back": "All programs",
+  "unknown": "No program has this address"
+ },
+ "rec": {
+  "title": "Recommendations",
+  "lede": "{{program}}, {{institution}}. CurriQ drafts, you decide, the academic council approves.",
+  "n": "Recommendation {{n}}",
+  "open": "Open recommendation {{n}}",
+  "hide": "Hide details",
+  "export": "Export proposal",
+  "exporting": "Creating the PDF",
+  "exported": "Proposal downloaded",
+  "exportNone": "Approve at least one recommendation first.",
+  "why": "{{n}} ads ask for {{skill}} (demand index {{demand}}). Its coverage here is {{coverage}}, so the gap score is {{gap}}.",
+  "credit": "Credit change",
+  "creditNone": "None (R6)",
+  "po": "Program outcomes",
+  "poOk": "PO1 to PO12 stay covered (R5)",
+  "evidence": "Evidence",
+  "blocked": "Options the rules blocked",
+  "blockedR6": "A new 3-credit course: {{total}} credits would pass the limit of {{max}} (R6).",
+  "blockedR5": "Replacing \"{{text}}\": {{po}} would lose its only required course (R5).",
+  "new_course": "Add a new {{credits}}-credit required course on {{skill}}.",
+  "replace_outcome": "In {{course}}, replace the outcome \"{{old}}\" with an assessed outcome on {{skill}}.",
+  "move_to_required": "Assess {{skill}} in the required course {{course}}. Today only the elective {{from}} covers it.",
+  "add_outcome": "Add an assessed course outcome on {{skill}} to {{course}}.",
+  "reject": "Reject",
+  "overrideTitle": "Override this recommendation",
+  "rejectTitle": "Reject this recommendation",
+  "edited": "Your version of the change",
+  "byLine": "{{status}} by {{role}}",
+  "reasonLine": "Reason: {{reason}}",
+  "history": "Decision history",
+  "second": "Test: approve as a second reviewer",
+  "emptyTitle": "Nothing to recommend",
+  "emptyBody": "No gap in this program has at least 30 supporting ads, so rule R4 says to monitor only.",
+  "monitor": "Monitor only",
+  "monitorBody": "These gaps are Critical or Important, but too few ads support them (R4)."
+ },
+ "coach": {
+  "title": "Career Coach",
+  "lede": "Compares a student's skills with local job ads and suggests what to learn in the next 8 weeks.",
+  "pick": "Sample student",
+  "sample": "Sample student {{n}}",
+  "rahim": "Rahim (synthetic)",
+  "pickHint": "In this demo you become the student you pick. A student only sees their own profile.",
+  "profile": "Profile",
+  "year": "Year {{n}}",
+  "has": "Skills now",
+  "interests": "Interests",
+  "city": "Wants to work in",
+  "consentOk": "Consent to use this profile is on record.",
+  "consentAsk": "I agree that CurriQ uses this profile to make a learning plan. I can withdraw this at any time in Settings.",
+  "make": "Make my plan",
+  "making": "Reading local job ads",
+  "gaps": "Your top 5 skill gaps in {{city}}",
+  "gapAds": "{{n}} ads, demand index {{d}}",
+  "plan": "Your 8-week plan",
+  "weeks": "Weeks {{a}} to {{b}}",
+  "step": [
+   "Start with {{skills}}",
+   "Add {{skills}}",
+   "Finish with {{skills}} and one small project"
+  ],
+  "detail": [
+   "Study about 5 hours a week. Keep notes and save every exercise in one folder.",
+   "Use the new skills together in one exercise from your own course work.",
+   "Build something small you can show, then ask a teacher or the career office for feedback."
+  ],
+  "free": "Free course",
+  "noPromise": "This plan is advice. It does not promise a job or a salary.",
+  "emptyTitle": "No plan yet",
+  "emptyBody": "Press \"Make my plan\" to compare this profile with job ads in {{city}}.",
+  "history": "Earlier plans"
+ },
+ "out": {
+  "title": "Graduate outcomes",
+  "lede": "Results of the 6 and 12 month tracer survey. People who did not answer are never counted as unemployed.",
+  "allBatches": "All batches",
+  "low": "Low response",
+  "lowBody": "Fewer than {{n}}% of graduates answered (R8). Do not use these numbers for decisions.",
+  "inField": "Employed in field within 6 months",
+  "inField12": "{{n}} within 12 months",
+  "months": "Median months to first job",
+  "salary": "Median monthly salary",
+  "salaryNote": "Survey median, not a promise",
+  "rate": "Response rate",
+  "rateNote": "{{r}} of {{n}} answered, {{x}} did not",
+  "byBatch": "By batch",
+  "byBatchBody": "Employed in field within 6 months, share of those who answered.",
+  "table": "All programs by batch",
+  "institution": "Institution",
+  "summarise": "Summarise these results",
+  "emptyTitle": "No graduates in this view",
+  "emptyBody": "Choose another batch, program or city."
+ },
+ "set": {
+  "title": "Settings",
+  "lede": "Your language, your consent and what CurriQ remembers about you.",
+  "language": "Language",
+  "consent": "Consent",
+  "consentBody": "CurriQ uses your profile only while this is on.",
+  "consentLabel": "Use my profile for coaching",
+  "memory": "What CurriQ remembers",
+  "memoryBody": "Your last 20 actions and your preferences, kept for 90 days in this browser.",
+  "memoryEmpty": "Nothing is stored for {{name}}.",
+  "plans": "{{n}} saved coaching plan(s)",
+  "delete": "Delete my memory",
+  "deleteTitle": "Delete everything stored for {{name}}?",
+  "deleteBody": "This removes the actions, preferences and coaching plans on this device. The audit log keeps a row that says a deletion took place.",
+  "deleted": "Your stored data was deleted",
+  "json": "Download JSON",
+  "csv": "Download CSV",
+  "export": "Download my data",
+  "studentOnly": "Consent applies to student profiles. Choose the student role to see it."
+ },
+ "adm": {
+  "title": "Admin",
+  "lede": "Rule limits, roles, new skills and employer checks. Every change is logged.",
+  "limits": "Rule limits",
+  "critical": "Critical gap threshold",
+  "criticalHint": "R3. A gap score at or above this is Critical.",
+  "important": "Important gap threshold",
+  "importantHint": "R3. Must be lower than the Critical limit.",
+  "lowData": "Ads needed for a recommendation",
+  "lowDataHint": "R4. With fewer ads, only monitor.",
+  "lowResponse": "Low response limit (%)",
+  "lowResponseHint": "R8. Results below this rate get a warning.",
+  "ai": "AI confidence threshold",
+  "aiHint": "From 0 to 1. Lower confidence goes to the human queue.",
+  "saved": "Limits saved. The heat map now uses them.",
+  "seeHeat": "See the heat map",
+  "seeAudit": "See the audit log",
+  "e": {
+   "range": "Enter a number from {{min}} to {{max}}.",
+   "order": "Keep this below the Critical limit."
+  },
+  "queue": "Human review queue",
+  "queueBody": "AI answers below the confidence limit wait here.",
+  "queueEmpty": "Nothing is waiting for review.",
+  "accept": "Accept",
+  "dismiss": "Dismiss",
+  "candidates": "New skill candidates",
+  "candidatesBody": "Skills found in ads that the taxonomy does not know yet.",
+  "candidatesEmpty": "No new skills to review.",
+  "addTo": "Add to group",
+  "mapTo": "Or map to a known skill",
+  "map": "Map",
+  "add": "Add",
+  "verify": "Employer verification",
+  "verifyBtn": "Verify",
+  "unverifyBtn": "Remove check",
+  "verifyEmpty": "Every employer is verified.",
+  "users": "Users and roles",
+  "name": "Name",
+  "role": "Role",
+  "scope": "Can see",
+  "rules": "Rules R1 to R9",
+  "reset": "Reset demo data",
+  "resetBody": "Restores the original synthetic data and clears your changes, including the audit log.",
+  "resetTitle": "Reset all demo data?",
+  "resetDone": "Demo data restored"
+ },
+ "audit": {
+  "title": "Audit",
+  "lede": "Every AI answer, every human decision and every check, in one place.",
+  "tests": "AI test set",
+  "testsBody": "12 fixed cases: 4 parser, 3 mapper, 3 gap and 2 coach.",
+  "run": "Run AI test set",
+  "running": "Running 12 cases",
+  "accuracy": "Accuracy",
+  "accuracyOf": "{{pass}} of {{total}} passed",
+  "lastRun": "Last run {{time}}",
+  "never": "Not run in this browser yet",
+  "case": "Case",
+  "expected": "Expected",
+  "actual": "Actual",
+  "result": "Result",
+  "pass": "Pass",
+  "fail": "Fail",
+  "mode": "Mode",
+  "modeRules": "Rules",
+  "modeAi": "Live AI",
+  "deploy": "Deployment check",
+  "deployBody": "Every public route and feature claim, opened on the live site as a logged-out visitor.",
+  "deployNone": "The live site has not been checked yet.",
+  "deploySum": "{{pass}} of {{total}} checks passed on {{time}}",
+  "check": "Check",
+  "took": "Took",
+  "seconds": "{{n}} s",
+  "fair": "Fairness check",
+  "fairBody": "Compares coaching and survey coverage across institutions and cities for this month. No protected attribute is collected or used.",
+  "fairStudents": "Students",
+  "fairConsent": "With consent",
+  "fairEvidence": "Enough local ads",
+  "fairPlans": "Plans made here",
+  "fairResponse": "Survey response",
+  "fairNote": "Students in Chattogram and Rajshahi get coaching from fewer ads than students in Dhaka. Their plans are marked Low confidence.",
+  "decisions": "AI decisions",
+  "decisionsEmpty": "No AI agent has run in this browser yet.",
+  "agent": "Agent",
+  "summary": "Input",
+  "latency": "Latency",
+  "reviewed": "Reviewed by",
+  "waiting": "Waiting for a human",
+  "log": "Audit log",
+  "logBody": "Append-only. Rows cannot be edited or deleted. Only a full demo reset clears them.",
+  "who": "Who",
+  "action": "Action",
+  "entity": "Record",
+  "before": "Before",
+  "after": "After",
+  "rows": "{{n}} rows"
+ },
+ "feat": {
+  "title": "What CurriQ does",
+  "lede": "Ten claims. Each one names the page, what to do there and what you will see.",
+  "do": "Do",
+  "see": "See",
+  "built": "Built",
+  "notBuilt": "Not built",
+  "verified": "Checked on the live site on {{date}}. See the results in Audit.",
+  "items": [
+   {
+    "name": "Demand Radar",
+    "do": "Choose program BSc CSE, city Dhaka and the last 90 days. Chattogram and Rajshahi work too.",
+    "see": "The top 20 skills ranked by demand index (R1), with trend arrows and the number of supporting ads."
+   },
+   {
+    "name": "Employer requirement intake",
+    "do": "Click \"Use sample ad 3\", then Extract.",
+    "see": "An AI insight card with the normalised skills, a confidence for each, rule IDs, and Approve to add the ad."
+   },
+   {
+    "name": "Curriculum gap analysis",
+    "do": "Click \"Analyse curriculum\".",
+    "see": "A course and skill heat map with gap scores (R3), Critical, Important and Watch labels, and Low confidence badges (R4)."
+   },
+   {
+    "name": "Recommendations with human approval",
+    "do": "Open recommendation 1, click Override and type a reason.",
+    "see": "The status \"Overridden by Dept Head\", your reason, and a new row in Audit."
+   },
+   {
+    "name": "Career coach in Bangla",
+    "do": "Choose sample student 4, click \"Make my plan\", then switch to বাংলা.",
+    "see": "The student's top 5 skill gaps in their chosen city and a 3-step, 8-week plan with free course links, in Bangla."
+   },
+   {
+    "name": "Graduate outcome tracking",
+    "do": "Filter batch 2024 and program BBA.",
+    "see": "Employed in field, median months to first job, median salary in BDT, response rate and a \"Low response\" badge when R8 applies."
+   },
+   {
+    "name": "Admin control",
+    "do": "Change the Critical gap threshold from 15 to 12 and click Save.",
+    "see": "The heat map uses the new limit and the change appears in Audit."
+   },
+   {
+    "name": "AI test set",
+    "do": "Click \"Run AI test set\".",
+    "see": "12 test cases with expected and actual results, pass or fail, and overall accuracy."
+   },
+   {
+    "name": "One-click demo",
+    "do": "Open the student or the department head demo link.",
+    "see": "The app opens in that role with sample data and a 4-step guided tour."
+   },
+   {
+    "name": "Change proposal export",
+    "do": "Click \"Export proposal\".",
+    "see": "A PDF with approved changes, evidence, credit impact (R6) and PO coverage (R5), ready for the academic council."
+   }
+  ]
+ },
+ "land": {
+  "heroAlt": "Illustration of a Dhaka skyline by the river. Each building is a skill and its height is the current demand.",
+  "heroCaption": "Each building is a skill. The taller it is, the more CSE job ads in Dhaka ask for it.",
+  "title": "Teach what jobs need",
+  "sub": "Live job demand, curriculum gaps and graduate outcomes for every program.",
+  "tryHead": "Try it as a department head",
+  "tryStudent": "Try it as a student",
+  "noLogin": "No login. Sample data loads in your browser.",
+  "strip": "Skills in demand now",
+  "stripBody": "BSc CSE, BBA and Diploma ads from the last 90 days.",
+  "pause": "Pause",
+  "play": "Play",
+  "ofAds": "of ads ask for it",
+  "top": "Most wanted",
+  "benefitsTitle": "One place from job ad to syllabus to first job",
+  "benefits": [
+   {
+    "title": "Know what employers ask for",
+    "body": "English and Bangla job ads become one ranked list of skills for your program and city.",
+    "link": "Open Demand Radar"
+   },
+   {
+    "title": "Fix the gap within your credits",
+    "body": "Each course is checked against demand. Every suggested change respects credit limits and program outcomes, and you decide.",
+    "link": "See the heat map"
+   },
+   {
+    "title": "See if graduates get jobs",
+    "body": "Follow each batch at 6 and 12 months, with the response rate always in view.",
+    "link": "Open Outcomes"
+   }
+  ],
+  "goalTitle": "The number we want to move",
+  "goalBody": "Graduates working in their field within 6 months, within two academic years.",
+  "goalNow": "Now",
+  "goalAim": "Goal",
+  "goalNote": "Estimate, demo baseline from synthetic records.",
+  "signTitle": "Ask for a department demo",
+  "signBody": "Tell us where you work. This demo keeps your request in this browser only and does not send it to anyone.",
+  "f": {
+   "name": "Name",
+   "email": "Work email",
+   "org": "Institution or company",
+   "role": "Your role",
+   "submit": "Save my request",
+   "done": "Saved in this browser. You can start with the department head demo now.",
+   "eName": "Enter your name.",
+   "eEmail": "Enter an email like name@example.edu.",
+   "eOrg": "Enter your institution or company."
+  }
+ },
+ "launch": {
+  "title": "Launch plan",
+  "message": "CurriQ shows every department which skills employers in Dhaka, Chattogram and Rajshahi want this month and how to close the gap.",
+  "postTitle": "Launch post",
+  "copy": "Copy text",
+  "copied": "Copied",
+  "channels": "Where we will share it",
+  "channel": "Channel",
+  "what": "What we do",
+  "target": "Weekly target",
+  "targetsNote": "Targets, not results.",
+  "channelList": [
+   {
+    "name": "University career office networks",
+    "what": "Send a two-minute walkthrough and offer a call.",
+    "target": "10 offices contacted, 3 calls"
+   },
+   {
+    "name": "Department head meetups",
+    "what": "Show the live heat map for the host department.",
+    "target": "1 meetup, 8 departments"
+   },
+   {
+    "name": "LinkedIn and Facebook HR groups",
+    "what": "Post the skills of the month and invite requirement forms.",
+    "target": "3 posts, 15 employer forms"
+   },
+   {
+    "name": "Job fairs",
+    "what": "Run the student demo at a stand.",
+    "target": "40 student demos in a fair week"
+   },
+   {
+    "name": "Development partners",
+    "what": "Share the aggregate outcome dashboard.",
+    "target": "2 briefings"
+   }
+  ],
+  "firstTitle": "The first 100 customers",
+  "first": [
+   {
+    "title": "Pick 10 pilot departments",
+    "body": "Four in Dhaka, three in Chattogram and three in Rajshahi. CSE, BBA and Electrical, with a free semester each."
+   },
+   {
+    "title": "Load the real syllabus together",
+    "body": "One working session per department. The head approves the course list before any analysis runs."
+   },
+   {
+    "title": "Take one proposal to the academic council",
+    "body": "Each pilot exports one change proposal within the semester."
+   },
+   {
+    "title": "Publish a case study",
+    "body": "Only with permission, and only with measured results."
+   },
+   {
+    "title": "Reach out through the networks",
+    "body": "Present the case study to career office associations and polytechnic networks. Aim for 30 paid programs."
+   },
+   {
+    "title": "Grow from 30 to 100",
+    "body": "Each paying department introduces one more in its institution, and employers who post ads get a talent insight offer."
+   }
+  ],
+  "pricing": "Launch prices",
+  "pricingNote": "Projection. Billed in taka through bKash, Nagad or bank transfer.",
+  "price": [
+   {
+    "name": "Department",
+    "unit": "per program per year, Bangladesh launch price",
+    "items": "Demand Radar, gap analysis, proposals, coach and outcomes"
+   },
+   {
+    "name": "Employer",
+    "unit": "per year",
+    "items": "Requirement intake and local skill supply"
+   },
+   {
+    "name": "Government or partner",
+    "unit": "per year",
+    "items": "Aggregate dashboards by district and program"
+   }
+  ]
+ },
+ "data": {
+  "title": "Data",
+  "lede": "What CurriQ stores, where it comes from, how it is used and when it is deleted.",
+  "model": "Data model",
+  "modelBody": "An arrow means \"is used by\".",
+  "lineage": "From job ad to recommendation",
+  "lineageBody": "Every recommendation keeps the IDs of the ads behind it, so a committee can trace a proposal back to its source.",
+  "steps": [
+   {
+    "t": "Job ad",
+    "b": "Original text is kept, English or Bangla"
+   },
+   {
+    "t": "Extracted skills",
+    "b": "Parser matches the taxonomy and a person approves"
+   },
+   {
+    "t": "Demand index",
+    "b": "R1, last 90 days"
+   },
+   {
+    "t": "Gap score",
+    "b": "R2 and R3 against each course"
+   },
+   {
+    "t": "Recommendation",
+    "b": "Draft with evidence IDs, R4 to R6 checked"
+   },
+   {
+    "t": "Decision",
+    "b": "Department head approves, overrides or rejects"
+   }
+  ],
+  "fields": "Tables and fields",
+  "table": "Table",
+  "purpose": "What it holds",
+  "fieldList": "Fields",
+  "rows": "Rows now",
+  "t": {
+   "institutions": "Universities and polytechnics",
+   "programs": "Degree and diploma programs with credit limits",
+   "courses": "Courses and their outcomes",
+   "employers": "Employers and whether they are verified",
+   "job_ads": "Job ads, original text and extracted skills",
+   "skills": "Taxonomy of 160 skills in 8 groups",
+   "students": "Sample student profiles, no real names",
+   "graduates": "Tracer survey answers",
+   "links": "Free online courses, checked by hand",
+   "recommendations": "Proposed changes, evidence and decisions",
+   "ai_decisions": "Every AI answer with confidence and rule IDs",
+   "audit_log": "Append-only history of actions"
+  },
+  "sources": "Sources",
+  "sourcesBody": "All records are synthetic. A generator script in the repository creates them from fixed settings, so every visitor sees the same data. The skill taxonomy is inspired by ESCO and O*NET. In production, sources would be employer forms and job ads shared by partners, not scraping.",
+  "retention": "How long data is kept",
+  "kept": [
+   {
+    "t": "Job ads",
+    "b": "3 years"
+   },
+   {
+    "t": "Student coaching",
+    "b": "2 years after graduation"
+   },
+   {
+    "t": "Graduate outcomes",
+    "b": "5 years, as totals only"
+   },
+   {
+    "t": "Recent actions and preferences",
+    "b": "Last 20 actions, 90 days"
+   }
+  ],
+  "location": "Where it is stored",
+  "locationBody": "Demo data stays in your browser. When live AI is on, the text of a request goes to the AI provider to get an answer. In production, the institution chooses hosting in Bangladesh or in a named nearby region.",
+  "yours": "Export and delete",
+  "yoursBody": "Download your data as JSON or CSV, or delete it, in Settings.",
+  "openSettings": "Open Settings"
+ },
+ "sec": {
+  "title": "Security and responsible AI",
+  "lede": "Who can do what, how input is checked, and what this demo does not protect against.",
+  "matrix": "Roles and permissions",
+  "matrixBody": "The same table drives the buttons on screen and the checks in the data layer.",
+  "permission": "Permission",
+  "allowed": "Allowed",
+  "notAllowed": "Not allowed",
+  "controls": "Controls",
+  "c": [
+   {
+    "t": "Input",
+    "b": "Every form and every AI answer is checked against a schema. Uploads are PDF or TXT, 5 MB at most. Bad input is refused with a clear message and nothing is saved."
+   },
+   {
+    "t": "AI output",
+    "b": "An answer is refused if it cites an unknown rule or record, or a link outside the checked list. AI text is shown as plain text, never as code."
+   },
+   {
+    "t": "Secrets",
+    "b": "The AI key exists only in the server settings. It is never in the code or sent to the browser."
+   },
+   {
+    "t": "Abuse",
+    "b": "The AI endpoint accepts 20 calls per minute per address and stops after 8 seconds."
+   },
+   {
+    "t": "Human decisions",
+    "b": "AI output starts as a draft. Curriculum changes need the department head, new skills and employers need an admin, and an override or rejection needs a written reason."
+   },
+   {
+    "t": "Privacy",
+    "b": "Coaching needs consent. No score, ranking or plan uses gender, religion, age, ethnicity, disability, photo or name origin, and CurriQ never promises a job or salary."
+   }
+  ],
+  "law": "Rules we designed for",
+  "lawBody": "The design follows the principles of the Personal Data Protection Ordinance 2025, UGC guidance, the Bangladesh Accreditation Council, BAETE, NSDA and BNQF. CurriQ does not claim legal certification or approval by any of them.",
+  "limits": "Known limits"
+ },
+ "perm": {
+  "demand": {
+   "read": "See demand and employers"
+  },
+  "coach": {
+   "own": "Use the coach for own profile",
+   "institution": "Coach students of own institution"
+  },
+  "memory": {
+   "own": "See, export and delete own data"
+  },
+  "ad": {
+   "write": "Add a job ad"
+  },
+  "outcomes": {
+   "read": "See graduate outcomes"
+  },
+  "program": {
+   "analyse": "Analyse own programs"
+  },
+  "rec": {
+   "decide": "Approve, override or reject for own programs",
+   "export": "Export a change proposal"
+  },
+  "audit": {
+   "read": "Read the audit log"
+  },
+  "rules": {
+   "write": "Change thresholds"
+  },
+  "users": {
+   "write": "Change user roles"
+  },
+  "candidate": {
+   "decide": "Decide on new skills"
+  },
+  "employer": {
+   "verify": "Verify employers"
+  },
+  "demo": {
+   "reset": "Reset demo data"
+  },
+  "tests": {
+   "run": "Run the AI test set"
+  }
+ },
+ "limits": [
+  "There is no login. Anyone can switch demo roles, and the role checks run in the browser. Production needs server accounts and server checks.",
+  "Demo data is in the browser and can be changed with developer tools, so the audit log is not tamper-proof here.",
+  "The rate limit is kept per server instance, so it slows abuse but does not stop a large attack.",
+  "Job ads over-represent Dhaka and the formal sector.",
+  "Tracer surveys have non-response bias. People with jobs may answer more often.",
+  "The skill taxonomy needs review by local experts.",
+  "The exported PDF is in English only."
+ ],
+ "arch": {
+  "title": "Architecture",
+  "lede": "Five AI agents propose. Fixed rules check them. People decide.",
+  "system": "System",
+  "n": {
+   "ads": "Job ads and employer forms",
+   "ui": "Browser app",
+   "uiSub": "React, English and Bangla",
+   "db": "Local database",
+   "dbSub": "IndexedDB",
+   "harness": "Harness",
+   "harnessSub": "Checks every AI answer",
+   "api": "AI endpoint",
+   "apiSub": "Server function, holds the key",
+   "model": "Claude",
+   "modelSub": "Typed JSON answers",
+   "rules": "Rules R1 to R9",
+   "rulesSub": "Also the fallback",
+   "human": "Human decision",
+   "humanSub": "Logged in the audit"
+  },
+  "agents": "Agents",
+  "agent": "Agent",
+  "job": "Job",
+  "gets": "Gets",
+  "returns": "Returns",
+  "a": [
+   {
+    "n": "A. Job Ad Parser",
+    "job": "Finds skills in an English or Bangla ad",
+    "gets": "The ad and matching taxonomy entries",
+    "returns": "Skill IDs, a confidence for each, unknown phrases"
+   },
+   {
+    "n": "B. Skill Mapper",
+    "job": "Links skills to course outcomes",
+    "gets": "Skill IDs and matching courses",
+    "returns": "Coverage level per skill, new skill candidates"
+   },
+   {
+    "n": "C. Curriculum Analyst",
+    "job": "Drafts at most five changes per program",
+    "gets": "Gap scores, courses and policy notes",
+    "returns": "Draft recommendations with evidence"
+   },
+   {
+    "n": "D. Career Coach",
+    "job": "Writes an 8-week plan in English or Bangla",
+    "gets": "Student skills, local demand, checked course links",
+    "returns": "Five gaps and three steps"
+   },
+   {
+    "n": "E. Outcome Analyst",
+    "job": "Explains graduate results",
+    "gets": "Totals only, no person records",
+    "returns": "A short summary with response rate"
+   },
+   {
+    "n": "Coordinator",
+    "job": "Runs agents in order, retries once and routes low confidence to people",
+    "gets": "Each agent answer",
+    "returns": "A decision record and an audit row"
+   }
+  ],
+  "harness": "What the harness checks",
+  "h": [
+   "The answer matches its schema",
+   "Every cited rule, record and link exists",
+   "The explanation is under 40 words",
+   "The answer arrives within 8 seconds",
+   "One retry, then the rule-based fallback, labelled on screen",
+   "Confidence below 70% goes to the human queue"
+  ],
+  "flow": "Life of a recommendation",
+  "flowBody": "A department head may decide on a draft at once or mark it as reviewed first. A decided recommendation cannot be decided again.",
+  "or": "or",
+  "loop": "Build loop",
+  "loopBody": "Each round runs the type check, the build, unit tests for the rules and fallbacks, and a browser test that opens every route and performs every feature claim. A claim that fails after three rounds is marked \"Not built\"."
+ },
+ "pres": {
+  "title": "Presentation",
+  "hint": "Use the left and right arrow keys, or the buttons.",
+  "slide": "Slide {{n}} of {{total}}",
+  "s": [
+   {
+    "t": "Graduates learn one thing. Employers ask for another.",
+    "b": [
+     "Curricula are revised every 4 to 5 years, mostly from opinion.",
+     "Employers report missing SQL, cloud basics, Excel modelling, PLC and workplace communication.",
+     "One paper tracer survey a year brings few answers."
+    ]
+   },
+   {
+    "t": "Built for the person who signs the syllabus",
+    "b": [
+     "Department heads and curriculum committees in BSc CSE, BBA and Diploma in Electrical Technology.",
+     "Career officers, students, employers and auditors have their own views.",
+     "First in Dhaka, Chattogram and Rajshahi, in English and Bangla."
+    ]
+   },
+   {
+    "t": "Live demo in four clicks",
+    "b": [
+     "See the skills employers ask for in Dhaka.",
+     "Analyse the CSE curriculum and read the heat map.",
+     "Override one recommendation and give a reason.",
+     "Export the proposal, then find both actions in the audit log."
+    ]
+   },
+   {
+    "t": "AI reads, rules check, people decide",
+    "b": [
+     "Five agents read ads, map skills, draft changes, coach students and explain outcomes.",
+     "Doing this monthly by hand, in two languages, is not realistic.",
+     "If the AI is slow or wrong, fixed rules take over and the screen says so."
+    ]
+   },
+   {
+    "t": "One number to move: 41% to 60%",
+    "b": [
+     "Graduates employed in their field within 6 months, in two academic years. Estimate, demo baseline.",
+     "Coverage of the top 30 skills from 48% to 75%.",
+     "Outcomes at 6 and 12 months feed back into the next review."
+    ]
+   },
+   {
+    "t": "Safe enough for an academic council",
+    "b": [
+     "No syllabus changes without a person. Overrides and rejections need a reason.",
+     "Every answer shows its evidence, confidence and rule IDs.",
+     "No protected attribute is used, and no job or salary is promised."
+    ]
+   },
+   {
+    "t": "From three cities to three more countries",
+    "b": [
+     "Local: 40 institutions and 300 employers in three cities.",
+     "National: 8 divisions and 64 districts.",
+     "Global: India, Indonesia and Nigeria, with local language, currency and data rules.",
+     "Projection: US$100M revenue in year 5."
+    ]
+   },
+   {
+    "t": "Give us 10 departments and one semester",
+    "b": [
+     "We are asking for 10 pilot departments across the three cities, free for one semester.",
+     "Each pilot takes one evidence-based proposal to its academic council."
+    ]
+   }
+  ],
+  "openDemo": "Open the live demo"
+ },
+ "pitch": {
+  "title": "Pitch deck",
+  "lede": "How CurriQ becomes a business. Every figure on this page is a projection. CurriQ has no customers or revenue yet.",
+  "revenue": "Revenue by year",
+  "revenueBody": "US$ millions",
+  "year": "Year {{n}}",
+  "y": [
+   "40 institutions in three cities, 300 employers, 1 partner",
+   "All of Bangladesh",
+   "India",
+   "Indonesia and Nigeria",
+   "All four countries at scale"
+  ],
+  "where": "What it covers",
+  "amount": "Revenue",
+  "payers": "Who pays",
+  "payer": "Customer",
+  "why": "Why they pay",
+  "price": "Price per year",
+  "count": "Year 5 customers",
+  "total": "Year 5 revenue",
+  "sum": "Total",
+  "p": [
+   {
+    "n": "Universities and polytechnics",
+    "w": "Evidence for curriculum reviews and accreditation papers"
+   },
+   {
+    "n": "Employers",
+    "w": "Talent and skills insight for their city"
+   },
+   {
+    "n": "Governments and development partners",
+    "w": "Aggregate workforce dashboards"
+   }
+  ],
+  "launchPrice": "Average global prices. The Bangladesh launch price is {{p}} per program per year.",
+  "margin": "Gross margin",
+  "marginBody": "Cost to serve is about 25% of revenue: hosting, AI calls, support and local taxonomy review.",
+  "assume": "Assumptions",
+  "a": [
+   "85% of customers renew each year.",
+   "Prices rise 5% a year.",
+   "1 in 10 employers who post ads starts to pay.",
+   "The year 5 total uses the prices and customer counts in the table above."
+  ],
+  "expand": "Local, national, global",
+  "place": "Market",
+  "lang": "Language",
+  "pay": "Currency and billing",
+  "law": "Rules",
+  "host": "Data location",
+  "m": [
+   {
+    "n": "Dhaka, Chattogram, Rajshahi",
+    "l": "Bangla first, English",
+    "p": "BDT through bKash, Nagad or bank",
+    "r": "UGC, BAC, BAETE, NSDA",
+    "h": "Bangladesh or a named nearby region"
+   },
+   {
+    "n": "Bangladesh, 8 divisions and 64 districts",
+    "l": "Bangla, English",
+    "p": "BDT through bKash, Nagad or bank",
+    "r": "UGC, BAC, BAETE, NSDA and national data rules",
+    "h": "Bangladesh"
+   },
+   {
+    "n": "India",
+    "l": "English, Hindi",
+    "p": "INR",
+    "r": "DPDP Act 2023",
+    "h": "India"
+   },
+   {
+    "n": "Indonesia",
+    "l": "Bahasa Indonesia",
+    "p": "IDR",
+    "r": "PDP Law 2022",
+    "h": "Indonesia"
+   },
+   {
+    "n": "Nigeria",
+    "l": "English",
+    "p": "NGN",
+    "r": "Nigeria Data Protection Act 2023",
+    "h": "An African region"
+   }
+  ]
+ },
+ "docs": {
+  "title": "Docs",
+  "lede": "Guides for each role, the rules behind every number, and the choices made while building.",
+  "on": "On this page",
+  "guides": "Guides",
+  "rules": "Rules",
+  "source": "Source",
+  "policies": "Policy notes",
+  "log": "Decisions log",
+  "logBody": "Choices made where the plan left room, and why.",
+  "faq": "Questions",
+  "open": "Open",
+  "g": {
+   "dept_head": [
+    "Open Programs and choose your program.",
+    "Press \"Analyse curriculum\" and read the heat map from the top.",
+    "Open Recommendations and approve, override or reject each one.",
+    "Press \"Export proposal\" and take the PDF to your academic council."
+   ],
+   "career": [
+    "Open Outcomes and filter by batch and program.",
+    "Check the response rate before you use a number.",
+    "Add employer requirements under Employers."
+   ],
+   "student": [
+    "Open Career Coach and check your skills.",
+    "Press \"Make my plan\". Switch to Bangla at any time.",
+    "Download or delete your data in Settings."
+   ],
+   "employer": [
+    "Open Employers and press the button to add a requirement.",
+    "Paste the ad or upload a PDF or TXT file, then press Extract.",
+    "Check the skills and approve."
+   ],
+   "admin": [
+    "Set thresholds in Admin. The heat map changes at once.",
+    "Decide on new skills and verify employers.",
+    "Reset the demo data when you want a clean start."
+   ],
+   "auditor": [
+    "Open Audit and run the AI test set.",
+    "Read the log, the AI decisions and the fairness check.",
+    "Auditors can look at everything and change nothing."
+   ]
+  },
+  "d": [
+   {
+    "t": "Role is set for each page",
+    "b": "Without a login, each page opens in the role it is made for, so every feature works from its own link. Once you choose a role, its limits apply everywhere."
+   },
+   {
+    "t": "Seed dates move with the calendar",
+    "b": "Sample ads are dated from today, so the 90-day window always has data."
+   },
+   {
+    "t": "Nine programs, three per city",
+    "b": "Each city has CSE, BBA and Electrical, so cities can be compared. The short links open the Dhaka programs."
+   },
+   {
+    "t": "Changes stay inside the credit plan",
+    "b": "CurriQ first replaces or adds a course outcome. It suggests a new 3-credit course only when the gap is 45 or more and R6 allows it."
+   },
+   {
+    "t": "Overridden changes go into the PDF",
+    "b": "An override is the head's own version, so the PDF includes it and says so."
+   },
+   {
+    "t": "The PDF is in English",
+    "b": "The browser PDF library cannot shape Bangla letters correctly, and a proposal with broken text would be worse than one in English."
+   },
+   {
+    "t": "One 8-second limit for the whole AI call",
+    "b": "A bad answer is retried once if time is left. A timeout is not retried. The rule-based fallback answers instead."
+   },
+   {
+    "t": "Rules decide the numbers, AI writes the words",
+    "b": "Gap scores, credits and PO coverage always come from R1 to R6. The AI cannot change them."
+   },
+   {
+    "t": "One recommendation is already approved",
+    "b": "The Dhaka CSE demo starts with one approved change so a first-time visitor can export a proposal."
+   },
+   {
+    "t": "Course links were checked",
+    "b": "All 30 free course links opened when the site was built. The coach can only use links from this list."
+   },
+   {
+    "t": "Claude is the live model",
+    "b": "The server function calls Claude Opus 5.6 when a key is set. That model keeps requests for 30 days, so production use needs an agreement on this."
+   },
+   {
+    "t": "Sign-up form stays local",
+    "b": "There is no database, so a request is saved in the visitor's browser and the form says so."
+   }
+  ],
+  "q": [
+   {
+    "q": "Is any of this data real?",
+    "a": "No. Every person, employer, institution and job ad is synthetic. The course links are real."
+   },
+   {
+    "q": "Can CurriQ change our syllabus?",
+    "a": "No. It drafts proposals. Your academic council approves them."
+   },
+   {
+    "q": "What does \"Rule-based fallback\" mean?",
+    "a": "The live AI was off, too slow or gave an invalid answer, so fixed rules produced the result."
+   },
+   {
+    "q": "Why does Rajshahi show Low confidence?",
+    "a": "Fewer than 30 ads support those skills there. R4 says to monitor and not to change the curriculum yet."
+   },
+   {
+    "q": "How do I start over?",
+    "a": "Open Admin and press \"Reset demo data\"."
+   }
+  ]
+ }
+}

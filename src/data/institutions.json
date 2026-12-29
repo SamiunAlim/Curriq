@@ -1,0 +1,8 @@
+[
+{"id":"INS-1","name":"Dhaka North University","type":"university","city":"Dhaka","area":"Uttara","synthetic":true},
+{"id":"INS-2","name":"Tejgaon Polytechnic Institute","type":"polytechnic","city":"Dhaka","area":"Tejgaon","synthetic":true},
+{"id":"INS-3","name":"Port City Science University","type":"university","city":"Chattogram","area":"Agrabad","synthetic":true},
+{"id":"INS-4","name":"Karnaphuli Polytechnic Institute","type":"polytechnic","city":"Chattogram","area":"Nasirabad","synthetic":true},
+{"id":"INS-5","name":"Padma Valley University","type":"university","city":"Rajshahi","area":"Kazla","synthetic":true},
+{"id":"INS-6","name":"Barind Polytechnic Institute","type":"polytechnic","city":"Rajshahi","area":"Sapura","synthetic":true}
+]

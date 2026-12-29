@@ -1,0 +1,89 @@
+land.heroAlt || Illustration of a Dhaka skyline by the river. Each building is a skill and its height is the current demand. || নদীর পাড়ে ঢাকার আকাশরেখার ছবি। প্রতিটি ভবন একটি দক্ষতা, উচ্চতা তার বর্তমান চাহিদা।
+land.heroCaption || Each building is a skill. The taller it is, the more CSE job ads in Dhaka ask for it. || প্রতিটি ভবন একটি দক্ষতা। যত উঁচু, ঢাকার সিএসই চাকরির বিজ্ঞাপনে তত বেশি চাওয়া হচ্ছে।
+land.title || Teach what jobs need || চাকরিতে যা লাগে, তা-ই শেখান
+land.sub || Live job demand, curriculum gaps and graduate outcomes for every program. || প্রতিটি প্রোগ্রামের জন্য চাকরির বর্তমান চাহিদা, কারিকুলামের ঘাটতি ও স্নাতকদের ফলাফল।
+land.tryHead || Try it as a department head || বিভাগীয় প্রধান হিসেবে দেখুন
+land.tryStudent || Try it as a student || শিক্ষার্থী হিসেবে দেখুন
+land.noLogin || No login. Sample data loads in your browser. || লগইন লাগবে না। নমুনা তথ্য আপনার ব্রাউজারেই লোড হয়।
+land.strip || Skills in demand now || এখন যেসব দক্ষতার চাহিদা
+land.stripBody || BSc CSE, BBA and Diploma ads from the last 90 days. || গত ৯০ দিনের বিএসসি সিএসই, বিবিএ ও ডিপ্লোমার বিজ্ঞাপন।
+land.pause || Pause || থামান
+land.play || Play || চালান
+land.ofAds || of ads ask for it || বিজ্ঞাপনে চাওয়া হয়েছে
+land.top || Most wanted || সবচেয়ে বেশি চাহিদা
+land.benefitsTitle || One place from job ad to syllabus to first job || চাকরির বিজ্ঞাপন থেকে সিলেবাস, সেখান থেকে প্রথম চাকরি: সব এক জায়গায়
+land.benefits.0.title || Know what employers ask for || নিয়োগকর্তারা কী চান জানুন
+land.benefits.0.body || English and Bangla job ads become one ranked list of skills for your program and city. || ইংরেজি ও বাংলা বিজ্ঞাপন থেকে আপনার প্রোগ্রাম ও শহরের জন্য দক্ষতার একটি ক্রমতালিকা তৈরি হয়।
+land.benefits.0.link || Open Demand Radar || চাহিদা রাডার খুলুন
+land.benefits.1.title || Fix the gap within your credits || ক্রেডিটের মধ্যেই ঘাটতি পূরণ করুন
+land.benefits.1.body || Each course is checked against demand. Every suggested change respects credit limits and program outcomes, and you decide. || প্রতিটি কোর্স চাহিদার সঙ্গে মেলানো হয়। প্রতিটি প্রস্তাব ক্রেডিট সীমা ও প্রোগ্রাম আউটকাম মেনে চলে, আর সিদ্ধান্ত আপনার।
+land.benefits.1.link || See the heat map || হিট ম্যাপ দেখুন
+land.benefits.2.title || See if graduates get jobs || স্নাতকরা চাকরি পাচ্ছেন কি না দেখুন
+land.benefits.2.body || Follow each batch at 6 and 12 months, with the response rate always in view. || প্রতিটি ব্যাচকে ৬ ও ১২ মাসে অনুসরণ করুন, সাড়ার হার সব সময় সামনে থাকবে।
+land.benefits.2.link || Open Outcomes || ফলাফল খুলুন
+land.goalTitle || The number we want to move || যে সংখ্যাটি আমরা বদলাতে চাই
+land.goalBody || Graduates working in their field within 6 months, within two academic years. || ৬ মাসের মধ্যে নিজ ক্ষেত্রে কাজ পাওয়া স্নাতক, দুই শিক্ষাবর্ষের মধ্যে।
+land.goalNow || Now || এখন
+land.goalAim || Goal || লক্ষ্য
+land.goalNote || Estimate, demo baseline from synthetic records. || আনুমানিক, কৃত্রিম রেকর্ড থেকে ডেমো ভিত্তিমান।
+land.signTitle || Ask for a department demo || বিভাগের জন্য ডেমো চান
+land.signBody || Tell us where you work. This demo keeps your request in this browser only and does not send it to anyone. || আপনি কোথায় কাজ করেন জানান। এই ডেমোতে আপনার অনুরোধ শুধু এই ব্রাউজারে থাকে, কারও কাছে পাঠানো হয় না।
+land.f.name || Name || নাম
+land.f.email || Work email || অফিসের ইমেইল
+land.f.org || Institution or company || প্রতিষ্ঠান বা কোম্পানি
+land.f.role || Your role || আপনার ভূমিকা
+land.f.submit || Save my request || অনুরোধ সংরক্ষণ করুন
+land.f.done || Saved in this browser. You can start with the department head demo now. || এই ব্রাউজারে সংরক্ষিত হয়েছে। এখনই বিভাগীয় প্রধানের ডেমো দেখতে পারেন।
+land.f.eName || Enter your name. || আপনার নাম লিখুন।
+land.f.eEmail || Enter an email like name@example.edu. || name@example.edu-এর মতো একটি ইমেইল লিখুন।
+land.f.eOrg || Enter your institution or company. || প্রতিষ্ঠান বা কোম্পানির নাম লিখুন।
+launch.title || Launch plan || উদ্বোধন পরিকল্পনা
+launch.message || CurriQ shows every department which skills employers in Dhaka, Chattogram and Rajshahi want this month and how to close the gap. || ঢাকা, চট্টগ্রাম ও রাজশাহীর নিয়োগকর্তারা এ মাসে কোন দক্ষতা চান এবং ঘাটতি কীভাবে পূরণ করা যায়, CurriQ প্রতিটি বিভাগকে তা দেখায়।
+launch.postTitle || Launch post || উদ্বোধনী পোস্ট
+launch.copy || Copy text || লেখা কপি করুন
+launch.copied || Copied || কপি হয়েছে
+launch.channels || Where we will share it || যেখানে প্রচার করব
+launch.channel || Channel || মাধ্যম
+launch.what || What we do || যা করব
+launch.target || Weekly target || সাপ্তাহিক লক্ষ্য
+launch.targetsNote || Targets, not results. || এগুলো লক্ষ্য, ফলাফল নয়।
+launch.channelList.0.name || University career office networks || বিশ্ববিদ্যালয়ের ক্যারিয়ার অফিস নেটওয়ার্ক
+launch.channelList.0.what || Send a two-minute walkthrough and offer a call. || দুই মিনিটের পরিচিতি পাঠানো ও ফোনে কথা বলার প্রস্তাব।
+launch.channelList.0.target || 10 offices contacted, 3 calls || ১০টি অফিসে যোগাযোগ, ৩টি কল
+launch.channelList.1.name || Department head meetups || বিভাগীয় প্রধানদের সভা
+launch.channelList.1.what || Show the live heat map for the host department. || আয়োজক বিভাগের হিট ম্যাপ সরাসরি দেখানো।
+launch.channelList.1.target || 1 meetup, 8 departments || ১টি সভা, ৮টি বিভাগ
+launch.channelList.2.name || LinkedIn and Facebook HR groups || লিংকডইন ও ফেসবুকের এইচআর গ্রুপ
+launch.channelList.2.what || Post the skills of the month and invite requirement forms. || মাসের সেরা দক্ষতা পোস্ট করা ও চাহিদা ফরম পূরণের আমন্ত্রণ।
+launch.channelList.2.target || 3 posts, 15 employer forms || ৩টি পোস্ট, ১৫টি নিয়োগকর্তার ফরম
+launch.channelList.3.name || Job fairs || চাকরি মেলা
+launch.channelList.3.what || Run the student demo at a stand. || স্টলে শিক্ষার্থীদের ডেমো দেখানো।
+launch.channelList.3.target || 40 student demos in a fair week || মেলার সপ্তাহে ৪০টি শিক্ষার্থী ডেমো
+launch.channelList.4.name || Development partners || উন্নয়ন সহযোগী
+launch.channelList.4.what || Share the aggregate outcome dashboard. || সমষ্টিগত ফলাফলের ড্যাশবোর্ড দেখানো।
+launch.channelList.4.target || 2 briefings || ২টি ব্রিফিং
+launch.firstTitle || The first 100 customers || প্রথম ১০০ গ্রাহক
+launch.first.0.title || Pick 10 pilot departments || ১০টি পাইলট বিভাগ বাছাই
+launch.first.0.body || Four in Dhaka, three in Chattogram and three in Rajshahi. CSE, BBA and Electrical, with a free semester each. || ঢাকায় চারটি, চট্টগ্রামে তিনটি ও রাজশাহীতে তিনটি। সিএসই, বিবিএ ও ইলেকট্রিক্যাল, প্রত্যেকের জন্য এক সেমিস্টার বিনামূল্যে।
+launch.first.1.title || Load the real syllabus together || একসঙ্গে আসল সিলেবাস তোলা
+launch.first.1.body || One working session per department. The head approves the course list before any analysis runs. || প্রতি বিভাগে একটি কর্মশালা। বিশ্লেষণের আগে বিভাগীয় প্রধান কোর্সের তালিকা অনুমোদন করেন।
+launch.first.2.title || Take one proposal to the academic council || একটি প্রস্তাব একাডেমিক কাউন্সিলে নেওয়া
+launch.first.2.body || Each pilot exports one change proposal within the semester. || সেমিস্টারের মধ্যে প্রতিটি পাইলট একটি পরিবর্তন প্রস্তাব নামায়।
+launch.first.3.title || Publish a case study || একটি কেস স্টাডি প্রকাশ
+launch.first.3.body || Only with permission, and only with measured results. || শুধু অনুমতি নিয়ে এবং শুধু পরিমাপ করা ফলাফলসহ।
+launch.first.4.title || Reach out through the networks || নেটওয়ার্কের মাধ্যমে পৌঁছানো
+launch.first.4.body || Present the case study to career office associations and polytechnic networks. Aim for 30 paid programs. || ক্যারিয়ার অফিস সমিতি ও পলিটেকনিক নেটওয়ার্কে কেস স্টাডি উপস্থাপন। লক্ষ্য ৩০টি অর্থ প্রদানকারী প্রোগ্রাম।
+launch.first.5.title || Grow from 30 to 100 || ৩০ থেকে ১০০
+launch.first.5.body || Each paying department introduces one more in its institution, and employers who post ads get a talent insight offer. || প্রতিটি বিভাগ নিজের প্রতিষ্ঠানে আরেকটি বিভাগকে পরিচয় করায় এবং বিজ্ঞাপনদাতা নিয়োগকর্তারা মেধা বিশ্লেষণের প্রস্তাব পান।
+launch.pricing || Launch prices || উদ্বোধনী মূল্য
+launch.pricingNote || Projection. Billed in taka through bKash, Nagad or bank transfer. || প্রাক্কলন। বিকাশ, নগদ বা ব্যাংকের মাধ্যমে টাকায় পরিশোধ।
+launch.price.0.name || Department || বিভাগ
+launch.price.0.unit || per program per year, Bangladesh launch price || প্রতি প্রোগ্রাম প্রতি বছর, বাংলাদেশের উদ্বোধনী মূল্য
+launch.price.0.items || Demand Radar, gap analysis, proposals, coach and outcomes || চাহিদা রাডার, ঘাটতি বিশ্লেষণ, প্রস্তাব, কোচ ও ফলাফল
+launch.price.1.name || Employer || নিয়োগকর্তা
+launch.price.1.unit || per year || প্রতি বছর
+launch.price.1.items || Requirement intake and local skill supply || চাহিদা গ্রহণ ও স্থানীয় দক্ষতার যোগান
+launch.price.2.name || Government or partner || সরকার বা সহযোগী
+launch.price.2.unit || per year || প্রতি বছর
+launch.price.2.items || Aggregate dashboards by district and program || জেলা ও প্রোগ্রামভেদে সমষ্টিগত ড্যাশবোর্ড
+notFound.home || Go to the home page || হোম পাতায় যান
