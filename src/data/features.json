@@ -1,5 +1,12 @@
 [
-{"id":"F1","path":"/app/demand","built":true},{"id":"F2","path":"/app/employers/new","built":true},{"id":"F3","path":"/app/programs/cse","built":true},
-{"id":"F4","path":"/app/programs/cse/recommendations","built":true},{"id":"F5","path":"/app/coach","built":true},{"id":"F6","path":"/app/outcomes","built":true},
-{"id":"F7","path":"/admin","built":true},{"id":"F8","path":"/audit","built":true},{"id":"F9","path":"/demo-user","also":"/demo-admin","built":true},{"id":"F10","path":"/app/programs/cse/recommendations","built":true}
+{"id":"F1","path":"/app/demand","built":true},
+{"id":"F2","path":"/app/employers/new","built":true},
+{"id":"F3","path":"/app/programs/cse","built":true},
+{"id":"F4","path":"/app/programs/cse/recommendations","built":true},
+{"id":"F5","path":"/app/coach","built":true},
+{"id":"F6","path":"/app/outcomes","built":true},
+{"id":"F7","path":"/admin","built":true},
+{"id":"F8","path":"/audit","built":true},
+{"id":"F9","path":"/demo-user","also":"/demo-admin","built":true},
+{"id":"F10","path":"/app/programs/cse/recommendations","built":true}
 ]

@@ -1,5 +1,7 @@
 # CurriQ
 
+Live demo: https://curriq-six.vercel.app
+
 CurriQ shows department heads and career offices in Dhaka, Chattogram and Rajshahi which skills employers ask for, where the curriculum misses them, and whether graduates find work in their field.
 
 Every person, employer, institution and job ad in this repository is synthetic demo data. CurriQ drafts proposals. Academic councils decide.

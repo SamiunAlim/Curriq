@@ -1,1 +1,237 @@
-{ "url": "", "checked_at": "", "results": [] }
+{
+ "url": "https://curriq-six.vercel.app",
+ "checked_at": "2026-12-29T13:25:29.829Z",
+ "results": [
+  {
+   "id": "/",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2042,
+   "at": "2026-12-29T13:23:01.939Z"
+  },
+  {
+   "id": "/admin",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 4150,
+   "at": "2026-12-29T13:23:06.635Z"
+  },
+  {
+   "id": "/app",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 3372,
+   "at": "2026-12-29T13:23:03.603Z"
+  },
+  {
+   "id": "/app/coach",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2794,
+   "at": "2026-12-29T13:23:29.155Z"
+  },
+  {
+   "id": "/app/demand",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2894,
+   "at": "2026-12-29T13:23:20.539Z"
+  },
+  {
+   "id": "/app/employers",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2836,
+   "at": "2026-12-29T13:23:22.757Z"
+  },
+  {
+   "id": "/app/employers/new",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2873,
+   "at": "2026-12-29T13:23:23.446Z"
+  },
+  {
+   "id": "/app/outcomes",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2844,
+   "at": "2026-12-29T13:23:31.286Z"
+  },
+  {
+   "id": "/app/programs",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2820,
+   "at": "2026-12-29T13:23:25.602Z"
+  },
+  {
+   "id": "/app/programs/cse",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2815,
+   "at": "2026-12-29T13:23:26.331Z"
+  },
+  {
+   "id": "/app/programs/cse/recommendations",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2840,
+   "at": "2026-12-29T13:23:28.436Z"
+  },
+  {
+   "id": "/app/settings",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2947,
+   "at": "2026-12-29T13:23:31.961Z"
+  },
+  {
+   "id": "/architecture",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2075,
+   "at": "2026-12-29T13:23:10.801Z"
+  },
+  {
+   "id": "/audit",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2883,
+   "at": "2026-12-29T13:23:14.645Z"
+  },
+  {
+   "id": "/data",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 3330,
+   "at": "2026-12-29T13:23:06.986Z"
+  },
+  {
+   "id": "/demo-admin",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2885,
+   "at": "2026-12-29T13:23:19.862Z"
+  },
+  {
+   "id": "/demo-user",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2979,
+   "at": "2026-12-29T13:23:17.540Z"
+  },
+  {
+   "id": "/docs",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2107,
+   "at": "2026-12-29T13:23:15.275Z"
+  },
+  {
+   "id": "/features",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2624,
+   "at": "2026-12-29T13:23:03.996Z"
+  },
+  {
+   "id": "/launch",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2455,
+   "at": "2026-12-29T13:23:17.393Z"
+  },
+  {
+   "id": "/pitchdeck",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2377,
+   "at": "2026-12-29T13:23:12.888Z"
+  },
+  {
+   "id": "/presentation",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2196,
+   "at": "2026-12-29T13:23:12.436Z"
+  },
+  {
+   "id": "/security",
+   "name": "Page opens",
+   "pass": true,
+   "ms": 2091,
+   "at": "2026-12-29T13:23:10.333Z"
+  },
+  {
+   "id": "F1",
+   "name": "Demand Radar",
+   "pass": true,
+   "ms": 3522,
+   "at": "2026-12-29T13:22:43.550Z"
+  },
+  {
+   "id": "F2",
+   "name": "Employer requirement intake",
+   "pass": true,
+   "ms": 4784,
+   "at": "2026-12-29T13:22:43.549Z"
+  },
+  {
+   "id": "F3",
+   "name": "Curriculum gap analysis",
+   "pass": true,
+   "ms": 2910,
+   "at": "2026-12-29T13:22:47.613Z"
+  },
+  {
+   "id": "F4",
+   "name": "Recommendation with human approval",
+   "pass": true,
+   "ms": 3837,
+   "at": "2026-12-29T13:22:48.870Z"
+  },
+  {
+   "id": "F5",
+   "name": "AI career coach in Bangla",
+   "pass": true,
+   "ms": 3450,
+   "at": "2026-12-29T13:22:50.538Z"
+  },
+  {
+   "id": "F6",
+   "name": "Graduate outcome tracking",
+   "pass": true,
+   "ms": 2227,
+   "at": "2026-12-29T13:22:52.719Z"
+  },
+  {
+   "id": "F7",
+   "name": "Admin control",
+   "pass": true,
+   "ms": 5332,
+   "at": "2026-12-29T13:22:53.997Z"
+  },
+  {
+   "id": "F8",
+   "name": "AI test set",
+   "pass": true,
+   "ms": 3022,
+   "at": "2026-12-29T13:22:54.958Z"
+  },
+  {
+   "id": "F9",
+   "name": "One-click demo",
+   "pass": true,
+   "ms": 5591,
+   "at": "2026-12-29T13:22:57.989Z"
+  },
+  {
+   "id": "F10",
+   "name": "Curriculum change proposal export",
+   "pass": true,
+   "ms": 2560,
+   "at": "2026-12-29T13:22:59.340Z"
+  }
+ ]
+}
